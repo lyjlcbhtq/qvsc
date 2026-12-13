@@ -1,0 +1,239 @@
+===== tiny-429150 =====
+synthetic seed=429150 tiny index=0 count=125
+name                     n    edges    gap  wall_s  diagnostic
+small/429150                4      6     0   0.0104  sparse 4 0 0 0 0
+small/429151               11     32     0   0.0059  sparse 0 1 10 30 28
+small/429152               12     45     0   0.0055  sparse 0 0 12 45 80
+small/429153                9     22     0   0.0056  sparse 2 0 7 19 14
+small/429154               11     28     0   0.0053  sparse 8 3 0 0 0
+small/429155                6     12     0   0.0056  sparse 5 1 0 0 0
+small/429156               11     37     0   0.0055  sparse 0 0 11 37 16
+small/429157                6     14     0   0.0052  sparse 4 2 0 0 0
+small/429158                4      3     0   0.0055
+small/429159               10     23     0   0.0054  sparse 5 5 0 0 0
+small/429160               11     35     0   0.0056  sparse 0 0 11 35 68
+small/429161                9     20     0   0.0061  sparse 2 0 7 16 14
+small/429162               12     41     0   0.0059  sparse 0 0 12 41 44
+small/429163                6      9     0   0.0057  sparse 5 1 0 0 0
+small/429164               13     47     0   0.0058  sparse 0 1 12 42 46
+small/429165                5      6     0   0.0053  sparse 5 0 0 0 0
+small/429166                9     18     0   0.0053  sparse 1 3 5 10 8
+small/429167               13     51     0   0.0061  sparse 0 0 13 51 50
+small/429168                7     12     0   0.0062  sparse 5 2 0 0 0
+small/429169                7      7     0   0.0055  sparse 7 0 0 0 0
+small/429170                8     13     0   0.0057  sparse 7 1 0 0 0
+small/429171               10     24     0   0.0074  sparse 6 4 0 0 0
+small/429172               13     40     0   0.0061  sparse 1 0 12 39 32
+small/429173                9     20     0   0.0058  sparse 8 1 0 0 0
+small/429174                8     17     0   0.0065  sparse 6 2 0 0 0
+small/429175                9     21     0   0.0063  sparse 1 1 7 16 6
+small/429176                8     17     0   0.0071  sparse 6 2 0 0 0
+small/429177                6      8     0   0.0058  sparse 6 0 0 0 0
+small/429178                6      8     0   0.0058  sparse 6 0 0 0 0
+small/429179               12     39     0   0.0056  sparse 1 1 10 34 40
+small/429180                9     19     0   0.0067  sparse 4 5 0 0 0
+small/429181                9     21     0   0.0058  sparse 6 3 0 0 0
+small/429182                6      9     0   0.0055  sparse 6 0 0 0 0
+small/429183                5      9     0   0.0052  sparse 4 1 0 0 0
+small/429184                8     16     0   0.0056  sparse 7 1 0 0 0
+small/429185                8     15     0   0.0055  sparse 6 2 0 0 0
+small/429186               10     29     0   0.0056  sparse 1 1 8 24 32
+small/429187                4      3     0   0.0051  sparse 4 0 0 0 0
+small/429188               11     27     0   0.0055  sparse 8 3 0 0 0
+small/429189                6      7     0   0.0061  sparse 5 1 0 0 0
+small/429190                9     20     0   0.0059  sparse 6 3 0 0 0
+small/429191                7     15     0   0.0059  sparse 6 1 0 0 0
+small/429192                5      6     0   0.0057  sparse 5 0 0 0 0
+small/429193                6     10     0   0.0055  sparse 5 1 0 0 0
+small/429194                7     15     0   0.0057  sparse 5 2 0 0 0
+small/429195               12     34     0   0.0057  sparse 0 1 11 31 30
+small/429196                9     25     0   0.0057  sparse 1 0 8 22 8
+small/429197                9     20     0   0.0054  sparse 6 3 0 0 0
+small/429198                7     15     0   0.0060  sparse 1 1 5 10 0
+small/429199               12     39     0   0.0058  sparse 0 1 11 34 50
+small/429200               11     37     0   0.0063  sparse 0 0 11 37 52
+small/429201                6      7     0   0.0057  sparse 6 0 0 0 0
+small/429202               10     25     0   0.0057  sparse 2 1 7 18 28
+small/429203               11     36     0   0.0057  sparse 0 0 11 36 50
+small/429204                9     22     0   0.0057  sparse 2 0 7 17 4
+small/429205               11     36     0   0.0119  sparse 0 0 11 36 28
+small/429206               13     51     0   0.0068  sparse 0 0 13 51 70
+small/429207                8     20     0   0.0060  sparse 1 2 5 10 30
+small/429208                9     21     0   0.0055  sparse 7 2 0 0 0
+small/429209                7     13     0   0.0058  sparse 5 2 0 0 0
+small/429210                8     15     0   0.0063  sparse 4 4 0 0 0
+small/429211                9     28     0   0.0068  sparse 6 3 0 0 0
+small/429212               11     34     0   0.0055  sparse 0 0 11 34 40
+small/429213                5      7     0   0.0055  sparse 5 0 0 0 0
+small/429214                5      5     0   0.0082  sparse 5 0 0 0 0
+small/429215                8     17     0   0.0061  sparse 0 1 7 16 4
+small/429216                4      5     0   0.0059
+small/429217               13     51     0   0.0063  sparse 0 0 13 51 62
+small/429218                4      3     0   0.0056
+small/429219               11     29     0   0.0057  sparse 1 0 10 27 26
+small/429220               11     33     0   0.0053  sparse 0 0 11 33 54
+small/429221                8     17     0   0.0062  sparse 0 0 8 17 22
+small/429222               10     24     0   0.0065  sparse 0 2 8 20 32
+small/429223                8     13     0   0.0062  sparse 7 1 0 0 0
+small/429224                7     14     0   0.0063  sparse 5 2 0 0 0
+small/429225                5      6     0   0.0072  sparse 5 0 0 0 0
+small/429226                8     17     0   0.0059  sparse 6 2 0 0 0
+small/429227               10     25     0   0.0069  sparse 1 0 9 23 24
+small/429228                4      3     0   0.0058  sparse 4 0 0 0 0
+small/429229               12     41     0   0.0061  sparse 0 0 12 41 32
+small/429230               11     32     0   0.0069  sparse 1 0 10 30 34
+small/429231               11     28     0   0.0058  sparse 1 0 10 27 32
+small/429232                8     13     0   0.0053  sparse 7 1 0 0 0
+small/429233               10     28     0   0.0058  sparse 0 0 10 28 32
+small/429234               12     41     0   0.0057  sparse 0 1 11 36 38
+small/429235                4      2     0   0.0061  sparse 4 0 0 0 0
+small/429236               10     27     0   0.0065  sparse 0 0 10 27 16
+small/429237                8     16     0   0.0055  sparse 6 2 0 0 0
+small/429238                4      1     0   0.0053  sparse 4 0 0 0 0
+small/429239               12     38     0   0.0062  sparse 0 0 12 38 44
+small/429240                4      4     0   0.0060
+small/429241                7     12     0   0.0057  sparse 6 1 0 0 0
+small/429242                6      5     0   0.0056  sparse 6 0 0 0 0
+small/429243                4      5     0   0.0055  sparse 4 0 0 0 0
+small/429244                7     16     0   0.0061
+small/429245                6     11     0   0.0056  sparse 5 1 0 0 0
+small/429246                8     14     0   0.0057  sparse 6 2 0 0 0
+small/429247                7     15     0   0.0058  sparse 0 1 6 13 22
+small/429248                4      5     0   0.0057  sparse 4 0 0 0 0
+small/429249               12     36     0   0.0057  sparse 2 1 9 27 24
+small/429250                7     11     0   0.0057  sparse 6 1 0 0 0
+small/429251                9     23     0   0.0057  sparse 6 3 0 0 0
+small/429252               13     43     0   0.0066  sparse 0 0 13 43 44
+small/429253                8     18     0   0.0059  sparse 5 3 0 0 0
+small/429254               10     25     0   0.0061  sparse 1 1 8 21 12
+small/429255                5      8     0   0.0055  sparse 5 0 0 0 0
+small/429256                6      8     0   0.0051  sparse 6 0 0 0 0
+small/429257                9     19     0   0.0064  sparse 2 0 7 16 30
+small/429258                8     12     0   0.0060  sparse 8 0 0 0 0
+small/429259               13     51     0   0.0063  sparse 0 0 13 51 58
+small/429260               13     53     0   0.0061  sparse 0 0 13 53 42
+small/429261                6     13     0   0.0054  sparse 4 2 0 0 0
+small/429262                4      4     0   0.0054  sparse 4 0 0 0 0
+small/429263               11     29     0   0.0052  sparse 0 0 11 29 42
+small/429264               10     25     0   0.0062  sparse 1 2 7 17 42
+small/429265                5      6     0   0.0054  sparse 5 0 0 0 0
+small/429266                4      2     0   0.0056  sparse 4 0 0 0 0
+small/429267               11     30     0   0.0059  sparse 1 0 10 28 50
+small/429268                7     12     0   0.0055  sparse 7 0 0 0 0
+small/429269                9     26     0   0.0054  sparse 0 0 9 26 52
+small/429270                9     22     0   0.0052  sparse 5 4 0 0 0
+small/429271               12     39     0   0.0057  sparse 1 0 11 38 26
+small/429272                9     15     0   0.0055  sparse 8 1 0 0 0
+small/429273                4      5     0   0.0061  sparse 4 0 0 0 0
+small/429274               13     52     0   0.0060  sparse 0 0 13 52 48
+125 of 125 attained known optimum
+
+===== loops-741165 =====
+synthetic seed=741165 loops index=0 count=14
+name                     n    edges    gap  wall_s  diagnostic
+ibm-eagle127/0.1          127    118     0   0.0097  sparse 122 5 0 0 0
+ibm-heron156/0.1          156    114     0   0.0054  sparse 152 4 0 0 0
+heavyhex-d15/0.1          547    504     0   0.0061  sparse 528 19 0 0 0
+cubic-L8/0.2              512    597     0   0.0074  sparse 317 105 90 206 100
+cubic-L16/0.15           4096   3281     0   0.0106  sparse 3633 457 6 12 2
+cubic-L16/0.3            4096   5539     0   0.0886  sparse 2080 999 1017 2370 906
+pegasus-P6/0.15           680    602     0   0.0073  sparse 540 87 53 118 50
+pegasus-P6/0.3            680   1149     0   0.0110  sparse 268 118 294 764 302
+pegasus-P16/0.15         5640   5337     0   0.0411  sparse 4170 852 618 1413 500
+pegasus-P16/0.3          5640   9623     0   3.1504  sparse 2095 1001 2544 6571 2598
+zephyr-Z4/0.15            576    623     0   0.0121  sparse 386 95 95 233 102
+zephyr-Z4/0.3             576   1093     0   0.0106  sparse 162 96 318 863 342
+zephyr-Z12/0.15          4800   4919     0   0.0689  sparse 3161 762 877 2011 754
+zephyr-Z12/0.3           4800   9447     0   0.2121  sparse 1366 714 2720 7511 3066
+14 of 14 attained known optimum
+
+===== loops-853196 =====
+synthetic seed=853196 loops index=0 count=14
+name                     n    edges    gap  wall_s  diagnostic
+ibm-eagle127/0.1          127    112     0   0.0073  sparse 124 3 0 0 0
+ibm-heron156/0.1          156    118     0   0.0057  sparse 154 2 0 0 0
+heavyhex-d15/0.1          547    480     0   0.0061  sparse 536 11 0 0 0
+cubic-L8/0.2              512    593     0   0.0074  sparse 320 92 100 225 84
+cubic-L16/0.15           4096   3302     0   0.0104  sparse 3596 479 21 44 14
+cubic-L16/0.3            4096   5643     0   0.0817  sparse 2045 1020 1031 2392 1068
+pegasus-P6/0.15           680    642     0   0.0077  sparse 513 103 64 145 60
+pegasus-P6/0.3            680   1189     0   0.0260  sparse 254 93 333 870 312
+pegasus-P16/0.15         5640   5170     0   0.0239  sparse 4354 799 487 1098 410
+pegasus-P16/0.3          5640   9704     0   3.0202  sparse 2056 973 2611 6704 2736
+zephyr-Z4/0.15            576    619     0   0.0113  sparse 347 102 127 287 94
+zephyr-Z4/0.3             576   1033     0   0.0303  sparse 197 93 286 765 280
+zephyr-Z12/0.15          4800   4979     0   0.0712  sparse 3162 744 894 2104 770
+zephyr-Z12/0.3           4800   8998     0   4.8045  sparse 1472 749 2579 6957 2786
+14 of 14 attained known optimum
+
+===== loops-331200 =====
+synthetic seed=331200 loops index=0 count=14
+name                     n    edges    gap  wall_s  diagnostic
+ibm-eagle127/0.1          127    120     0   0.0076  sparse 126 1 0 0 0
+ibm-heron156/0.1          156    120     0   0.0077  sparse 154 2 0 0 0
+heavyhex-d15/0.1          547    513     0   0.0088  sparse 526 21 0 0 0
+cubic-L8/0.2              512    717     0   0.0094  sparse 206 121 185 432 198
+cubic-L16/0.15           4096   3318     0   0.0121  sparse 3633 456 7 15 4
+cubic-L16/0.3            4096   5499     0   0.5985  sparse 2167 943 986 2269 964
+pegasus-P6/0.15           680    634     0   0.0118  sparse 514 86 80 184 52
+pegasus-P6/0.3            680   1089     0   0.0236  sparse 309 113 258 671 282
+pegasus-P16/0.15         5640   5112     0   0.0433  sparse 4367 804 469 1075 372
+pegasus-P16/0.3          5640   9535     0   0.2831  sparse 2203 948 2489 6384 2606
+zephyr-Z4/0.15            576    606     0   0.0094  sparse 366 96 114 272 92
+zephyr-Z4/0.3             576   1045     0   0.0112  sparse 181 89 306 817 330
+zephyr-Z12/0.15          4800   4968     0   0.0625  sparse 3203 717 880 2023 684
+zephyr-Z12/0.3           4800   9432     0   0.2869  sparse 1385 710 2705 7518 3170
+14 of 14 attained known optimum
+
+===== dense-622193 =====
+synthetic seed=622193 dense index=0 count=12
+name                     n    edges    gap  wall_s  diagnostic
+gram/8                     32    363     0   0.0206  dense 8 24 2 5442 35894 90112 1 32 2 0
+gram/16                    32    392     0   0.0071  dense 16 16 0 0 19 0 1 32 0 0
+gram/16                    64   1620     0   0.0498  dense 16 48 3 76151 34100 286720 1 64 26 0
+gram/32                    64   1751     0   0.0118  dense 32 32 0 0 1549 0 1 64 0 0
+gram/25                   100   4950     0   0.0949  dense 25 75 3 284425 33180 507904 1 100 56 0
+gram/50                   100   4386     0   0.0329  dense 50 50 0 0 3621 0 1 100 0 0
+gram/32                   128   6967     0   0.1579  dense 32 96 3 574276 33244 679936 1 128 77 0
+gram/64                   128   7314     0   0.1100  dense 64 64 0 0 18200 0 1 128 0 0
+gram/39                   156  12090     0   0.5896  dense 39 117 3 1065893 5363408 851968 2 156 0 0
+gram/78                   156  11025     0   0.1998  dense 78 78 0 0 15849 0 1 156 0 0
+gram/64                   256  29301    72  20.9546  dense 64 192 42 56023076 126102112 15421440 15 440 12 2635462
+gram/128                  256  30347     0   4.0857  dense 128 128 18 43852401 9719486 0 666 256 0 0
+11 of 12 attained known optimum
+
+===== dense-626010 =====
+synthetic seed=626010 dense index=0 count=12
+name                     n    edges    gap  wall_s  diagnostic
+gram/8                     32    368     0   0.0210  dense 8 24 2 1788 30833 90112 1 32 2 0
+gram/16                    32    408     0   0.0070  dense 16 16 0 0 16 0 1 32 0 0
+gram/16                    64   1633     0   0.0481  dense 16 48 3 80847 31652 286720 1 64 27 0
+gram/32                    64   1735     0   0.0123  dense 32 32 0 0 235 0 1 64 0 0
+gram/25                   100   4950     0   0.1066  dense 25 75 3 300396 33151 507904 1 100 56 0
+gram/50                   100   4386     0   0.0337  dense 50 50 0 0 557 0 1 100 0 0
+gram/32                   128   6970     0   0.1743  dense 32 96 3 723524 33323 679936 1 128 78 0
+gram/64                   128   7303     0   0.1004  dense 64 64 0 0 614 0 1 128 0 0
+gram/39                   156  12090     0   1.1178  dense 39 117 6 1543974 10074677 1703936 3 156 0 0
+gram/78                   156  11024     0   0.2341  dense 78 78 1 664804 54207 0 16 156 28 0
+gram/64                   256  29342    80  21.2690  dense 64 192 42 55867995 126101273 15421440 15 448 11 2635712
+gram/128                  256  30289     0  12.6225  dense 128 128 54 132097134 35408484 0 1702 256 0 0
+11 of 12 attained known optimum
+
+===== dense-810934 =====
+synthetic seed=810934 dense index=0 count=14
+name                     n    edges    gap  wall_s  diagnostic
+gram/8                     32    351     0   0.0229  dense 8 24 2 4424 36240 90112 1 32 2 0
+gram/16                    32    405     0   0.0069  dense 16 16 0 0 22 0 1 32 0 0
+gram/16                    64   1642     0   0.0493  dense 16 48 3 87950 32766 286720 1 64 28 0
+gram/32                    64   1730     0   0.0117  dense 32 32 0 0 282 0 1 64 0 0
+gram/25                   100   4950     0   0.1020  dense 25 75 3 377158 32930 507904 1 100 56 0
+gram/50                   100   4421     0   0.0448  dense 50 50 0 0 10634 0 1 100 0 0
+gram/32                   128   6976     0   0.1582  dense 32 96 3 688301 32774 679936 1 128 78 0
+gram/64                   128   7307     0   0.0846  dense 64 64 0 0 20323 0 1 128 0 0
+gram/39                   156  12090     0   1.3711  dense 39 117 8 2107972 12436906 2555904 4 156 0 0
+gram/78                   156  11001     0   0.1863  dense 78 78 0 0 36470 0 1 156 0 0
+gram/64                   256  29325    76  22.0629  dense 64 192 42 58211700 126101743 15421440 15 440 13 2635755
+gram/128                  256  30370     0   4.3002  dense 128 128 18 44640933 9907203 0 659 256 0 0
+gram/128                  512 121630   320  28.9130  dense 128 384 14 34003232 42034758 10645504 5 4504 50 5269957
+gram/256                  512 124270  1788  51.7843  dense 256 256 18 74657121 4218525 0 57 383680 231 5269813
+11 of 14 attained known optimum
