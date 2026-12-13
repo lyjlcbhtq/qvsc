@@ -1,0 +1,8 @@
+{
+  "compiler": "19.50.35728.0",
+  "build_seconds": 0.5898835,
+  "source_sha256": "81ab936b51def897d5837014dfb73d855cd8e9ff645a3020a816483b9104d935",
+  "exe_sha256": "a6a17a6dc32fc7e4653b31617e7165105f020a9cb3cb32b569b277238b91c6d9",
+  "vector": "164304 tested neighbors",
+  "scalar": "164304 tested neighbors"
+}
