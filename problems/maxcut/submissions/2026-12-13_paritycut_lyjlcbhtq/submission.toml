@@ -1,0 +1,20 @@
+[submission]
+method = "ParityCut"
+authors = ["lyjlcbhtq"]
+paradigm = "classical"
+date = "2026-12-13"
+hardware = "Intel Core i7-13700H"
+time_limit_s = 900
+runs_per_instance = 1
+deterministic = true
+code = "https://github.com/lyjlcbhtq/qvsc/tree/ca25fcb45f70132c2bbece2af1ff6f18cd50cb21/solver/paritycut"
+tuning = "tuned"
+tuning_budget = "TUNING.md lists all settings. Independent C++ synthetics, 530 timed calls (663.186 s wall) and 8 protocol tests. JavaScript exploration, 183 synthetic trials plus 72 checks, CPU time unknown. A parallel study outside this solver used 221 synthetic calls. One prior JS feasibility call on the public 100-vertex half-load graph, no sweep, stored solution or tuning on it."
+parameters = "Loops use elimination, widths 6/7/8 over 144 starts, fusion and region sweeps. Gram uses LLL delta 0.99, reduction blocks 26/27/31, 30000 visits per block, up to 18 tours, parity enumeration, beam widths 2048/8192. Up to 9 row orders. Backstop of 160 one-flip and 128 paired walks at 64n flips plus perturbations. No random choices."
+description = "Specialized to the planted track. Receives the public bound, graph and family only. Each improvement is checked against the input edges. A prior JS feasibility probe hit 1266 on planted-wishart-n100-a0.5, making that input non-blind. All C++ runs start fresh. Times include gzip input, checking the graph hash, process startup and receipt of a full witness. Total includes trajectory audit and emission. Single-threaded search with fixed work budgets and a wall backstop. Generic build 2.148 s once. Developed and run with OpenAI Codex."
+
+[submission.environment]
+cpu = "Intel Core i7-13700H"
+threads = 1
+os = "Windows 11 x64 build 26300"
+compiler = "MSVC 19.50.35728 /O2 /fp:strict, CPython 3.12.10 driver"
