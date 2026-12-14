@@ -1,0 +1,20 @@
+[submission]
+method = "Lantern"
+authors = ["lyjlcbhtq"]
+paradigm = "classical"
+date = "2026-12-14"
+hardware = "Intel Core i7-13700H"
+time_limit_s = 300
+runs_per_instance = 1
+deterministic = true
+code = "https://github.com/lyjlcbhtq/qvsc/tree/4e630747500a3a0c6cfa504988f271450f98a0a0/solver/lantern"
+tuning = "tuned"
+tuning_budget = "Hand-set general search, no parameter sweep. The inherited planted components have the same tuning record as ParityCut. See TUNING.md for settings, 530 timed synthetic C++ calls (663.186 s), 8 protocol tests, 183 synthetic JS trials plus 72 checks (CPU time unknown), 221 separate synthetic calls, and one JS feasibility observation on the public n=100 half-load graph."
+parameters = "Up to 128 rounds, ranks 4 and 8 with rotating hyperplanes, a pool of 20 basins, coupled flip polishing, path relinking, 8 tabu walks of 16n steps and 4 exact 16-spin Gray-code repairs per round. Fixed SplitMix64 sequence per n and round, no variable seed. On planted inputs use the published ParityCut parity and lattice kernels with their original settings."
+description = "All 210 gate-scale inputs at 8eaafb4. One deterministic launch each. Stop at the public target or work cap. Single-threaded search with a 300 s watchdog. The 12 planted inputs overlap the earlier ParityCut campaign and are not blind. All are solved anew with no saved cuts. Time includes graph read, hash, startup and receipt of a full witness. Total also includes checking, writing and flushing the solution and trajectory. Generic build 1.908 s once. Developed and run with OpenAI Codex."
+
+[submission.environment]
+cpu = "Intel Core i7-13700H"
+threads = 1
+os = "Windows 11 x64 build 26300"
+compiler = "MSVC 19.50.35728 /O2 /fp:strict, CPython 3.12.10 driver"
