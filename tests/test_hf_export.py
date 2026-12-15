@@ -71,8 +71,9 @@ class HfExportTest(unittest.TestCase):
         with open(hf_export.PROBLEMS / "marketsplit" / "instances" / "hidden.csv") as fh:
             rows = list(csv.DictReader(fh))
         self.assertEqual(len(rows), 72)
-        # only solutions found by a published submission (found_by) may be exported
-        self.assertLessEqual(sum(1 for r in rows if r["found_by"]), 4)
+        # only solutions found by a published submission (found_by) may be exported: 4 by solvediophant
+        # (07/12/2026) and 6 by OddWeave (PR #37); raise this bound only when a new one is accepted
+        self.assertLessEqual(sum(1 for r in rows if r["found_by"]), 10)
         digests = {r["solution_sha256"] for r in rows if not r["found_by"]}
         self.assertTrue(digests <= hf_export.planted_hashes())
 
