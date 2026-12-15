@@ -193,7 +193,7 @@ Shaydulin et al., Sci. Adv. 10, eadm6761 (2024), data published in QOKit (Apache
 
 | # | Method | Paradigm | Source | At target | Attempted | Runs | Mean gap [95% CI] | Median time to target (s) [95% CI] | Budget | Hardware | Submission |
 |--:|:--|:--|:--|--:|--:|--:|--:|--:|:--|:--|:--|
-| 1 | Memetic tabu search | classical | verified, re-run | 2/62 | 62/62 | 4 | 25.52% [22.52, 28.39] | 417 [403, 432] | 4800 s per run | GitHub-hosted runners (AMD EPYC 7763 / 9V45 / 9V74, Intel Xeon 8370C / 8573C; one CPU type per job, see notes), 1 thread per run | [2026-11-30_mts_qvsc-baselines](submissions/2026-11-30_mts_qvsc-baselines) |
+| 1 | Memetic tabu search | classical | verified, re-run | 2/62 | 62/62 | 4 | 25.52% [22.52, 28.39] | 417 [403, 432] | 600 s per run | GitHub-hosted runners (AMD EPYC 7763 / 9V45 / 9V74, Intel Xeon 8370C / 8573C; one CPU type per job, see notes), 1 thread per run | [2026-11-30_mts_qvsc-baselines](submissions/2026-11-30_mts_qvsc-baselines) |
 
 **Specific to LABS**
 

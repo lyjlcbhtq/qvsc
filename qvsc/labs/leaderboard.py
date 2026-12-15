@@ -216,7 +216,9 @@ def summarize(subs, idx, track):
             for lo, hi in WINDOWS:
                 sc = scaling(s, idx, lo, hi, col)
                 extra[f"b_{lo}_{hi}"] = None if sc is None else {**sc, "unit": unit}
-        rows.append(table.row(id=s.id, meta=s.meta, attempted=att, total=len(names), with_target=len(names),
+        # a time limit that differs by track (time_limit_s_by_track in submission.toml) is shown on that track
+        meta = {**s.meta, "time_limit_s": (s.meta.get("time_limit_s_by_track") or {}).get(track, s.meta.get("time_limit_s", ""))}
+        rows.append(table.row(id=s.id, meta=meta, attempted=att, total=len(names), with_target=len(names),
                               hit=hit, gaps=gaps, times=times, source=s.source, runs=runs or None,
                               runs_label=protocol.runs_label(s.meta, (len(v) for v in runs.values())),
                               **extra))
