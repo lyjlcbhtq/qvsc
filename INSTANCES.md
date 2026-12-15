@@ -302,9 +302,9 @@ Reading the K-SAT tables:
 
 | Family | Best classical run of QvsC: at target · median time to target | QvsC classical rows at every target | Optimum proved by a QvsC exact run: instances, time | Best published classical row: at target | Quantum and hybrid rows: at target / attempted |
 |:--|:--|--:|:--|:--|:--|
-| `labs` (optimum known) | Memetic tabu search: 64/64 · 0.193 s | 1 of 2 | no QvsC exact solver: the optima are those of the literature | – | 2 simulated, best 17/17 |
-| `labs` (open) | Memetic tabu search: 2/62 · 417 s | 0 of 1 | no QvsC exact solver: the optima are those of the literature | – | none |
-| `labs-skew` | Memetic tabu search (skew-symmetric subspace): 56/63 · 0.171 s | 0 of 1 | no QvsC exact solver: the optima are those of the literature | – | none |
+| `labs` (optimum known) | Memetic tabu search: 64/64 · 0.193 s | 1 of 2 | no QvsC exact solver: the optima are those of the literature | Foldtrail: 63/64, *verified* | 2 simulated, best 17/17 |
+| `labs` (open) | Memetic tabu search: 2/62 · 417 s | 0 of 1 | no QvsC exact solver: the optima are those of the literature | Foldtrail: 16/62, *verified* | none |
+| `labs-skew` | Memetic tabu search (skew-symmetric subspace): 56/63 · 0.171 s | 0 of 1 | no QvsC exact solver: the optima are those of the literature | Foldtrail: 63/63, *verified* | none |
 
 #### Indicators from the literature
 
