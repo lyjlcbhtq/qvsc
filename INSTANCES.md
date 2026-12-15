@@ -347,7 +347,7 @@ Reading the LABS tables:
 |:--|:--|--:|:--|:--|:--|
 | QOBLIB random (m ≤ 7) | solvediophant (BKZ-40 + enumeration), QvsC rerun: 60/60 · 0.052 s | 2 of 4 | not applicable: a solution of A x = b is its own proof | Gurobi 11 (binary linear program): 60/60, *reported (QOBLIB)* | 2 hybrid, best 4/4; 2 simulated, best 0/12 |
 | QOBLIB planted (m ≥ 8) | solvediophant (BKZ-40 + enumeration), QvsC rerun: 42/96 · 14.8 s | 0 of 4 | not applicable: a solution of A x = b is its own proof | solvediophant (BKZ-40 + enumeration): 55/96, *published solutions, rechecked* | 2 hybrid, best 12/12 |
-| hidden | solvediophant (BKZ-40 + enumeration), QvsC rerun: 19/72 · 90.9 s | 0 of 4 | not applicable: a solution of A x = b is its own proof | – | none |
+| hidden | solvediophant (BKZ-40 + enumeration), QvsC rerun: 19/72 · 90.9 s | 0 of 4 | not applicable: a solution of A x = b is its own proof | OddWeave: 30/72, *verified* | none |
 
 #### Indicators from the literature
 

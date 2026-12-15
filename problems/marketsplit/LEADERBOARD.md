@@ -215,10 +215,11 @@ At target per range of m (instances at target / instances of the range). For the
 
 | # | Method | Paradigm | Source | At target | Attempted | Runs | Mean gap [95% CI] | Median time to target (s) [95% CI] | Budget | Hardware | Submission |
 |--:|:--|:--|:--|--:|--:|--:|--:|--:|:--|:--|:--|
-| 1 | solvediophant (BKZ-40 + enumeration), QvsC rerun | classical | verified, re-run | 19/72 | 72/72 | 1 (deterministic) | – | 90.9 [17.1, 993] | 3600 s | GitHub-hosted runner (4 vCPU): AMD EPYC 7763 64-Core Processor / AMD EPYC 9V74 80-Core Processor / Intel(R) Xeon(R) 6975P-C / INTEL(R) XEON(R) PLATINUM 8573C / AMD EPYC 9V45 96-Core Processor (per-instance CPU in results.csv) | [2026-12-04_solvediophant_qvsc-baselines](submissions/2026-12-04_solvediophant_qvsc-baselines) |
-| 2 | OR-Tools CP-SAT (slack minimisation) | classical | verified, re-run | 0/72 | 72/72 | 1 | 0.22% [0.20, 0.24] | – | 3600 s | GitHub-hosted runner (4 vCPU): AMD EPYC 9V74 80-Core Processor / AMD EPYC 7763 64-Core Processor / AMD EPYC 9V45 96-Core Processor / Intel(R) Xeon(R) 6975P-C / INTEL(R) XEON(R) PLATINUM 8573C (per-instance CPU in results.csv) | [2026-12-04_cpsat_qvsc-baselines](submissions/2026-12-04_cpsat_qvsc-baselines) |
-| 3 | Simulated annealing on the QUBO model | classical | verified, re-run | 0/72 | 72/72 | 1 | 0.23% [0.22, 0.24] | – | 3600 s | GitHub-hosted runner (4 vCPU): AMD EPYC 9V74 80-Core Processor / AMD EPYC 7763 64-Core Processor / Intel(R) Xeon(R) 6975P-C / AMD EPYC 9V45 96-Core Processor (per-instance CPU in results.csv) | [2026-12-04_sa-qubo_qvsc-baselines](submissions/2026-12-04_sa-qubo_qvsc-baselines) |
-| 4 | Schroeppel–Shamir (Kempke & Koch), CPU build, QvsC rerun | classical | verified, re-run | 0/72 | 72/72 | 1 (deterministic) | – | – | 3600 s | GitHub-hosted runner (4 vCPU): AMD EPYC 7763 64-Core Processor / AMD EPYC 9V74 80-Core Processor / INTEL(R) XEON(R) PLATINUM 8573C / AMD EPYC 9V45 96-Core Processor / Intel(R) Xeon(R) 6975P-C (per-instance CPU in results.csv) | [2026-12-04_schroeppel-shamir-cpu_qvsc-baselines](submissions/2026-12-04_schroeppel-shamir-cpu_qvsc-baselines) |
+| 1 | OddWeave | classical | verified | 30/72 | 69/72 | 1 (deterministic) | 0.02% [0.02, 0.03] | *7.62 [2.82, 22.5]* | 480 s | Intel Core i7-13700H | [2026-12-14_oddweave_lyjlcbhtq](submissions/2026-12-14_oddweave_lyjlcbhtq) |
+| 2 | solvediophant (BKZ-40 + enumeration), QvsC rerun | classical | verified, re-run | 19/72 | 72/72 | 1 (deterministic) | – | 90.9 [17.1, 993] | 3600 s | GitHub-hosted runner (4 vCPU): AMD EPYC 7763 64-Core Processor / AMD EPYC 9V74 80-Core Processor / Intel(R) Xeon(R) 6975P-C / INTEL(R) XEON(R) PLATINUM 8573C / AMD EPYC 9V45 96-Core Processor (per-instance CPU in results.csv) | [2026-12-04_solvediophant_qvsc-baselines](submissions/2026-12-04_solvediophant_qvsc-baselines) |
+| 3 | OR-Tools CP-SAT (slack minimisation) | classical | verified, re-run | 0/72 | 72/72 | 1 | 0.22% [0.20, 0.24] | – | 3600 s | GitHub-hosted runner (4 vCPU): AMD EPYC 9V74 80-Core Processor / AMD EPYC 7763 64-Core Processor / AMD EPYC 9V45 96-Core Processor / Intel(R) Xeon(R) 6975P-C / INTEL(R) XEON(R) PLATINUM 8573C (per-instance CPU in results.csv) | [2026-12-04_cpsat_qvsc-baselines](submissions/2026-12-04_cpsat_qvsc-baselines) |
+| 4 | Simulated annealing on the QUBO model | classical | verified, re-run | 0/72 | 72/72 | 1 | 0.23% [0.22, 0.24] | – | 3600 s | GitHub-hosted runner (4 vCPU): AMD EPYC 9V74 80-Core Processor / AMD EPYC 7763 64-Core Processor / Intel(R) Xeon(R) 6975P-C / AMD EPYC 9V45 96-Core Processor (per-instance CPU in results.csv) | [2026-12-04_sa-qubo_qvsc-baselines](submissions/2026-12-04_sa-qubo_qvsc-baselines) |
+| 5 | Schroeppel–Shamir (Kempke & Koch), CPU build, QvsC rerun | classical | verified, re-run | 0/72 | 72/72 | 1 (deterministic) | – | – | 3600 s | GitHub-hosted runner (4 vCPU): AMD EPYC 7763 64-Core Processor / AMD EPYC 9V74 80-Core Processor / INTEL(R) XEON(R) PLATINUM 8573C / AMD EPYC 9V45 96-Core Processor / Intel(R) Xeon(R) 6975P-C (per-instance CPU in results.csv) | [2026-12-04_schroeppel-shamir-cpu_qvsc-baselines](submissions/2026-12-04_schroeppel-shamir-cpu_qvsc-baselines) |
 
 **Specific to Market Split**
 
@@ -226,6 +227,7 @@ At target per range of m (instances at target / instances of the range). For the
 
 | Method | At target, m = 8–11 | At target, m = 12–15 | Misses: mean violated rows | Misses: mean Σ r² | Runs with A x = b | Median QPU time (s) |
 |:--|--:|--:|--:|--:|--:|--:|
+| OddWeave | 20/24 (21 attempted) | 10/48 | 10.08 | 75.9 | – | – |
 | solvediophant (BKZ-40 + enumeration), QvsC rerun | 15/24 | 4/48 | – | – | – | – |
 | OR-Tools CP-SAT (slack minimisation) | 0/24 | 0/48 | 11.36 | 2546.0 | – | – |
 | Simulated annealing on the QUBO model | 0/24 | 0/48 | 11.64 | 1805.1 | – | – |
@@ -253,239 +255,239 @@ Median time to a solution of A x = b against the number of rows m, one curve per
 | QOBLIB planted (m 8–15) | solvediophant (BKZ-40 + enumeration), QvsC rerun | classical | verified, re-run | – (fewer than 5 values of m with a median of at least 500 ms) | – | 11 | 8: 10.4 s, 9: 15.3 s, 10: 1,406 s, 11: – | 500 ms |
 | Hidden planted (m 10–15) | solvediophant (BKZ-40 + enumeration), QvsC rerun | classical | verified, re-run | – (fewer than 5 values of m with a median of at least 500 ms) | – | 11 | 10: 616 s, 11: – | 500 ms |
 
-Rows without a curve: GPU-parallel simulated annealing (penalty QUBO, proprietary) on QOBLIB random (m 3–7) (attempted 4 of the 12 instances at m = 3); Parity Twine Optimizer (QAOA p = 1 + classical post-processing) on QOBLIB random (m 3–7) (attempted 3 of the 12 instances at m = 3); LR-QAOA p = 10, linear ramp (noiseless simulator) on QOBLIB random (m 3–7) (no instance solved); QAOA p = 1, angles optimised per instance (noiseless simulator) on QOBLIB random (m 3–7) (no instance solved); OR-Tools CP-SAT (slack minimisation) on QOBLIB planted (m 8–15) (no instance solved); Simulated annealing on the QUBO model on QOBLIB planted (m 8–15) (no instance solved); Lattice pre-conditioning + variational quantum sampling (IBM) on QOBLIB planted (m 8–15) (attempted 4 of the 12 instances at m = 8); Parity Twine Optimizer (QAOA p = 1 + classical post-processing) on QOBLIB planted (m 8–15) (attempted 1 of the 12 instances at m = 8); OR-Tools CP-SAT (slack minimisation) on Hidden planted (m 10–15) (no instance solved); Schroeppel–Shamir (Kempke & Koch), CPU build, QvsC rerun on Hidden planted (m 10–15) (no instance solved); Simulated annealing on the QUBO model on Hidden planted (m 10–15) (no instance solved).
+Rows without a curve: GPU-parallel simulated annealing (penalty QUBO, proprietary) on QOBLIB random (m 3–7) (attempted 4 of the 12 instances at m = 3); Parity Twine Optimizer (QAOA p = 1 + classical post-processing) on QOBLIB random (m 3–7) (attempted 3 of the 12 instances at m = 3); LR-QAOA p = 10, linear ramp (noiseless simulator) on QOBLIB random (m 3–7) (no instance solved); QAOA p = 1, angles optimised per instance (noiseless simulator) on QOBLIB random (m 3–7) (no instance solved); OR-Tools CP-SAT (slack minimisation) on QOBLIB planted (m 8–15) (no instance solved); Simulated annealing on the QUBO model on QOBLIB planted (m 8–15) (no instance solved); Lattice pre-conditioning + variational quantum sampling (IBM) on QOBLIB planted (m 8–15) (attempted 4 of the 12 instances at m = 8); Parity Twine Optimizer (QAOA p = 1 + classical post-processing) on QOBLIB planted (m 8–15) (attempted 1 of the 12 instances at m = 8); OR-Tools CP-SAT (slack minimisation) on Hidden planted (m 10–15) (no instance solved); OddWeave on Hidden planted (m 10–15) (attempted 9 of the 12 instances at m = 10); Schroeppel–Shamir (Kempke & Koch), CPU build, QvsC rerun on Hidden planted (m 10–15) (no instance solved); Simulated annealing on the QUBO model on Hidden planted (m 10–15) (no instance solved).
 
 ## Per-instance results
 
 ✓ = A x = b; a number = Σ|b − A x| of the submitted x (lower is better); R = reported solved, no solution published; ✗ = reported not solved, no solution published; empty = not attempted.
 
-| Instance | m | n | D | Track | ABS2 (GPU QUBO solver) | Gurobi 11 (binary linear program) | solvediophant (BKZ-40 + enumeration) | Schroeppel–Shamir, CPU+GPU | GPU-parallel simulated annealing (penalty QUBO, proprietary) | Parity Twine Optimizer (QAOA p = 1 + classical post-processing) | Lattice pre-conditioning + variational quantum sampling (IBM) | OR-Tools CP-SAT (slack minimisation) | Simulated annealing on the QUBO model | Schroeppel–Shamir (Kempke & Koch), CPU build, QvsC rerun | solvediophant (BKZ-40 + enumeration), QvsC rerun | LR-QAOA p = 10, linear ramp (noiseless simulator) | QAOA p = 1, angles optimised per instance (noiseless simulator) |
-|:--|--:|--:|--:|:--|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| ms_03_050_002 | 3 | 20 | 50 | solved | ✓ | R | ✓ | R | ✓ | ✓ |  | ✓ | ✓ | ✓ | ✓ | 2 | 3 |
-| ms_03_050_005 | 3 | 20 | 50 | solved | ✓ | R | ✓ | R | ✓ |  |  | ✓ | ✓ | ✓ | ✓ | 3 | 4 |
-| ms_03_050_007 | 3 | 20 | 50 | solved | ✓ | R | ✓ | R |  |  |  | ✓ | ✓ | ✓ | ✓ | 3 | 3 |
-| ms_03_050_009 | 3 | 20 | 50 | solved | ✓ | R | ✓ | R |  |  |  | ✓ | ✓ | ✓ | ✓ | 2 | 3 |
-| ms_03_100_001 | 3 | 20 | 100 | solved | ✓ | R | ✓ | R | ✓ |  |  | ✓ | ✓ | ✓ | ✓ | 4 | 3 |
-| ms_03_100_012 | 3 | 20 | 100 | solved | ✓ | R | ✓ | R | ✓ |  |  | ✓ | ✓ | ✓ | ✓ | 7 | 6 |
-| ms_03_100_019 | 3 | 20 | 100 | solved | ✓ | R | ✓ | R |  |  |  | ✓ | ✓ | ✓ | ✓ | 3 | 5 |
-| ms_03_100_022 | 3 | 20 | 100 | solved | ✓ | R | ✓ | R |  | ✓ |  | ✓ | ✓ | ✓ | ✓ | 5 | 6 |
-| ms_03_200_050 | 3 | 20 | 200 | solved | ✓ | R | ✓ | R |  |  |  | ✓ | ✓ | ✓ | ✓ | 10 | 16 |
-| ms_03_200_068 | 3 | 20 | 200 | solved | ✓ | R | ✓ | R |  |  |  | ✓ | ✓ | ✓ | ✓ | 7 | 17 |
-| ms_03_200_161 | 3 | 20 | 200 | solved | ✓ | R | ✓ | R |  |  |  | ✓ | ✓ | ✓ | ✓ | 13 | 13 |
-| ms_03_200_177 | 3 | 20 | 200 | solved | ✓ | R | ✓ | R |  | ✓ |  | ✓ | ✓ | ✓ | ✓ | 8 | 12 |
-| ms_04_050_001 | 4 | 30 | 50 | solved | ✓ | R | ✓ | R |  | 1 |  | ✓ | ✓ | ✓ | ✓ |  |  |
-| ms_04_050_003 | 4 | 30 | 50 | solved | ✓ | R | ✓ | R |  |  |  | ✓ | ✓ | ✓ | ✓ |  |  |
-| ms_04_050_004 | 4 | 30 | 50 | solved | ✓ | R | ✓ | R |  |  |  | ✓ | ✓ | ✓ | ✓ |  |  |
-| ms_04_050_005 | 4 | 30 | 50 | solved | ✓ | R | ✓ | R |  |  |  | ✓ | ✓ | ✓ | ✓ |  |  |
-| ms_04_100_003 | 4 | 30 | 100 | solved | ✓ | R | ✓ | R |  | 2 |  | ✓ | ✓ | ✓ | ✓ |  |  |
-| ms_04_100_009 | 4 | 30 | 100 | solved | ✓ | R | ✓ | R |  |  |  | ✓ | ✓ | ✓ | ✓ |  |  |
-| ms_04_100_013 | 4 | 30 | 100 | solved | ✓ | R | ✓ | R |  |  |  | ✓ | ✓ | ✓ | ✓ |  |  |
-| ms_04_100_015 | 4 | 30 | 100 | solved | ✓ | R | ✓ | R |  |  |  | ✓ | ✓ | ✓ | ✓ |  |  |
-| ms_04_200_030 | 4 | 30 | 200 | solved | ✓ | R | ✓ | R |  | 3 |  | ✓ | ✓ | ✓ | ✓ |  |  |
-| ms_04_200_150 | 4 | 30 | 200 | solved | ✓ | R | ✓ | R |  |  |  | ✓ | ✓ | ✓ | ✓ |  |  |
-| ms_04_200_174 | 4 | 30 | 200 | solved | ✓ | R | ✓ | R |  |  |  | ✓ | ✓ | ✓ | ✓ |  |  |
-| ms_04_200_176 | 4 | 30 | 200 | solved | ✓ | R | ✓ | R |  |  |  | ✓ | ✓ | ✓ | ✓ |  |  |
-| ms_05_050_001 | 5 | 40 | 50 | solved | ✓ | R | ✓ | R |  |  |  | 1 | ✓ | ✓ | ✓ |  |  |
-| ms_05_050_002 | 5 | 40 | 50 | solved | ✓ | R | ✓ | R |  |  |  | ✓ | ✓ | ✓ | ✓ |  |  |
-| ms_05_050_003 | 5 | 40 | 50 | solved | ✓ | R | ✓ | R |  |  |  | ✓ | ✓ | ✓ | ✓ |  |  |
-| ms_05_050_004 | 5 | 40 | 50 | solved | ✓ | R | ✓ | R |  |  |  | ✓ | ✓ | ✓ | ✓ |  |  |
-| ms_05_100_003 | 5 | 40 | 100 | solved | ✓ | R | ✓ | R |  | 3 |  | 2 | ✓ | ✓ | ✓ |  |  |
-| ms_05_100_006 | 5 | 40 | 100 | solved | ✓ | R | ✓ | R |  |  |  | 3 | 2 | ✓ | ✓ |  |  |
-| ms_05_100_013 | 5 | 40 | 100 | solved | ✓ | R | ✓ | R |  |  |  | 2 | ✓ | ✓ | ✓ |  |  |
-| ms_05_100_015 | 5 | 40 | 100 | solved | ✓ | R | ✓ | R |  |  |  | ✓ | 1 | ✓ | ✓ |  |  |
-| ms_05_200_070 | 5 | 40 | 200 | solved | ✓ | R | ✓ | R |  |  |  | 6 | 3 | ✓ | ✓ |  |  |
-| ms_05_200_095 | 5 | 40 | 200 | solved | ✓ | R | ✓ | R |  |  |  | 6 | 2 | ✓ | ✓ |  |  |
-| ms_05_200_180 | 5 | 40 | 200 | solved | ✓ | R | ✓ | R |  |  |  | 5 | 4 | ✓ | ✓ |  |  |
-| ms_05_200_199 | 5 | 40 | 200 | solved | ✓ | R | ✓ | R |  |  |  | 3 | 4 | ✓ | ✓ |  |  |
-| ms_06_050_001 | 6 | 50 | 50 | solved | ✓ | R | ✓ | R |  | 4 |  | 2 | 1 | ✓ | ✓ |  |  |
-| ms_06_050_002 | 6 | 50 | 50 | solved | ✓ | R | ✓ | R |  |  |  | 2 | 2 | ✓ | ✓ |  |  |
-| ms_06_050_003 | 6 | 50 | 50 | solved | ✓ | R | ✓ | R |  |  |  | 3 | 2 | ✓ | ✓ |  |  |
-| ms_06_050_004 | 6 | 50 | 50 | solved | ✓ | R | ✓ | R |  |  |  | 1 | 1 | ✓ | ✓ |  |  |
-| ms_06_100_002 | 6 | 50 | 100 | solved | 2 | R | ✓ | R |  |  |  | 6 | 5 | ✓ | ✓ |  |  |
-| ms_06_100_003 | 6 | 50 | 100 | solved | 1 | R | ✓ | R |  |  |  | 4 | 4 | ✓ | ✓ |  |  |
-| ms_06_100_005 | 6 | 50 | 100 | solved | 1 | R | ✓ | R |  |  |  | 3 | 7 | ✓ | ✓ |  |  |
-| ms_06_100_010 | 6 | 50 | 100 | solved | ✓ | R | ✓ | R |  |  |  | 4 | 3 | ✓ | ✓ |  |  |
-| ms_06_200_077 | 6 | 50 | 200 | solved | 3 | R | ✓ | R |  |  |  | 9 | 9 | ✓ | ✓ |  |  |
-| ms_06_200_104 | 6 | 50 | 200 | solved | 1 | R | ✓ | R |  |  |  | 12 | 11 | ✓ | ✓ |  |  |
-| ms_06_200_240 | 6 | 50 | 200 | solved | 2 | R | ✓ | R |  |  |  | 6 | 12 | ✓ | ✓ |  |  |
-| ms_06_200_289 | 6 | 50 | 200 | solved | ✓ | R | ✓ | R |  |  |  | 6 | 14 | ✓ | ✓ |  |  |
-| ms_07_050_001 | 7 | 60 | 50 | solved | 1 | R | ✓ | R |  | 9 |  | 5 | 5 | ✓ | ✓ |  |  |
-| ms_07_050_002 | 7 | 60 | 50 | solved | 2 | R | ✓ | R |  |  |  | 4 | 4 | ✓ | ✓ |  |  |
-| ms_07_050_003 | 7 | 60 | 50 | solved | 2 | R | ✓ | R |  |  |  | 3 | 4 | ✓ | ✓ |  |  |
-| ms_07_050_004 | 7 | 60 | 50 | solved | 1 | R | ✓ | R |  |  |  | 4 | 4 | ✓ | ✓ |  |  |
-| ms_07_100_002 | 7 | 60 | 100 | solved | 5 | R | ✓ | R |  |  |  | 7 | 8 | ✓ | ✓ |  |  |
-| ms_07_100_003 | 7 | 60 | 100 | solved | 5 | R | ✓ | R |  |  |  | 10 | 8 | ✓ | ✓ |  |  |
-| ms_07_100_005 | 7 | 60 | 100 | solved | 6 | R | ✓ | R |  |  |  | 13 | 12 | ✓ | ✓ |  |  |
-| ms_07_100_006 | 7 | 60 | 100 | solved | 4 | R | ✓ | R |  |  |  | 13 | 8 | ✓ | ✓ |  |  |
-| ms_07_200_248 | 7 | 60 | 200 | solved | 10 | R | ✓ | R |  |  | ✓ | 15 | 20 | ✓ | ✓ |  |  |
-| ms_07_200_370 | 7 | 60 | 200 | solved | 11 | R | ✓ | R |  |  | ✓ | 17 | 20 | ✓ | ✓ |  |  |
-| ms_07_200_398 | 7 | 60 | 200 | solved | 12 | R | ✓ | R |  |  | ✓ | 19 | 27 | ✓ | ✓ |  |  |
-| ms_07_200_500 | 7 | 60 | 200 | solved | 10 | R | ✓ | R |  |  | ✓ | 19 | 21 | ✓ | ✓ |  |  |
-| ms_08_050_000 | 8 | 70 | 50 | solved |  |  | ✓ | R |  |  |  | 6 | 6 | ✓ | ✓ |  |  |
-| ms_08_050_001 | 8 | 70 | 50 | solved |  |  | ✓ | R |  | 14 |  | 6 | 10 | ✓ | ✓ |  |  |
-| ms_08_050_002 | 8 | 70 | 50 | solved |  |  | ✓ | R |  |  |  | 6 | 8 | ✓ | ✓ |  |  |
-| ms_08_050_003 | 8 | 70 | 50 | solved |  |  | ✓ | R |  |  |  | 7 | 12 | ✓ | ✓ |  |  |
-| ms_08_100_000 | 8 | 70 | 100 | solved |  |  | ✓ | R |  |  |  | 12 | 20 | ✓ | ✓ |  |  |
-| ms_08_100_001 | 8 | 70 | 100 | solved |  |  | ✓ | R |  |  |  | 17 | 14 | ✓ | ✓ |  |  |
-| ms_08_100_002 | 8 | 70 | 100 | solved |  |  | ✓ | R |  |  |  | 15 | 20 | ✓ | ✓ |  |  |
-| ms_08_100_003 | 8 | 70 | 100 | solved |  |  | ✓ | R |  |  |  | 15 | 20 | ✓ | ✓ |  |  |
-| ms_08_200_000 | 8 | 70 | 200 | solved |  |  | ✓ | R |  |  | ✓ | 22 | 42 | ✓ | ✓ |  |  |
-| ms_08_200_001 | 8 | 70 | 200 | solved |  |  | ✓ | R |  |  | ✓ | 29 | 40 | ✗ | ✓ |  |  |
-| ms_08_200_002 | 8 | 70 | 200 | solved |  |  | ✓ | R |  |  | ✓ | 27 | 46 | ✓ | ✓ |  |  |
-| ms_08_200_003 | 8 | 70 | 200 | solved |  |  | ✓ | R |  |  | ✓ | 32 | 41 | ✗ | ✓ |  |  |
-| ms_09_050_000 | 9 | 80 | 50 | solved |  |  | ✓ | R |  |  |  | 13 | 12 | ✗ | ✓ |  |  |
-| ms_09_050_001 | 9 | 80 | 50 | solved |  |  | ✓ | R |  |  |  | 9 | 14 | ✓ | ✓ |  |  |
-| ms_09_050_002 | 9 | 80 | 50 | solved |  |  | ✓ | R |  |  |  | 10 | 14 | ✗ | ✓ |  |  |
-| ms_09_050_003 | 9 | 80 | 50 | solved |  |  | ✓ | R |  |  |  | 14 | 15 | ✗ | ✓ |  |  |
-| ms_09_100_000 | 9 | 80 | 100 | solved |  |  | ✓ | R |  |  |  | 30 | 30 | ✗ | ✓ |  |  |
-| ms_09_100_001 | 9 | 80 | 100 | solved |  |  | ✓ | R |  |  |  | 24 | 31 | ✗ | ✓ |  |  |
-| ms_09_100_002 | 9 | 80 | 100 | solved |  |  | ✓ | R |  |  |  | 25 | 31 | ✗ | ✓ |  |  |
-| ms_09_100_003 | 9 | 80 | 100 | solved |  |  | ✓ | R |  |  |  | 32 | 30 | ✗ | ✓ |  |  |
-| ms_09_200_000 | 9 | 80 | 200 | solved |  |  | ✓ | R |  |  | ✓ | 48 | 49 | ✗ | ✓ |  |  |
-| ms_09_200_001 | 9 | 80 | 200 | solved |  |  | ✓ | R |  |  | ✓ | 48 | 63 | ✗ | ✓ |  |  |
-| ms_09_200_002 | 9 | 80 | 200 | solved |  |  | ✓ | R |  |  | ✓ | 30 | 52 | ✗ | ✓ |  |  |
-| ms_09_200_003 | 9 | 80 | 200 | solved |  |  | ✓ | R |  |  | ✓ | 43 | 68 | ✗ | ✓ |  |  |
-| ms_10_050_000 | 10 | 90 | 50 | solved |  |  | ✓ | R |  |  |  | 20 | 20 | ✗ | ✓ |  |  |
-| ms_10_050_001 | 10 | 90 | 50 | solved |  |  | ✓ | R |  |  |  | 18 | 26 | ✗ | ✓ |  |  |
-| ms_10_050_002 | 10 | 90 | 50 | solved |  |  | ✓ | R |  |  |  | 17 | 18 | ✗ | ✓ |  |  |
-| ms_10_050_003 | 10 | 90 | 50 | solved |  |  | ✓ | R |  |  |  | 11 | 22 | ✗ | ✓ |  |  |
-| ms_10_100_000 | 10 | 90 | 100 | solved |  |  | ✓ | R |  |  |  | 33 | 50 | ✗ | ✓ |  |  |
-| ms_10_100_001 | 10 | 90 | 100 | solved |  |  | ✓ | R |  |  |  | 34 | 43 | ✗ | ✓ |  |  |
-| ms_10_100_002 | 10 | 90 | 100 | solved |  |  | ✓ | R |  |  |  | 37 | 49 | ✗ | ✓ |  |  |
-| ms_10_100_003 | 10 | 90 | 100 | solved |  |  | ✓ | R |  |  |  | 38 | 41 | ✗ | ✗ |  |  |
-| ms_10_200_000 | 10 | 90 | 200 | solved |  |  | ✓ |  |  |  | ✓ | 62 | 79 | ✗ | ✗ |  |  |
-| ms_10_200_001 | 10 | 90 | 200 | solved |  |  | ✓ |  |  |  | ✓ | 89 | 104 | ✗ | ✗ |  |  |
-| ms_10_200_002 | 10 | 90 | 200 | solved |  |  | ✓ |  |  |  | ✓ | 46 | 110 | ✗ | ✓ |  |  |
-| ms_10_200_003 | 10 | 90 | 200 | solved |  |  | ✓ |  |  |  | ✓ | 75 | 80 | ✗ | ✗ |  |  |
-| ms_11_050_000 | 11 | 100 | 50 | solved |  |  | ✓ | R |  |  |  | 18 | 23 | ✗ | ✓ |  |  |
-| ms_11_050_001 | 11 | 100 | 50 | solved |  |  | ✓ | R |  |  |  | 17 | 34 | ✗ | ✓ |  |  |
-| ms_11_050_002 | 11 | 100 | 50 | solved |  |  | ✓ | R |  |  |  | 22 | 23 | ✗ | ✓ |  |  |
-| ms_11_050_003 | 11 | 100 | 50 | solved |  |  | ✓ | R |  |  |  | 26 | 29 | ✗ | ✓ |  |  |
-| ms_11_100_000 | 11 | 100 | 100 | solved |  |  | ✓ |  |  |  |  | 41 | 61 | ✗ | ✗ |  |  |
-| ms_11_100_001 | 11 | 100 | 100 | solved |  |  | ✓ |  |  |  |  | 51 | 58 | ✗ | ✗ |  |  |
-| ms_11_100_002 | 11 | 100 | 100 | solved |  |  | ✓ |  |  |  |  | 49 | 55 | ✗ | ✗ |  |  |
-| ms_11_100_003 | 11 | 100 | 100 | solved |  |  | ✓ |  |  |  |  | 43 | 65 | ✗ | ✗ |  |  |
-| ms_11_200_000 | 11 | 100 | 200 | solved |  |  | ✓ |  |  |  |  | 105 | 133 | ✗ | ✗ |  |  |
-| ms_11_200_001 | 11 | 100 | 200 | solved |  |  | ✓ |  |  |  |  | 97 | 76 | ✗ | ✗ |  |  |
-| ms_11_200_002 | 11 | 100 | 200 | solved |  |  | ✓ |  |  |  |  | 81 | 138 | ✗ | ✗ |  |  |
-| ms_11_200_003 | 11 | 100 | 200 | solved |  |  | ✓ |  |  |  |  | 95 | 119 | ✗ | ✗ |  |  |
-| ms_12_050_000 | 12 | 110 | 50 | solved |  |  | ✓ |  |  |  |  | 31 | 39 | ✗ | ✓ |  |  |
-| ms_12_050_001 | 12 | 110 | 50 | solved |  |  | ✓ |  |  |  |  | 30 | 41 | ✗ | ✓ |  |  |
-| ms_12_050_002 | 12 | 110 | 50 | solved |  |  | ✓ |  |  |  |  | 33 | 39 | ✗ | ✓ |  |  |
-| ms_12_050_003 | 12 | 110 | 50 | solved |  |  | ✓ |  |  |  |  | 31 | 35 | ✗ | ✓ |  |  |
-| ms_12_100_000 | 12 | 110 | 100 | solved |  |  | ✓ |  |  |  |  | 53 | 62 | ✗ | ✗ |  |  |
-| ms_12_100_001 | 12 | 110 | 100 | solved |  |  | ✓ |  |  |  |  | 51 | 81 | ✗ | ✗ |  |  |
-| ms_12_100_002 | 12 | 110 | 100 | solved |  |  | ✓ |  |  |  |  | 67 | 80 | ✗ | ✗ |  |  |
-| ms_12_100_003 | 12 | 110 | 100 | open |  |  |  |  |  |  |  | 56 | 78 | ✗ | ✗ |  |  |
-| ms_12_200_000 | 12 | 110 | 200 | open |  |  |  |  |  |  |  | 136 | 140 | ✗ | ✗ |  |  |
-| ms_12_200_001 | 12 | 110 | 200 | open |  |  |  |  |  |  |  | 129 | 140 | ✗ | ✗ |  |  |
-| ms_12_200_002 | 12 | 110 | 200 | open |  |  |  |  |  |  |  | 93 | 157 | ✗ | ✗ |  |  |
-| ms_12_200_003 | 12 | 110 | 200 | open |  |  |  |  |  |  |  | 109 | 130 | ✗ | ✗ |  |  |
-| ms_13_050_000 | 13 | 120 | 50 | open |  |  |  |  |  |  |  | 41 | 35 | ✗ | ✗ |  |  |
-| ms_13_050_001 | 13 | 120 | 50 | open |  |  |  |  |  |  |  | 44 | 46 | ✗ | ✓ |  |  |
-| ms_13_050_002 | 13 | 120 | 50 | open |  |  |  |  |  |  |  | 42 | 40 | ✗ | ✗ |  |  |
-| ms_13_050_003 | 13 | 120 | 50 | open |  |  |  |  |  |  |  | 41 | 57 | ✗ | ✓ |  |  |
-| ms_13_100_000 | 13 | 120 | 100 | open |  |  |  |  |  |  |  | 76 | 93 | ✗ | ✗ |  |  |
-| ms_13_100_001 | 13 | 120 | 100 | open |  |  |  |  |  |  |  | 83 | 86 | ✗ | ✗ |  |  |
-| ms_13_100_002 | 13 | 120 | 100 | open |  |  |  |  |  |  |  | 91 | 90 | ✗ | ✗ |  |  |
-| ms_13_100_003 | 13 | 120 | 100 | open |  |  |  |  |  |  |  | 69 | 104 | ✗ | ✗ |  |  |
-| ms_13_200_000 | 13 | 120 | 200 | open |  |  |  |  |  |  |  | 134 | 183 | ✗ | ✗ |  |  |
-| ms_13_200_001 | 13 | 120 | 200 | open |  |  |  |  |  |  |  | 131 | 157 | ✗ | ✗ |  |  |
-| ms_13_200_002 | 13 | 120 | 200 | open |  |  |  |  |  |  |  | 154 | 202 | ✗ | ✗ |  |  |
-| ms_13_200_003 | 13 | 120 | 200 | open |  |  |  |  |  |  |  | 177 | 185 | ✗ | ✗ |  |  |
-| ms_14_050_000 | 14 | 130 | 50 | open |  |  |  |  |  |  |  | 49 | 58 | ✗ | ✗ |  |  |
-| ms_14_050_001 | 14 | 130 | 50 | open |  |  |  |  |  |  |  | 45 | 49 | ✗ | ✗ |  |  |
-| ms_14_050_002 | 14 | 130 | 50 | open |  |  |  |  |  |  |  | 43 | 51 | ✗ | ✗ |  |  |
-| ms_14_050_003 | 14 | 130 | 50 | open |  |  |  |  |  |  |  | 49 | 56 | ✗ | ✗ |  |  |
-| ms_14_100_000 | 14 | 130 | 100 | open |  |  |  |  |  |  |  | 82 | 100 | ✗ | ✗ |  |  |
-| ms_14_100_001 | 14 | 130 | 100 | open |  |  |  |  |  |  |  | 91 | 117 | ✗ | ✗ |  |  |
-| ms_14_100_002 | 14 | 130 | 100 | open |  |  |  |  |  |  |  | 99 | 76 | ✗ | ✗ |  |  |
-| ms_14_100_003 | 14 | 130 | 100 | open |  |  |  |  |  |  |  | 92 | 99 | ✗ | ✗ |  |  |
-| ms_14_200_000 | 14 | 130 | 200 | open |  |  |  |  |  |  |  | 217 | 236 | ✗ | ✗ |  |  |
-| ms_14_200_001 | 14 | 130 | 200 | open |  |  |  |  |  |  |  | 166 | 214 | ✗ | ✗ |  |  |
-| ms_14_200_002 | 14 | 130 | 200 | open |  |  |  |  |  |  |  | 211 | 260 | ✗ | ✗ |  |  |
-| ms_14_200_003 | 14 | 130 | 200 | open |  |  |  |  |  |  |  | 211 | 244 | ✗ | ✗ |  |  |
-| ms_15_050_000 | 15 | 140 | 50 | open |  |  |  |  |  |  |  | 76 | 74 | ✗ | ✗ |  |  |
-| ms_15_050_001 | 15 | 140 | 50 | open |  |  |  |  |  |  |  | 88 | 70 | ✗ | ✗ |  |  |
-| ms_15_050_002 | 15 | 140 | 50 | open |  |  |  |  |  |  |  | 102 | 66 | ✗ | ✗ |  |  |
-| ms_15_050_003 | 15 | 140 | 50 | open |  |  |  |  |  |  |  | 77 | 73 | ✗ | ✗ |  |  |
-| ms_15_100_000 | 15 | 140 | 100 | open |  |  |  |  |  |  |  | 216 | 146 | ✗ | ✗ |  |  |
-| ms_15_100_001 | 15 | 140 | 100 | open |  |  |  |  |  |  |  | 214 | 126 | ✗ | ✗ |  |  |
-| ms_15_100_002 | 15 | 140 | 100 | open |  |  |  |  |  |  |  | 217 | 146 | ✗ | ✗ |  |  |
-| ms_15_100_003 | 15 | 140 | 100 | open |  |  |  |  |  |  |  | 206 | 143 | ✗ | ✗ |  |  |
-| ms_15_200_000 | 15 | 140 | 200 | open |  |  |  |  |  |  |  | 354 | 305 | ✗ | ✗ |  |  |
-| ms_15_200_001 | 15 | 140 | 200 | open |  |  |  |  |  |  |  | 465 | 233 | ✗ | ✗ |  |  |
-| ms_15_200_002 | 15 | 140 | 200 | open |  |  |  |  |  |  |  | 332 | 319 | ✗ | ✗ |  |  |
-| ms_15_200_003 | 15 | 140 | 200 | open |  |  |  |  |  |  |  | 434 | 234 | ✗ | ✗ |  |  |
-| msh_10_050_000 | 10 | 90 | 50 | hidden |  |  |  |  |  |  |  | 14 | 16 | ✗ | ✓ |  |  |
-| msh_10_050_001 | 10 | 90 | 50 | hidden |  |  |  |  |  |  |  | 18 | 26 | ✗ | ✓ |  |  |
-| msh_10_050_002 | 10 | 90 | 50 | hidden |  |  |  |  |  |  |  | 7 | 22 | ✗ | ✓ |  |  |
-| msh_10_050_003 | 10 | 90 | 50 | hidden |  |  |  |  |  |  |  | 16 | 21 | ✗ | ✓ |  |  |
-| msh_10_100_000 | 10 | 90 | 100 | hidden |  |  |  |  |  |  |  | 32 | 32 | ✗ | ✓ |  |  |
-| msh_10_100_001 | 10 | 90 | 100 | hidden |  |  |  |  |  |  |  | 37 | 43 | ✗ | ✗ |  |  |
-| msh_10_100_002 | 10 | 90 | 100 | hidden |  |  |  |  |  |  |  | 34 | 42 | ✗ | ✗ |  |  |
-| msh_10_100_003 | 10 | 90 | 100 | hidden |  |  |  |  |  |  |  | 37 | 48 | ✗ | ✓ |  |  |
-| msh_10_200_000 | 10 | 90 | 200 | hidden |  |  |  |  |  |  |  | 66 | 82 | ✗ | ✓ |  |  |
-| msh_10_200_001 | 10 | 90 | 200 | hidden |  |  |  |  |  |  |  | 56 | 87 | ✗ | ✓ |  |  |
-| msh_10_200_002 | 10 | 90 | 200 | hidden |  |  |  |  |  |  |  | 68 | 84 | ✗ | ✗ |  |  |
-| msh_10_200_003 | 10 | 90 | 200 | hidden |  |  |  |  |  |  |  | 74 | 82 | ✗ | ✓ |  |  |
-| msh_11_050_000 | 11 | 100 | 50 | hidden |  |  |  |  |  |  |  | 20 | 22 | ✗ | ✓ |  |  |
-| msh_11_050_001 | 11 | 100 | 50 | hidden |  |  |  |  |  |  |  | 25 | 28 | ✗ | ✓ |  |  |
-| msh_11_050_002 | 11 | 100 | 50 | hidden |  |  |  |  |  |  |  | 21 | 25 | ✗ | ✓ |  |  |
-| msh_11_050_003 | 11 | 100 | 50 | hidden |  |  |  |  |  |  |  | 20 | 26 | ✗ | ✓ |  |  |
-| msh_11_100_000 | 11 | 100 | 100 | hidden |  |  |  |  |  |  |  | 49 | 59 | ✗ | ✓ |  |  |
-| msh_11_100_001 | 11 | 100 | 100 | hidden |  |  |  |  |  |  |  | 42 | 45 | ✗ | ✗ |  |  |
-| msh_11_100_002 | 11 | 100 | 100 | hidden |  |  |  |  |  |  |  | 41 | 47 | ✗ | ✓ |  |  |
-| msh_11_100_003 | 11 | 100 | 100 | hidden |  |  |  |  |  |  |  | 54 | 62 | ✗ | ✗ |  |  |
-| msh_11_200_000 | 11 | 100 | 200 | hidden |  |  |  |  |  |  |  | 100 | 134 | ✗ | ✗ |  |  |
-| msh_11_200_001 | 11 | 100 | 200 | hidden |  |  |  |  |  |  |  | 91 | 97 | ✗ | ✗ |  |  |
-| msh_11_200_002 | 11 | 100 | 200 | hidden |  |  |  |  |  |  |  | 90 | 125 | ✗ | ✗ |  |  |
-| msh_11_200_003 | 11 | 100 | 200 | hidden |  |  |  |  |  |  |  | 73 | 113 | ✗ | ✗ |  |  |
-| msh_12_050_000 | 12 | 110 | 50 | hidden |  |  |  |  |  |  |  | 32 | 38 | ✗ | ✓ |  |  |
-| msh_12_050_001 | 12 | 110 | 50 | hidden |  |  |  |  |  |  |  | 30 | 44 | ✗ | ✗ |  |  |
-| msh_12_050_002 | 12 | 110 | 50 | hidden |  |  |  |  |  |  |  | 32 | 30 | ✗ | ✓ |  |  |
-| msh_12_050_003 | 12 | 110 | 50 | hidden |  |  |  |  |  |  |  | 31 | 41 | ✗ | ✓ |  |  |
-| msh_12_100_000 | 12 | 110 | 100 | hidden |  |  |  |  |  |  |  | 72 | 67 | ✗ | ✗ |  |  |
-| msh_12_100_001 | 12 | 110 | 100 | hidden |  |  |  |  |  |  |  | 61 | 77 | ✗ | ✗ |  |  |
-| msh_12_100_002 | 12 | 110 | 100 | hidden |  |  |  |  |  |  |  | 45 | 73 | ✗ | ✗ |  |  |
-| msh_12_100_003 | 12 | 110 | 100 | hidden |  |  |  |  |  |  |  | 61 | 74 | ✗ | ✗ |  |  |
-| msh_12_200_000 | 12 | 110 | 200 | hidden |  |  |  |  |  |  |  | 139 | 123 | ✗ | ✗ |  |  |
-| msh_12_200_001 | 12 | 110 | 200 | hidden |  |  |  |  |  |  |  | 130 | 156 | ✗ | ✗ |  |  |
-| msh_12_200_002 | 12 | 110 | 200 | hidden |  |  |  |  |  |  |  | 138 | 143 | ✗ | ✗ |  |  |
-| msh_12_200_003 | 12 | 110 | 200 | hidden |  |  |  |  |  |  |  | 126 | 168 | ✗ | ✗ |  |  |
-| msh_13_050_000 | 13 | 120 | 50 | hidden |  |  |  |  |  |  |  | 42 | 50 | ✗ | ✓ |  |  |
-| msh_13_050_001 | 13 | 120 | 50 | hidden |  |  |  |  |  |  |  | 36 | 38 | ✗ | ✗ |  |  |
-| msh_13_050_002 | 13 | 120 | 50 | hidden |  |  |  |  |  |  |  | 41 | 46 | ✗ | ✗ |  |  |
-| msh_13_050_003 | 13 | 120 | 50 | hidden |  |  |  |  |  |  |  | 33 | 49 | ✗ | ✗ |  |  |
-| msh_13_100_000 | 13 | 120 | 100 | hidden |  |  |  |  |  |  |  | 76 | 82 | ✗ | ✗ |  |  |
-| msh_13_100_001 | 13 | 120 | 100 | hidden |  |  |  |  |  |  |  | 52 | 63 | ✗ | ✗ |  |  |
-| msh_13_100_002 | 13 | 120 | 100 | hidden |  |  |  |  |  |  |  | 80 | 86 | ✗ | ✗ |  |  |
-| msh_13_100_003 | 13 | 120 | 100 | hidden |  |  |  |  |  |  |  | 82 | 83 | ✗ | ✗ |  |  |
-| msh_13_200_000 | 13 | 120 | 200 | hidden |  |  |  |  |  |  |  | 167 | 210 | ✗ | ✗ |  |  |
-| msh_13_200_001 | 13 | 120 | 200 | hidden |  |  |  |  |  |  |  | 173 | 214 | ✗ | ✗ |  |  |
-| msh_13_200_002 | 13 | 120 | 200 | hidden |  |  |  |  |  |  |  | 160 | 219 | ✗ | ✗ |  |  |
-| msh_13_200_003 | 13 | 120 | 200 | hidden |  |  |  |  |  |  |  | 159 | 216 | ✗ | ✗ |  |  |
-| msh_14_050_000 | 14 | 130 | 50 | hidden |  |  |  |  |  |  |  | 51 | 53 | ✗ | ✗ |  |  |
-| msh_14_050_001 | 14 | 130 | 50 | hidden |  |  |  |  |  |  |  | 47 | 61 | ✗ | ✗ |  |  |
-| msh_14_050_002 | 14 | 130 | 50 | hidden |  |  |  |  |  |  |  | 54 | 59 | ✗ | ✗ |  |  |
-| msh_14_050_003 | 14 | 130 | 50 | hidden |  |  |  |  |  |  |  | 49 | 57 | ✗ | ✗ |  |  |
-| msh_14_100_000 | 14 | 130 | 100 | hidden |  |  |  |  |  |  |  | 107 | 118 | ✗ | ✗ |  |  |
-| msh_14_100_001 | 14 | 130 | 100 | hidden |  |  |  |  |  |  |  | 92 | 126 | ✗ | ✗ |  |  |
-| msh_14_100_002 | 14 | 130 | 100 | hidden |  |  |  |  |  |  |  | 92 | 112 | ✗ | ✗ |  |  |
-| msh_14_100_003 | 14 | 130 | 100 | hidden |  |  |  |  |  |  |  | 96 | 90 | ✗ | ✗ |  |  |
-| msh_14_200_000 | 14 | 130 | 200 | hidden |  |  |  |  |  |  |  | 178 | 210 | ✗ | ✗ |  |  |
-| msh_14_200_001 | 14 | 130 | 200 | hidden |  |  |  |  |  |  |  | 197 | 248 | ✗ | ✗ |  |  |
-| msh_14_200_002 | 14 | 130 | 200 | hidden |  |  |  |  |  |  |  | 195 | 282 | ✗ | ✗ |  |  |
-| msh_14_200_003 | 14 | 130 | 200 | hidden |  |  |  |  |  |  |  | 209 | 270 | ✗ | ✗ |  |  |
-| msh_15_050_000 | 15 | 140 | 50 | hidden |  |  |  |  |  |  |  | 103 | 55 | ✗ | ✗ |  |  |
-| msh_15_050_001 | 15 | 140 | 50 | hidden |  |  |  |  |  |  |  | 102 | 64 | ✗ | ✗ |  |  |
-| msh_15_050_002 | 15 | 140 | 50 | hidden |  |  |  |  |  |  |  | 92 | 59 | ✗ | ✗ |  |  |
-| msh_15_050_003 | 15 | 140 | 50 | hidden |  |  |  |  |  |  |  | 118 | 64 | ✗ | ✗ |  |  |
-| msh_15_100_000 | 15 | 140 | 100 | hidden |  |  |  |  |  |  |  | 213 | 131 | ✗ | ✗ |  |  |
-| msh_15_100_001 | 15 | 140 | 100 | hidden |  |  |  |  |  |  |  | 198 | 137 | ✗ | ✗ |  |  |
-| msh_15_100_002 | 15 | 140 | 100 | hidden |  |  |  |  |  |  |  | 201 | 135 | ✗ | ✗ |  |  |
-| msh_15_100_003 | 15 | 140 | 100 | hidden |  |  |  |  |  |  |  | 171 | 147 | ✗ | ✗ |  |  |
-| msh_15_200_000 | 15 | 140 | 200 | hidden |  |  |  |  |  |  |  | 399 | 334 | ✗ | ✗ |  |  |
-| msh_15_200_001 | 15 | 140 | 200 | hidden |  |  |  |  |  |  |  | 399 | 210 | ✗ | ✗ |  |  |
-| msh_15_200_002 | 15 | 140 | 200 | hidden |  |  |  |  |  |  |  | 429 | 313 | ✗ | ✗ |  |  |
-| msh_15_200_003 | 15 | 140 | 200 | hidden |  |  |  |  |  |  |  | 428 | 282 | ✗ | ✗ |  |  |
+| Instance | m | n | D | Track | ABS2 (GPU QUBO solver) | Gurobi 11 (binary linear program) | solvediophant (BKZ-40 + enumeration) | Schroeppel–Shamir, CPU+GPU | GPU-parallel simulated annealing (penalty QUBO, proprietary) | Parity Twine Optimizer (QAOA p = 1 + classical post-processing) | Lattice pre-conditioning + variational quantum sampling (IBM) | OR-Tools CP-SAT (slack minimisation) | Simulated annealing on the QUBO model | Schroeppel–Shamir (Kempke & Koch), CPU build, QvsC rerun | solvediophant (BKZ-40 + enumeration), QvsC rerun | LR-QAOA p = 10, linear ramp (noiseless simulator) | QAOA p = 1, angles optimised per instance (noiseless simulator) | OddWeave |
+|:--|--:|--:|--:|:--|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| ms_03_050_002 | 3 | 20 | 50 | solved | ✓ | R | ✓ | R | ✓ | ✓ |  | ✓ | ✓ | ✓ | ✓ | 2 | 3 |  |
+| ms_03_050_005 | 3 | 20 | 50 | solved | ✓ | R | ✓ | R | ✓ |  |  | ✓ | ✓ | ✓ | ✓ | 3 | 4 |  |
+| ms_03_050_007 | 3 | 20 | 50 | solved | ✓ | R | ✓ | R |  |  |  | ✓ | ✓ | ✓ | ✓ | 3 | 3 |  |
+| ms_03_050_009 | 3 | 20 | 50 | solved | ✓ | R | ✓ | R |  |  |  | ✓ | ✓ | ✓ | ✓ | 2 | 3 |  |
+| ms_03_100_001 | 3 | 20 | 100 | solved | ✓ | R | ✓ | R | ✓ |  |  | ✓ | ✓ | ✓ | ✓ | 4 | 3 |  |
+| ms_03_100_012 | 3 | 20 | 100 | solved | ✓ | R | ✓ | R | ✓ |  |  | ✓ | ✓ | ✓ | ✓ | 7 | 6 |  |
+| ms_03_100_019 | 3 | 20 | 100 | solved | ✓ | R | ✓ | R |  |  |  | ✓ | ✓ | ✓ | ✓ | 3 | 5 |  |
+| ms_03_100_022 | 3 | 20 | 100 | solved | ✓ | R | ✓ | R |  | ✓ |  | ✓ | ✓ | ✓ | ✓ | 5 | 6 |  |
+| ms_03_200_050 | 3 | 20 | 200 | solved | ✓ | R | ✓ | R |  |  |  | ✓ | ✓ | ✓ | ✓ | 10 | 16 |  |
+| ms_03_200_068 | 3 | 20 | 200 | solved | ✓ | R | ✓ | R |  |  |  | ✓ | ✓ | ✓ | ✓ | 7 | 17 |  |
+| ms_03_200_161 | 3 | 20 | 200 | solved | ✓ | R | ✓ | R |  |  |  | ✓ | ✓ | ✓ | ✓ | 13 | 13 |  |
+| ms_03_200_177 | 3 | 20 | 200 | solved | ✓ | R | ✓ | R |  | ✓ |  | ✓ | ✓ | ✓ | ✓ | 8 | 12 |  |
+| ms_04_050_001 | 4 | 30 | 50 | solved | ✓ | R | ✓ | R |  | 1 |  | ✓ | ✓ | ✓ | ✓ |  |  |  |
+| ms_04_050_003 | 4 | 30 | 50 | solved | ✓ | R | ✓ | R |  |  |  | ✓ | ✓ | ✓ | ✓ |  |  |  |
+| ms_04_050_004 | 4 | 30 | 50 | solved | ✓ | R | ✓ | R |  |  |  | ✓ | ✓ | ✓ | ✓ |  |  |  |
+| ms_04_050_005 | 4 | 30 | 50 | solved | ✓ | R | ✓ | R |  |  |  | ✓ | ✓ | ✓ | ✓ |  |  |  |
+| ms_04_100_003 | 4 | 30 | 100 | solved | ✓ | R | ✓ | R |  | 2 |  | ✓ | ✓ | ✓ | ✓ |  |  |  |
+| ms_04_100_009 | 4 | 30 | 100 | solved | ✓ | R | ✓ | R |  |  |  | ✓ | ✓ | ✓ | ✓ |  |  |  |
+| ms_04_100_013 | 4 | 30 | 100 | solved | ✓ | R | ✓ | R |  |  |  | ✓ | ✓ | ✓ | ✓ |  |  |  |
+| ms_04_100_015 | 4 | 30 | 100 | solved | ✓ | R | ✓ | R |  |  |  | ✓ | ✓ | ✓ | ✓ |  |  |  |
+| ms_04_200_030 | 4 | 30 | 200 | solved | ✓ | R | ✓ | R |  | 3 |  | ✓ | ✓ | ✓ | ✓ |  |  |  |
+| ms_04_200_150 | 4 | 30 | 200 | solved | ✓ | R | ✓ | R |  |  |  | ✓ | ✓ | ✓ | ✓ |  |  |  |
+| ms_04_200_174 | 4 | 30 | 200 | solved | ✓ | R | ✓ | R |  |  |  | ✓ | ✓ | ✓ | ✓ |  |  |  |
+| ms_04_200_176 | 4 | 30 | 200 | solved | ✓ | R | ✓ | R |  |  |  | ✓ | ✓ | ✓ | ✓ |  |  |  |
+| ms_05_050_001 | 5 | 40 | 50 | solved | ✓ | R | ✓ | R |  |  |  | 1 | ✓ | ✓ | ✓ |  |  |  |
+| ms_05_050_002 | 5 | 40 | 50 | solved | ✓ | R | ✓ | R |  |  |  | ✓ | ✓ | ✓ | ✓ |  |  |  |
+| ms_05_050_003 | 5 | 40 | 50 | solved | ✓ | R | ✓ | R |  |  |  | ✓ | ✓ | ✓ | ✓ |  |  |  |
+| ms_05_050_004 | 5 | 40 | 50 | solved | ✓ | R | ✓ | R |  |  |  | ✓ | ✓ | ✓ | ✓ |  |  |  |
+| ms_05_100_003 | 5 | 40 | 100 | solved | ✓ | R | ✓ | R |  | 3 |  | 2 | ✓ | ✓ | ✓ |  |  |  |
+| ms_05_100_006 | 5 | 40 | 100 | solved | ✓ | R | ✓ | R |  |  |  | 3 | 2 | ✓ | ✓ |  |  |  |
+| ms_05_100_013 | 5 | 40 | 100 | solved | ✓ | R | ✓ | R |  |  |  | 2 | ✓ | ✓ | ✓ |  |  |  |
+| ms_05_100_015 | 5 | 40 | 100 | solved | ✓ | R | ✓ | R |  |  |  | ✓ | 1 | ✓ | ✓ |  |  |  |
+| ms_05_200_070 | 5 | 40 | 200 | solved | ✓ | R | ✓ | R |  |  |  | 6 | 3 | ✓ | ✓ |  |  |  |
+| ms_05_200_095 | 5 | 40 | 200 | solved | ✓ | R | ✓ | R |  |  |  | 6 | 2 | ✓ | ✓ |  |  |  |
+| ms_05_200_180 | 5 | 40 | 200 | solved | ✓ | R | ✓ | R |  |  |  | 5 | 4 | ✓ | ✓ |  |  |  |
+| ms_05_200_199 | 5 | 40 | 200 | solved | ✓ | R | ✓ | R |  |  |  | 3 | 4 | ✓ | ✓ |  |  |  |
+| ms_06_050_001 | 6 | 50 | 50 | solved | ✓ | R | ✓ | R |  | 4 |  | 2 | 1 | ✓ | ✓ |  |  |  |
+| ms_06_050_002 | 6 | 50 | 50 | solved | ✓ | R | ✓ | R |  |  |  | 2 | 2 | ✓ | ✓ |  |  |  |
+| ms_06_050_003 | 6 | 50 | 50 | solved | ✓ | R | ✓ | R |  |  |  | 3 | 2 | ✓ | ✓ |  |  |  |
+| ms_06_050_004 | 6 | 50 | 50 | solved | ✓ | R | ✓ | R |  |  |  | 1 | 1 | ✓ | ✓ |  |  |  |
+| ms_06_100_002 | 6 | 50 | 100 | solved | 2 | R | ✓ | R |  |  |  | 6 | 5 | ✓ | ✓ |  |  |  |
+| ms_06_100_003 | 6 | 50 | 100 | solved | 1 | R | ✓ | R |  |  |  | 4 | 4 | ✓ | ✓ |  |  |  |
+| ms_06_100_005 | 6 | 50 | 100 | solved | 1 | R | ✓ | R |  |  |  | 3 | 7 | ✓ | ✓ |  |  |  |
+| ms_06_100_010 | 6 | 50 | 100 | solved | ✓ | R | ✓ | R |  |  |  | 4 | 3 | ✓ | ✓ |  |  |  |
+| ms_06_200_077 | 6 | 50 | 200 | solved | 3 | R | ✓ | R |  |  |  | 9 | 9 | ✓ | ✓ |  |  |  |
+| ms_06_200_104 | 6 | 50 | 200 | solved | 1 | R | ✓ | R |  |  |  | 12 | 11 | ✓ | ✓ |  |  |  |
+| ms_06_200_240 | 6 | 50 | 200 | solved | 2 | R | ✓ | R |  |  |  | 6 | 12 | ✓ | ✓ |  |  |  |
+| ms_06_200_289 | 6 | 50 | 200 | solved | ✓ | R | ✓ | R |  |  |  | 6 | 14 | ✓ | ✓ |  |  |  |
+| ms_07_050_001 | 7 | 60 | 50 | solved | 1 | R | ✓ | R |  | 9 |  | 5 | 5 | ✓ | ✓ |  |  |  |
+| ms_07_050_002 | 7 | 60 | 50 | solved | 2 | R | ✓ | R |  |  |  | 4 | 4 | ✓ | ✓ |  |  |  |
+| ms_07_050_003 | 7 | 60 | 50 | solved | 2 | R | ✓ | R |  |  |  | 3 | 4 | ✓ | ✓ |  |  |  |
+| ms_07_050_004 | 7 | 60 | 50 | solved | 1 | R | ✓ | R |  |  |  | 4 | 4 | ✓ | ✓ |  |  |  |
+| ms_07_100_002 | 7 | 60 | 100 | solved | 5 | R | ✓ | R |  |  |  | 7 | 8 | ✓ | ✓ |  |  |  |
+| ms_07_100_003 | 7 | 60 | 100 | solved | 5 | R | ✓ | R |  |  |  | 10 | 8 | ✓ | ✓ |  |  |  |
+| ms_07_100_005 | 7 | 60 | 100 | solved | 6 | R | ✓ | R |  |  |  | 13 | 12 | ✓ | ✓ |  |  |  |
+| ms_07_100_006 | 7 | 60 | 100 | solved | 4 | R | ✓ | R |  |  |  | 13 | 8 | ✓ | ✓ |  |  |  |
+| ms_07_200_248 | 7 | 60 | 200 | solved | 10 | R | ✓ | R |  |  | ✓ | 15 | 20 | ✓ | ✓ |  |  |  |
+| ms_07_200_370 | 7 | 60 | 200 | solved | 11 | R | ✓ | R |  |  | ✓ | 17 | 20 | ✓ | ✓ |  |  |  |
+| ms_07_200_398 | 7 | 60 | 200 | solved | 12 | R | ✓ | R |  |  | ✓ | 19 | 27 | ✓ | ✓ |  |  |  |
+| ms_07_200_500 | 7 | 60 | 200 | solved | 10 | R | ✓ | R |  |  | ✓ | 19 | 21 | ✓ | ✓ |  |  |  |
+| ms_08_050_000 | 8 | 70 | 50 | solved |  |  | ✓ | R |  |  |  | 6 | 6 | ✓ | ✓ |  |  |  |
+| ms_08_050_001 | 8 | 70 | 50 | solved |  |  | ✓ | R |  | 14 |  | 6 | 10 | ✓ | ✓ |  |  |  |
+| ms_08_050_002 | 8 | 70 | 50 | solved |  |  | ✓ | R |  |  |  | 6 | 8 | ✓ | ✓ |  |  |  |
+| ms_08_050_003 | 8 | 70 | 50 | solved |  |  | ✓ | R |  |  |  | 7 | 12 | ✓ | ✓ |  |  |  |
+| ms_08_100_000 | 8 | 70 | 100 | solved |  |  | ✓ | R |  |  |  | 12 | 20 | ✓ | ✓ |  |  |  |
+| ms_08_100_001 | 8 | 70 | 100 | solved |  |  | ✓ | R |  |  |  | 17 | 14 | ✓ | ✓ |  |  |  |
+| ms_08_100_002 | 8 | 70 | 100 | solved |  |  | ✓ | R |  |  |  | 15 | 20 | ✓ | ✓ |  |  |  |
+| ms_08_100_003 | 8 | 70 | 100 | solved |  |  | ✓ | R |  |  |  | 15 | 20 | ✓ | ✓ |  |  |  |
+| ms_08_200_000 | 8 | 70 | 200 | solved |  |  | ✓ | R |  |  | ✓ | 22 | 42 | ✓ | ✓ |  |  |  |
+| ms_08_200_001 | 8 | 70 | 200 | solved |  |  | ✓ | R |  |  | ✓ | 29 | 40 | ✗ | ✓ |  |  |  |
+| ms_08_200_002 | 8 | 70 | 200 | solved |  |  | ✓ | R |  |  | ✓ | 27 | 46 | ✓ | ✓ |  |  |  |
+| ms_08_200_003 | 8 | 70 | 200 | solved |  |  | ✓ | R |  |  | ✓ | 32 | 41 | ✗ | ✓ |  |  |  |
+| ms_09_050_000 | 9 | 80 | 50 | solved |  |  | ✓ | R |  |  |  | 13 | 12 | ✗ | ✓ |  |  |  |
+| ms_09_050_001 | 9 | 80 | 50 | solved |  |  | ✓ | R |  |  |  | 9 | 14 | ✓ | ✓ |  |  |  |
+| ms_09_050_002 | 9 | 80 | 50 | solved |  |  | ✓ | R |  |  |  | 10 | 14 | ✗ | ✓ |  |  |  |
+| ms_09_050_003 | 9 | 80 | 50 | solved |  |  | ✓ | R |  |  |  | 14 | 15 | ✗ | ✓ |  |  |  |
+| ms_09_100_000 | 9 | 80 | 100 | solved |  |  | ✓ | R |  |  |  | 30 | 30 | ✗ | ✓ |  |  |  |
+| ms_09_100_001 | 9 | 80 | 100 | solved |  |  | ✓ | R |  |  |  | 24 | 31 | ✗ | ✓ |  |  |  |
+| ms_09_100_002 | 9 | 80 | 100 | solved |  |  | ✓ | R |  |  |  | 25 | 31 | ✗ | ✓ |  |  |  |
+| ms_09_100_003 | 9 | 80 | 100 | solved |  |  | ✓ | R |  |  |  | 32 | 30 | ✗ | ✓ |  |  |  |
+| ms_09_200_000 | 9 | 80 | 200 | solved |  |  | ✓ | R |  |  | ✓ | 48 | 49 | ✗ | ✓ |  |  |  |
+| ms_09_200_001 | 9 | 80 | 200 | solved |  |  | ✓ | R |  |  | ✓ | 48 | 63 | ✗ | ✓ |  |  |  |
+| ms_09_200_002 | 9 | 80 | 200 | solved |  |  | ✓ | R |  |  | ✓ | 30 | 52 | ✗ | ✓ |  |  |  |
+| ms_09_200_003 | 9 | 80 | 200 | solved |  |  | ✓ | R |  |  | ✓ | 43 | 68 | ✗ | ✓ |  |  |  |
+| ms_10_050_000 | 10 | 90 | 50 | solved |  |  | ✓ | R |  |  |  | 20 | 20 | ✗ | ✓ |  |  |  |
+| ms_10_050_001 | 10 | 90 | 50 | solved |  |  | ✓ | R |  |  |  | 18 | 26 | ✗ | ✓ |  |  |  |
+| ms_10_050_002 | 10 | 90 | 50 | solved |  |  | ✓ | R |  |  |  | 17 | 18 | ✗ | ✓ |  |  |  |
+| ms_10_050_003 | 10 | 90 | 50 | solved |  |  | ✓ | R |  |  |  | 11 | 22 | ✗ | ✓ |  |  |  |
+| ms_10_100_000 | 10 | 90 | 100 | solved |  |  | ✓ | R |  |  |  | 33 | 50 | ✗ | ✓ |  |  |  |
+| ms_10_100_001 | 10 | 90 | 100 | solved |  |  | ✓ | R |  |  |  | 34 | 43 | ✗ | ✓ |  |  |  |
+| ms_10_100_002 | 10 | 90 | 100 | solved |  |  | ✓ | R |  |  |  | 37 | 49 | ✗ | ✓ |  |  |  |
+| ms_10_100_003 | 10 | 90 | 100 | solved |  |  | ✓ | R |  |  |  | 38 | 41 | ✗ | ✗ |  |  |  |
+| ms_10_200_000 | 10 | 90 | 200 | solved |  |  | ✓ |  |  |  | ✓ | 62 | 79 | ✗ | ✗ |  |  |  |
+| ms_10_200_001 | 10 | 90 | 200 | solved |  |  | ✓ |  |  |  | ✓ | 89 | 104 | ✗ | ✗ |  |  |  |
+| ms_10_200_002 | 10 | 90 | 200 | solved |  |  | ✓ |  |  |  | ✓ | 46 | 110 | ✗ | ✓ |  |  |  |
+| ms_10_200_003 | 10 | 90 | 200 | solved |  |  | ✓ |  |  |  | ✓ | 75 | 80 | ✗ | ✗ |  |  |  |
+| ms_11_050_000 | 11 | 100 | 50 | solved |  |  | ✓ | R |  |  |  | 18 | 23 | ✗ | ✓ |  |  |  |
+| ms_11_050_001 | 11 | 100 | 50 | solved |  |  | ✓ | R |  |  |  | 17 | 34 | ✗ | ✓ |  |  |  |
+| ms_11_050_002 | 11 | 100 | 50 | solved |  |  | ✓ | R |  |  |  | 22 | 23 | ✗ | ✓ |  |  |  |
+| ms_11_050_003 | 11 | 100 | 50 | solved |  |  | ✓ | R |  |  |  | 26 | 29 | ✗ | ✓ |  |  |  |
+| ms_11_100_000 | 11 | 100 | 100 | solved |  |  | ✓ |  |  |  |  | 41 | 61 | ✗ | ✗ |  |  |  |
+| ms_11_100_001 | 11 | 100 | 100 | solved |  |  | ✓ |  |  |  |  | 51 | 58 | ✗ | ✗ |  |  |  |
+| ms_11_100_002 | 11 | 100 | 100 | solved |  |  | ✓ |  |  |  |  | 49 | 55 | ✗ | ✗ |  |  |  |
+| ms_11_100_003 | 11 | 100 | 100 | solved |  |  | ✓ |  |  |  |  | 43 | 65 | ✗ | ✗ |  |  |  |
+| ms_11_200_000 | 11 | 100 | 200 | solved |  |  | ✓ |  |  |  |  | 105 | 133 | ✗ | ✗ |  |  |  |
+| ms_11_200_001 | 11 | 100 | 200 | solved |  |  | ✓ |  |  |  |  | 97 | 76 | ✗ | ✗ |  |  |  |
+| ms_11_200_002 | 11 | 100 | 200 | solved |  |  | ✓ |  |  |  |  | 81 | 138 | ✗ | ✗ |  |  |  |
+| ms_11_200_003 | 11 | 100 | 200 | solved |  |  | ✓ |  |  |  |  | 95 | 119 | ✗ | ✗ |  |  |  |
+| ms_12_050_000 | 12 | 110 | 50 | solved |  |  | ✓ |  |  |  |  | 31 | 39 | ✗ | ✓ |  |  |  |
+| ms_12_050_001 | 12 | 110 | 50 | solved |  |  | ✓ |  |  |  |  | 30 | 41 | ✗ | ✓ |  |  |  |
+| ms_12_050_002 | 12 | 110 | 50 | solved |  |  | ✓ |  |  |  |  | 33 | 39 | ✗ | ✓ |  |  |  |
+| ms_12_050_003 | 12 | 110 | 50 | solved |  |  | ✓ |  |  |  |  | 31 | 35 | ✗ | ✓ |  |  |  |
+| ms_12_100_000 | 12 | 110 | 100 | solved |  |  | ✓ |  |  |  |  | 53 | 62 | ✗ | ✗ |  |  |  |
+| ms_12_100_001 | 12 | 110 | 100 | solved |  |  | ✓ |  |  |  |  | 51 | 81 | ✗ | ✗ |  |  |  |
+| ms_12_100_002 | 12 | 110 | 100 | solved |  |  | ✓ |  |  |  |  | 67 | 80 | ✗ | ✗ |  |  |  |
+| ms_12_100_003 | 12 | 110 | 100 | open |  |  |  |  |  |  |  | 56 | 78 | ✗ | ✗ |  |  |  |
+| ms_12_200_000 | 12 | 110 | 200 | open |  |  |  |  |  |  |  | 136 | 140 | ✗ | ✗ |  |  |  |
+| ms_12_200_001 | 12 | 110 | 200 | open |  |  |  |  |  |  |  | 129 | 140 | ✗ | ✗ |  |  |  |
+| ms_12_200_002 | 12 | 110 | 200 | open |  |  |  |  |  |  |  | 93 | 157 | ✗ | ✗ |  |  |  |
+| ms_12_200_003 | 12 | 110 | 200 | open |  |  |  |  |  |  |  | 109 | 130 | ✗ | ✗ |  |  |  |
+| ms_13_050_000 | 13 | 120 | 50 | open |  |  |  |  |  |  |  | 41 | 35 | ✗ | ✗ |  |  |  |
+| ms_13_050_001 | 13 | 120 | 50 | open |  |  |  |  |  |  |  | 44 | 46 | ✗ | ✓ |  |  |  |
+| ms_13_050_002 | 13 | 120 | 50 | open |  |  |  |  |  |  |  | 42 | 40 | ✗ | ✗ |  |  |  |
+| ms_13_050_003 | 13 | 120 | 50 | open |  |  |  |  |  |  |  | 41 | 57 | ✗ | ✓ |  |  |  |
+| ms_13_100_000 | 13 | 120 | 100 | open |  |  |  |  |  |  |  | 76 | 93 | ✗ | ✗ |  |  |  |
+| ms_13_100_001 | 13 | 120 | 100 | open |  |  |  |  |  |  |  | 83 | 86 | ✗ | ✗ |  |  |  |
+| ms_13_100_002 | 13 | 120 | 100 | open |  |  |  |  |  |  |  | 91 | 90 | ✗ | ✗ |  |  |  |
+| ms_13_100_003 | 13 | 120 | 100 | open |  |  |  |  |  |  |  | 69 | 104 | ✗ | ✗ |  |  |  |
+| ms_13_200_000 | 13 | 120 | 200 | open |  |  |  |  |  |  |  | 134 | 183 | ✗ | ✗ |  |  |  |
+| ms_13_200_001 | 13 | 120 | 200 | open |  |  |  |  |  |  |  | 131 | 157 | ✗ | ✗ |  |  |  |
+| ms_13_200_002 | 13 | 120 | 200 | open |  |  |  |  |  |  |  | 154 | 202 | ✗ | ✗ |  |  |  |
+| ms_13_200_003 | 13 | 120 | 200 | open |  |  |  |  |  |  |  | 177 | 185 | ✗ | ✗ |  |  |  |
+| ms_14_050_000 | 14 | 130 | 50 | open |  |  |  |  |  |  |  | 49 | 58 | ✗ | ✗ |  |  |  |
+| ms_14_050_001 | 14 | 130 | 50 | open |  |  |  |  |  |  |  | 45 | 49 | ✗ | ✗ |  |  |  |
+| ms_14_050_002 | 14 | 130 | 50 | open |  |  |  |  |  |  |  | 43 | 51 | ✗ | ✗ |  |  |  |
+| ms_14_050_003 | 14 | 130 | 50 | open |  |  |  |  |  |  |  | 49 | 56 | ✗ | ✗ |  |  |  |
+| ms_14_100_000 | 14 | 130 | 100 | open |  |  |  |  |  |  |  | 82 | 100 | ✗ | ✗ |  |  |  |
+| ms_14_100_001 | 14 | 130 | 100 | open |  |  |  |  |  |  |  | 91 | 117 | ✗ | ✗ |  |  |  |
+| ms_14_100_002 | 14 | 130 | 100 | open |  |  |  |  |  |  |  | 99 | 76 | ✗ | ✗ |  |  |  |
+| ms_14_100_003 | 14 | 130 | 100 | open |  |  |  |  |  |  |  | 92 | 99 | ✗ | ✗ |  |  |  |
+| ms_14_200_000 | 14 | 130 | 200 | open |  |  |  |  |  |  |  | 217 | 236 | ✗ | ✗ |  |  |  |
+| ms_14_200_001 | 14 | 130 | 200 | open |  |  |  |  |  |  |  | 166 | 214 | ✗ | ✗ |  |  |  |
+| ms_14_200_002 | 14 | 130 | 200 | open |  |  |  |  |  |  |  | 211 | 260 | ✗ | ✗ |  |  |  |
+| ms_14_200_003 | 14 | 130 | 200 | open |  |  |  |  |  |  |  | 211 | 244 | ✗ | ✗ |  |  |  |
+| ms_15_050_000 | 15 | 140 | 50 | open |  |  |  |  |  |  |  | 76 | 74 | ✗ | ✗ |  |  |  |
+| ms_15_050_001 | 15 | 140 | 50 | open |  |  |  |  |  |  |  | 88 | 70 | ✗ | ✗ |  |  |  |
+| ms_15_050_002 | 15 | 140 | 50 | open |  |  |  |  |  |  |  | 102 | 66 | ✗ | ✗ |  |  |  |
+| ms_15_050_003 | 15 | 140 | 50 | open |  |  |  |  |  |  |  | 77 | 73 | ✗ | ✗ |  |  |  |
+| ms_15_100_000 | 15 | 140 | 100 | open |  |  |  |  |  |  |  | 216 | 146 | ✗ | ✗ |  |  |  |
+| ms_15_100_001 | 15 | 140 | 100 | open |  |  |  |  |  |  |  | 214 | 126 | ✗ | ✗ |  |  |  |
+| ms_15_100_002 | 15 | 140 | 100 | open |  |  |  |  |  |  |  | 217 | 146 | ✗ | ✗ |  |  |  |
+| ms_15_100_003 | 15 | 140 | 100 | open |  |  |  |  |  |  |  | 206 | 143 | ✗ | ✗ |  |  |  |
+| ms_15_200_000 | 15 | 140 | 200 | open |  |  |  |  |  |  |  | 354 | 305 | ✗ | ✗ |  |  |  |
+| ms_15_200_001 | 15 | 140 | 200 | open |  |  |  |  |  |  |  | 465 | 233 | ✗ | ✗ |  |  |  |
+| ms_15_200_002 | 15 | 140 | 200 | open |  |  |  |  |  |  |  | 332 | 319 | ✗ | ✗ |  |  |  |
+| ms_15_200_003 | 15 | 140 | 200 | open |  |  |  |  |  |  |  | 434 | 234 | ✗ | ✗ |  |  |  |
+| msh_10_050_000 | 10 | 90 | 50 | hidden |  |  |  |  |  |  |  | 14 | 16 | ✗ | ✓ |  |  | ✓ |
+| msh_10_050_001 | 10 | 90 | 50 | hidden |  |  |  |  |  |  |  | 18 | 26 | ✗ | ✓ |  |  | ✓ |
+| msh_10_050_002 | 10 | 90 | 50 | hidden |  |  |  |  |  |  |  | 7 | 22 | ✗ | ✓ |  |  | ✓ |
+| msh_10_050_003 | 10 | 90 | 50 | hidden |  |  |  |  |  |  |  | 16 | 21 | ✗ | ✓ |  |  | ✓ |
+| msh_10_100_000 | 10 | 90 | 100 | hidden |  |  |  |  |  |  |  | 32 | 32 | ✗ | ✓ |  |  | ✓ |
+| msh_10_100_001 | 10 | 90 | 100 | hidden |  |  |  |  |  |  |  | 37 | 43 | ✗ | ✗ |  |  | ✓ |
+| msh_10_100_002 | 10 | 90 | 100 | hidden |  |  |  |  |  |  |  | 34 | 42 | ✗ | ✗ |  |  | ✓ |
+| msh_10_100_003 | 10 | 90 | 100 | hidden |  |  |  |  |  |  |  | 37 | 48 | ✗ | ✓ |  |  | ✓ |
+| msh_10_200_000 | 10 | 90 | 200 | hidden |  |  |  |  |  |  |  | 66 | 82 | ✗ | ✓ |  |  |  |
+| msh_10_200_001 | 10 | 90 | 200 | hidden |  |  |  |  |  |  |  | 56 | 87 | ✗ | ✓ |  |  |  |
+| msh_10_200_002 | 10 | 90 | 200 | hidden |  |  |  |  |  |  |  | 68 | 84 | ✗ | ✗ |  |  | ✓ |
+| msh_10_200_003 | 10 | 90 | 200 | hidden |  |  |  |  |  |  |  | 74 | 82 | ✗ | ✓ |  |  |  |
+| msh_11_050_000 | 11 | 100 | 50 | hidden |  |  |  |  |  |  |  | 20 | 22 | ✗ | ✓ |  |  | ✓ |
+| msh_11_050_001 | 11 | 100 | 50 | hidden |  |  |  |  |  |  |  | 25 | 28 | ✗ | ✓ |  |  | ✓ |
+| msh_11_050_002 | 11 | 100 | 50 | hidden |  |  |  |  |  |  |  | 21 | 25 | ✗ | ✓ |  |  | ✓ |
+| msh_11_050_003 | 11 | 100 | 50 | hidden |  |  |  |  |  |  |  | 20 | 26 | ✗ | ✓ |  |  | ✓ |
+| msh_11_100_000 | 11 | 100 | 100 | hidden |  |  |  |  |  |  |  | 49 | 59 | ✗ | ✓ |  |  | ✓ |
+| msh_11_100_001 | 11 | 100 | 100 | hidden |  |  |  |  |  |  |  | 42 | 45 | ✗ | ✗ |  |  | ✓ |
+| msh_11_100_002 | 11 | 100 | 100 | hidden |  |  |  |  |  |  |  | 41 | 47 | ✗ | ✓ |  |  | ✓ |
+| msh_11_100_003 | 11 | 100 | 100 | hidden |  |  |  |  |  |  |  | 54 | 62 | ✗ | ✗ |  |  | ✓ |
+| msh_11_200_000 | 11 | 100 | 200 | hidden |  |  |  |  |  |  |  | 100 | 134 | ✗ | ✗ |  |  | ✓ |
+| msh_11_200_001 | 11 | 100 | 200 | hidden |  |  |  |  |  |  |  | 91 | 97 | ✗ | ✗ |  |  | ✓ |
+| msh_11_200_002 | 11 | 100 | 200 | hidden |  |  |  |  |  |  |  | 90 | 125 | ✗ | ✗ |  |  | 9 |
+| msh_11_200_003 | 11 | 100 | 200 | hidden |  |  |  |  |  |  |  | 73 | 113 | ✗ | ✗ |  |  | ✓ |
+| msh_12_050_000 | 12 | 110 | 50 | hidden |  |  |  |  |  |  |  | 32 | 38 | ✗ | ✓ |  |  | ✓ |
+| msh_12_050_001 | 12 | 110 | 50 | hidden |  |  |  |  |  |  |  | 30 | 44 | ✗ | ✗ |  |  | ✓ |
+| msh_12_050_002 | 12 | 110 | 50 | hidden |  |  |  |  |  |  |  | 32 | 30 | ✗ | ✓ |  |  | ✓ |
+| msh_12_050_003 | 12 | 110 | 50 | hidden |  |  |  |  |  |  |  | 31 | 41 | ✗ | ✓ |  |  | ✓ |
+| msh_12_100_000 | 12 | 110 | 100 | hidden |  |  |  |  |  |  |  | 72 | 67 | ✗ | ✗ |  |  | 12 |
+| msh_12_100_001 | 12 | 110 | 100 | hidden |  |  |  |  |  |  |  | 61 | 77 | ✗ | ✗ |  |  | 9 |
+| msh_12_100_002 | 12 | 110 | 100 | hidden |  |  |  |  |  |  |  | 45 | 73 | ✗ | ✗ |  |  | 6 |
+| msh_12_100_003 | 12 | 110 | 100 | hidden |  |  |  |  |  |  |  | 61 | 74 | ✗ | ✗ |  |  | 10 |
+| msh_12_200_000 | 12 | 110 | 200 | hidden |  |  |  |  |  |  |  | 139 | 123 | ✗ | ✗ |  |  | 16 |
+| msh_12_200_001 | 12 | 110 | 200 | hidden |  |  |  |  |  |  |  | 130 | 156 | ✗ | ✗ |  |  | ✓ |
+| msh_12_200_002 | 12 | 110 | 200 | hidden |  |  |  |  |  |  |  | 138 | 143 | ✗ | ✗ |  |  | 27 |
+| msh_12_200_003 | 12 | 110 | 200 | hidden |  |  |  |  |  |  |  | 126 | 168 | ✗ | ✗ |  |  | ✓ |
+| msh_13_050_000 | 13 | 120 | 50 | hidden |  |  |  |  |  |  |  | 42 | 50 | ✗ | ✓ |  |  | ✓ |
+| msh_13_050_001 | 13 | 120 | 50 | hidden |  |  |  |  |  |  |  | 36 | 38 | ✗ | ✗ |  |  | ✓ |
+| msh_13_050_002 | 13 | 120 | 50 | hidden |  |  |  |  |  |  |  | 41 | 46 | ✗ | ✗ |  |  | ✓ |
+| msh_13_050_003 | 13 | 120 | 50 | hidden |  |  |  |  |  |  |  | 33 | 49 | ✗ | ✗ |  |  | 8 |
+| msh_13_100_000 | 13 | 120 | 100 | hidden |  |  |  |  |  |  |  | 76 | 82 | ✗ | ✗ |  |  | 12 |
+| msh_13_100_001 | 13 | 120 | 100 | hidden |  |  |  |  |  |  |  | 52 | 63 | ✗ | ✗ |  |  | 14 |
+| msh_13_100_002 | 13 | 120 | 100 | hidden |  |  |  |  |  |  |  | 80 | 86 | ✗ | ✗ |  |  | 13 |
+| msh_13_100_003 | 13 | 120 | 100 | hidden |  |  |  |  |  |  |  | 82 | 83 | ✗ | ✗ |  |  | 11 |
+| msh_13_200_000 | 13 | 120 | 200 | hidden |  |  |  |  |  |  |  | 167 | 210 | ✗ | ✗ |  |  | 22 |
+| msh_13_200_001 | 13 | 120 | 200 | hidden |  |  |  |  |  |  |  | 173 | 214 | ✗ | ✗ |  |  | 27 |
+| msh_13_200_002 | 13 | 120 | 200 | hidden |  |  |  |  |  |  |  | 160 | 219 | ✗ | ✗ |  |  | 27 |
+| msh_13_200_003 | 13 | 120 | 200 | hidden |  |  |  |  |  |  |  | 159 | 216 | ✗ | ✗ |  |  | 23 |
+| msh_14_050_000 | 14 | 130 | 50 | hidden |  |  |  |  |  |  |  | 51 | 53 | ✗ | ✗ |  |  | ✓ |
+| msh_14_050_001 | 14 | 130 | 50 | hidden |  |  |  |  |  |  |  | 47 | 61 | ✗ | ✗ |  |  | 12 |
+| msh_14_050_002 | 14 | 130 | 50 | hidden |  |  |  |  |  |  |  | 54 | 59 | ✗ | ✗ |  |  | 10 |
+| msh_14_050_003 | 14 | 130 | 50 | hidden |  |  |  |  |  |  |  | 49 | 57 | ✗ | ✗ |  |  | 10 |
+| msh_14_100_000 | 14 | 130 | 100 | hidden |  |  |  |  |  |  |  | 107 | 118 | ✗ | ✗ |  |  | 20 |
+| msh_14_100_001 | 14 | 130 | 100 | hidden |  |  |  |  |  |  |  | 92 | 126 | ✗ | ✗ |  |  | 19 |
+| msh_14_100_002 | 14 | 130 | 100 | hidden |  |  |  |  |  |  |  | 92 | 112 | ✗ | ✗ |  |  | 19 |
+| msh_14_100_003 | 14 | 130 | 100 | hidden |  |  |  |  |  |  |  | 96 | 90 | ✗ | ✗ |  |  | 24 |
+| msh_14_200_000 | 14 | 130 | 200 | hidden |  |  |  |  |  |  |  | 178 | 210 | ✗ | ✗ |  |  | 30 |
+| msh_14_200_001 | 14 | 130 | 200 | hidden |  |  |  |  |  |  |  | 197 | 248 | ✗ | ✗ |  |  | 46 |
+| msh_14_200_002 | 14 | 130 | 200 | hidden |  |  |  |  |  |  |  | 195 | 282 | ✗ | ✗ |  |  | 27 |
+| msh_14_200_003 | 14 | 130 | 200 | hidden |  |  |  |  |  |  |  | 209 | 270 | ✗ | ✗ |  |  | 40 |
+| msh_15_050_000 | 15 | 140 | 50 | hidden |  |  |  |  |  |  |  | 103 | 55 | ✗ | ✗ |  |  | 11 |
+| msh_15_050_001 | 15 | 140 | 50 | hidden |  |  |  |  |  |  |  | 102 | 64 | ✗ | ✗ |  |  | 14 |
+| msh_15_050_002 | 15 | 140 | 50 | hidden |  |  |  |  |  |  |  | 92 | 59 | ✗ | ✗ |  |  | 15 |
+| msh_15_050_003 | 15 | 140 | 50 | hidden |  |  |  |  |  |  |  | 118 | 64 | ✗ | ✗ |  |  | 11 |
+| msh_15_100_000 | 15 | 140 | 100 | hidden |  |  |  |  |  |  |  | 213 | 131 | ✗ | ✗ |  |  | 18 |
+| msh_15_100_001 | 15 | 140 | 100 | hidden |  |  |  |  |  |  |  | 198 | 137 | ✗ | ✗ |  |  | 25 |
+| msh_15_100_002 | 15 | 140 | 100 | hidden |  |  |  |  |  |  |  | 201 | 135 | ✗ | ✗ |  |  | 23 |
+| msh_15_100_003 | 15 | 140 | 100 | hidden |  |  |  |  |  |  |  | 171 | 147 | ✗ | ✗ |  |  | 26 |
+| msh_15_200_000 | 15 | 140 | 200 | hidden |  |  |  |  |  |  |  | 399 | 334 | ✗ | ✗ |  |  | 57 |
+| msh_15_200_001 | 15 | 140 | 200 | hidden |  |  |  |  |  |  |  | 399 | 210 | ✗ | ✗ |  |  | 52 |
+| msh_15_200_002 | 15 | 140 | 200 | hidden |  |  |  |  |  |  |  | 429 | 313 | ✗ | ✗ |  |  | 41 |
+| msh_15_200_003 | 15 | 140 | 200 | hidden |  |  |  |  |  |  |  | 428 | 282 | ✗ | ✗ |  |  | 45 |

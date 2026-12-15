@@ -2023,6 +2023,60 @@
   ],
   "hidden": [
    {
+    "id": "2026-12-14_oddweave_lyjlcbhtq",
+    "method": "OddWeave",
+    "paradigm": "classical",
+    "paradigm_label": "classical",
+    "platform": "",
+    "authors": "lyjlcbhtq",
+    "hardware": "Intel Core i7-13700H",
+    "time_limit": 480,
+    "budget": "480 s",
+    "source": "verified",
+    "verified": true,
+    "hits": 30,
+    "with_target": 72,
+    "attempted": 69,
+    "total": 72,
+    "gap": 0.022530787565605937,
+    "gap_ci": [
+     0.01756327235034768,
+     0.027510619310511946
+    ],
+    "tts": 7.61893025,
+    "tts_n": 30,
+    "tts_ci": [
+     2.81867455,
+     22.5277782
+    ],
+    "measured": false,
+    "runs": "1 (deterministic)",
+    "n_runs": 1,
+    "timing": {
+     "total": 163.5146337
+    },
+    "bands": {
+     "8-11": [
+      20,
+      21,
+      24
+     ],
+     "12-15": [
+      10,
+      48,
+      48
+     ]
+    },
+    "miss_l2": 75.92307692307692,
+    "miss_rows": 10.076923076923077,
+    "runs_ok": 0,
+    "runs_all": 0,
+    "qpu": null,
+    "note": "",
+    "reference": "",
+    "time_resolution": null
+   },
+   {
     "id": "2026-12-04_solvediophant_qvsc-baselines",
     "method": "solvediophant (BKZ-40 + enumeration), QvsC rerun",
     "paradigm": "classical",
@@ -3017,6 +3071,15 @@
     ],
     "rows": [
      [
+      "OddWeave",
+      "20/24 (21 attempted)",
+      "10/48",
+      "10.08",
+      "75.9",
+      "\u2013",
+      "\u2013"
+     ],
+     [
       "solvediophant (BKZ-40 + enumeration), QvsC rerun",
       "15/24",
       "4/48",
@@ -3082,7 +3145,22 @@
     "n_runs": 1,
     "time_resolution": 0.05
    },
-   "reported": null,
+   "reported": {
+    "id": "2026-12-14_oddweave_lyjlcbhtq",
+    "method": "OddWeave",
+    "paradigm": "classical",
+    "paradigm_label": "classical",
+    "source": "verified",
+    "measured": false,
+    "hits": 30,
+    "attempted": 69,
+    "with_target": 72,
+    "tts": 7.61893025,
+    "tts_n": 30,
+    "runs": "1 (deterministic)",
+    "n_runs": 1,
+    "time_resolution": null
+   },
    "classical_rows": 4,
    "classical_all": 0,
    "quantum": [],
@@ -4161,6 +4239,13 @@
    "paradigm": "classical",
    "family": "hidden",
    "reason": "no instance solved"
+  },
+  {
+   "id": "2026-12-14_oddweave_lyjlcbhtq",
+   "method": "OddWeave",
+   "paradigm": "classical",
+   "family": "hidden",
+   "reason": "attempted 9 of the 12 instances at m = 10"
   },
   {
    "id": "2026-12-04_schroeppel-shamir-cpu_qvsc-baselines",
