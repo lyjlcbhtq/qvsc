@@ -186,6 +186,64 @@
     "note": ""
    },
    {
+    "id": "2026-12-14_lantern_lyjlcbhtq",
+    "method": "Lantern",
+    "paradigm": "classical",
+    "paradigm_label": "classical",
+    "platform": "",
+    "authors": "lyjlcbhtq",
+    "hardware": "Intel Core i7-13700H",
+    "time_limit": 300,
+    "budget": "300 s",
+    "source": "verified",
+    "verified": true,
+    "hits": 210,
+    "with_target": 401,
+    "attempted": 210,
+    "total": 401,
+    "gap": 0.0,
+    "gap_ci": [
+     0.0,
+     0.0
+    ],
+    "tts": 0.00906415,
+    "tts_n": 210,
+    "tts_ci": [
+     0.0076423,
+     0.010349299999999999
+    ],
+    "measured": false,
+    "runs": "1 (deterministic)",
+    "n_runs": 1,
+    "robust": {
+     "instances": 210,
+     "mean_p": 1.0,
+     "median_run_hits": 210,
+     "best_hits": 210,
+     "with_target": 401,
+     "wilson_best": [
+      0.47481492827991456,
+      0.5721170239280016
+     ],
+     "wilson_median": [
+      0.47481492827991456,
+      0.5721170239280016
+     ],
+     "all_runs_hits": 210,
+     "time_iqr": [
+      0.0063174749999999995,
+      0.01402125
+     ],
+     "tts99": null
+    },
+    "timing": {
+     "total": 0.02178145
+    },
+    "link": "",
+    "where": "",
+    "note": ""
+   },
+   {
     "id": "ref:literature/mqlib-best",
     "method": "MQLib: best of 37 Max-Cut/QUBO heuristics (Dunning, Gupta & Silberholz)",
     "paradigm": "classical",
@@ -945,6 +1003,64 @@
     "note": "Per instance, the best final objective over the 37 heuristics and 5 seeds of MQLib's study, with its short per-instance time limit. MQLib records no time to target. A record of the standard heuristics at short budgets, not of the state of the art: see BASELINES.md."
    },
    {
+    "id": "2026-12-14_lantern_lyjlcbhtq",
+    "method": "Lantern",
+    "paradigm": "classical",
+    "paradigm_label": "classical",
+    "platform": "",
+    "authors": "lyjlcbhtq",
+    "hardware": "Intel Core i7-13700H",
+    "time_limit": 300,
+    "budget": "300 s",
+    "source": "verified",
+    "verified": true,
+    "hits": 158,
+    "with_target": 283,
+    "attempted": 158,
+    "total": 283,
+    "gap": 0.0,
+    "gap_ci": [
+     0.0,
+     0.0
+    ],
+    "tts": 0.010285949999999999,
+    "tts_n": 158,
+    "tts_ci": [
+     0.008994,
+     0.0112786
+    ],
+    "measured": false,
+    "runs": "1 (deterministic)",
+    "n_runs": 1,
+    "robust": {
+     "instances": 158,
+     "mean_p": 1.0,
+     "median_run_hits": 158,
+     "best_hits": 158,
+     "with_target": 283,
+     "wilson_best": [
+      0.5000500039748268,
+      0.614996126834515
+     ],
+     "wilson_median": [
+      0.5000500039748268,
+      0.614996126834515
+     ],
+     "all_runs_hits": 158,
+     "time_iqr": [
+      0.006839225,
+      0.01411765
+     ],
+     "tts99": null
+    },
+    "timing": {
+     "total": 0.02475295
+    },
+    "link": "",
+    "where": "",
+    "note": ""
+   },
+   {
     "id": "ref:literature/mqlib-burer2002",
     "method": "MQLib: BURER2002 (Burer, Monteiro & Zhang rank-2 relaxation heuristic)",
     "paradigm": "classical",
@@ -1376,6 +1492,64 @@
     },
     "timing": {
      "total": 0.034499999999999996
+    },
+    "link": "",
+    "where": "",
+    "note": ""
+   },
+   {
+    "id": "2026-12-14_lantern_lyjlcbhtq",
+    "method": "Lantern",
+    "paradigm": "classical",
+    "paradigm_label": "classical",
+    "platform": "",
+    "authors": "lyjlcbhtq",
+    "hardware": "Intel Core i7-13700H",
+    "time_limit": 300,
+    "budget": "300 s",
+    "source": "verified",
+    "verified": true,
+    "hits": 18,
+    "with_target": 51,
+    "attempted": 18,
+    "total": 51,
+    "gap": 0.0,
+    "gap_ci": [
+     0.0,
+     0.0
+    ],
+    "tts": 0.0060399500000000005,
+    "tts_n": 18,
+    "tts_ci": [
+     0.0057081,
+     0.0066488
+    ],
+    "measured": false,
+    "runs": "1 (deterministic)",
+    "n_runs": 1,
+    "robust": {
+     "instances": 18,
+     "mean_p": 1.0,
+     "median_run_hits": 18,
+     "best_hits": 18,
+     "with_target": 51,
+     "wilson_best": [
+      0.23634488372936105,
+      0.4901394165430404
+     ],
+     "wilson_median": [
+      0.23634488372936105,
+      0.4901394165430404
+     ],
+     "all_runs_hits": 18,
+     "time_iqr": [
+      0.00562935,
+      0.006878925
+     ],
+     "tts99": null
+    },
+    "timing": {
+     "total": 0.0136677
     },
     "link": "",
     "where": "",
@@ -1824,6 +1998,64 @@
     "note": ""
    },
    {
+    "id": "2026-12-14_lantern_lyjlcbhtq",
+    "method": "Lantern",
+    "paradigm": "classical",
+    "paradigm_label": "classical",
+    "platform": "",
+    "authors": "lyjlcbhtq",
+    "hardware": "Intel Core i7-13700H",
+    "time_limit": 300,
+    "budget": "300 s",
+    "source": "verified",
+    "verified": true,
+    "hits": 24,
+    "with_target": 50,
+    "attempted": 24,
+    "total": 50,
+    "gap": 0.0,
+    "gap_ci": [
+     0.0,
+     0.0
+    ],
+    "tts": 0.00563895,
+    "tts_n": 24,
+    "tts_ci": [
+     0.0051953,
+     0.0061244
+    ],
+    "measured": false,
+    "runs": "1 (deterministic)",
+    "n_runs": 1,
+    "robust": {
+     "instances": 24,
+     "mean_p": 1.0,
+     "median_run_hits": 24,
+     "best_hits": 24,
+     "with_target": 50,
+     "wilson_best": [
+      0.3479713519089993,
+      0.6148825520981452
+     ],
+     "wilson_median": [
+      0.3479713519089993,
+      0.6148825520981452
+     ],
+     "all_runs_hits": 24,
+     "time_iqr": [
+      0.005116825,
+      0.006657725
+     ],
+     "tts99": null
+    },
+    "timing": {
+     "total": 0.01360165
+    },
+    "link": "",
+    "where": "",
+    "note": ""
+   },
+   {
     "id": "2026-11-27_cpsat_qvsc-baselines",
     "method": "OR-Tools CP-SAT",
     "paradigm": "classical",
@@ -2266,6 +2498,64 @@
     "note": ""
    },
    {
+    "id": "2026-12-14_lantern_lyjlcbhtq",
+    "method": "Lantern",
+    "paradigm": "classical",
+    "paradigm_label": "classical",
+    "platform": "",
+    "authors": "lyjlcbhtq",
+    "hardware": "Intel Core i7-13700H",
+    "time_limit": 300,
+    "budget": "300 s",
+    "source": "verified",
+    "verified": true,
+    "hits": 12,
+    "with_target": 28,
+    "attempted": 12,
+    "total": 28,
+    "gap": 0.0,
+    "gap_ci": [
+     0.0,
+     0.0
+    ],
+    "tts": 0.03818705,
+    "tts_n": 12,
+    "tts_ci": [
+     0.0099819,
+     0.11519245
+    ],
+    "measured": false,
+    "runs": "1 (deterministic)",
+    "n_runs": 1,
+    "robust": {
+     "instances": 12,
+     "mean_p": 1.0,
+     "median_run_hits": 12,
+     "best_hits": 12,
+     "with_target": 28,
+     "wilson_best": [
+      0.2650854701640365,
+      0.6092921450416022
+     ],
+     "wilson_median": [
+      0.2650854701640365,
+      0.6092921450416022
+     ],
+     "all_runs_hits": 12,
+     "time_iqr": [
+      0.0107696,
+      0.10404602500000001
+     ],
+     "tts99": null
+    },
+    "timing": {
+     "total": 0.0474898
+    },
+    "link": "",
+    "where": "",
+    "note": ""
+   },
+   {
     "id": "2026-11-27_tabu_qvsc-baselines",
     "method": "Tabu search (1-flip)",
     "paradigm": "classical",
@@ -2487,6 +2777,64 @@
    }
   ],
   "gate-scale": [
+   {
+    "id": "2026-12-14_lantern_lyjlcbhtq",
+    "method": "Lantern",
+    "paradigm": "classical",
+    "paradigm_label": "classical",
+    "platform": "",
+    "authors": "lyjlcbhtq",
+    "hardware": "Intel Core i7-13700H",
+    "time_limit": 300,
+    "budget": "300 s",
+    "source": "verified",
+    "verified": true,
+    "hits": 210,
+    "with_target": 210,
+    "attempted": 210,
+    "total": 210,
+    "gap": 0.0,
+    "gap_ci": [
+     0.0,
+     0.0
+    ],
+    "tts": 0.00906415,
+    "tts_n": 210,
+    "tts_ci": [
+     0.0076423,
+     0.010349299999999999
+    ],
+    "measured": false,
+    "runs": "1 (deterministic)",
+    "n_runs": 1,
+    "robust": {
+     "instances": 210,
+     "mean_p": 1.0,
+     "median_run_hits": 210,
+     "best_hits": 210,
+     "with_target": 210,
+     "wilson_best": [
+      0.9820359489624115,
+      1.0
+     ],
+     "wilson_median": [
+      0.9820359489624115,
+      1.0
+     ],
+     "all_runs_hits": 210,
+     "time_iqr": [
+      0.0063174749999999995,
+      0.01402125
+     ],
+     "tts99": null
+    },
+    "timing": {
+     "total": 0.02178145
+    },
+    "link": "",
+    "where": "",
+    "note": ""
+   },
    {
     "id": "2026-11-27_bm_qvsc-baselines",
     "method": "Burer-Monteiro SDP + rounding",
@@ -4398,18 +4746,18 @@
     "time_resolution": null
    },
    "reported": {
-    "id": "ref:literature/mqlib-best",
-    "method": "MQLib: best of 37 Max-Cut/QUBO heuristics (Dunning, Gupta & Silberholz)",
+    "id": "2026-12-14_lantern_lyjlcbhtq",
+    "method": "Lantern",
     "paradigm": "classical",
     "paradigm_label": "classical",
-    "source": "reported (MQLib)",
+    "source": "verified",
     "measured": false,
     "hits": 148,
-    "attempted": 178,
+    "attempted": 148,
     "with_target": 178,
-    "tts": null,
-    "tts_n": 0,
-    "runs": "best of 185 runs",
+    "tts": 0.0106267,
+    "tts_n": 148,
+    "runs": "1 (deterministic)",
     "n_runs": 1,
     "time_resolution": null
    },
@@ -4507,7 +4855,22 @@
     "n_runs": 10,
     "time_resolution": null
    },
-   "reported": null,
+   "reported": {
+    "id": "2026-12-14_lantern_lyjlcbhtq",
+    "method": "Lantern",
+    "paradigm": "classical",
+    "paradigm_label": "classical",
+    "source": "verified",
+    "measured": false,
+    "hits": 12,
+    "attempted": 12,
+    "with_target": 18,
+    "tts": 0.0058343,
+    "tts_n": 12,
+    "runs": "1 (deterministic)",
+    "n_runs": 1,
+    "time_resolution": null
+   },
    "classical_rows": 6,
    "classical_all": 3,
    "quantum": [
@@ -4647,7 +5010,22 @@
     "n_runs": 10,
     "time_resolution": null
    },
-   "reported": null,
+   "reported": {
+    "id": "2026-12-14_lantern_lyjlcbhtq",
+    "method": "Lantern",
+    "paradigm": "classical",
+    "paradigm_label": "classical",
+    "source": "verified",
+    "measured": false,
+    "hits": 4,
+    "attempted": 4,
+    "with_target": 12,
+    "tts": 0.00691425,
+    "tts_n": 4,
+    "runs": "1 (deterministic)",
+    "n_runs": 1,
+    "time_resolution": null
+   },
    "classical_rows": 5,
    "classical_all": 1,
    "quantum": [],
@@ -4752,7 +5130,22 @@
     "n_runs": 10,
     "time_resolution": null
    },
-   "reported": null,
+   "reported": {
+    "id": "2026-12-14_lantern_lyjlcbhtq",
+    "method": "Lantern",
+    "paradigm": "classical",
+    "paradigm_label": "classical",
+    "source": "verified",
+    "measured": false,
+    "hits": 12,
+    "attempted": 12,
+    "with_target": 30,
+    "tts": 0.005157999999999999,
+    "tts_n": 12,
+    "runs": "1 (deterministic)",
+    "n_runs": 1,
+    "time_resolution": null
+   },
    "classical_rows": 6,
    "classical_all": 1,
    "quantum": [
@@ -4833,7 +5226,22 @@
     "n_runs": 10,
     "time_resolution": null
    },
-   "reported": null,
+   "reported": {
+    "id": "2026-12-14_lantern_lyjlcbhtq",
+    "method": "Lantern",
+    "paradigm": "classical",
+    "paradigm_label": "classical",
+    "source": "verified",
+    "measured": false,
+    "hits": 12,
+    "attempted": 12,
+    "with_target": 20,
+    "tts": 0.0063854,
+    "tts_n": 12,
+    "runs": "1 (deterministic)",
+    "n_runs": 1,
+    "time_resolution": null
+   },
    "classical_rows": 6,
    "classical_all": 1,
    "quantum": [
@@ -15842,6 +16250,245 @@
     "planted-wishart-n512-a0.5": 31004,
     "planted-wishart-n64-a0.25": 108,
     "planted-wishart-n64-a0.5": 368
+   },
+   "reported": {},
+   "source": "verified"
+  },
+  "2026-12-14_lantern_lyjlcbhtq": {
+   "meta": {
+    "method": "Lantern",
+    "authors": [
+     "lyjlcbhtq"
+    ],
+    "paradigm": "classical",
+    "date": "2026-12-14",
+    "hardware": "Intel Core i7-13700H",
+    "time_limit_s": 300,
+    "runs_per_instance": 1,
+    "deterministic": true,
+    "code": "https://github.com/lyjlcbhtq/qvsc/tree/4e630747500a3a0c6cfa504988f271450f98a0a0/solver/lantern",
+    "tuning": "tuned",
+    "tuning_budget": "Hand-set general search, no parameter sweep. The inherited planted components have the same tuning record as ParityCut. See TUNING.md for settings, 530 timed synthetic C++ calls (663.186 s), 8 protocol tests, 183 synthetic JS trials plus 72 checks (CPU time unknown), 221 separate synthetic calls, and one JS feasibility observation on the public n=100 half-load graph.",
+    "parameters": "Up to 128 rounds, ranks 4 and 8 with rotating hyperplanes, a pool of 20 basins, coupled flip polishing, path relinking, 8 tabu walks of 16n steps and 4 exact 16-spin Gray-code repairs per round. Fixed SplitMix64 sequence per n and round, no variable seed. On planted inputs use the published ParityCut parity and lattice kernels with their original settings.",
+    "description": "All 210 gate-scale inputs at 8eaafb4. One deterministic launch each. Stop at the public target or work cap. Single-threaded search with a 300 s watchdog. The 12 planted inputs overlap the earlier ParityCut campaign and are not blind. All are solved anew with no saved cuts. Time includes graph read, hash, startup and receipt of a full witness. Total also includes checking, writing and flushing the solution and trajectory. Generic build 1.908 s once. Developed and run with OpenAI Codex.",
+    "environment": {
+     "cpu": "Intel Core i7-13700H",
+     "threads": 1,
+     "os": "Windows 11 x64 build 26300",
+     "compiler": "MSVC 19.50.35728 /O2 /fp:strict, CPython 3.12.10 driver"
+    }
+   },
+   "cuts": {
+    "g05_100.0": 1430,
+    "g05_100.1": 1425,
+    "g05_100.2": 1432,
+    "g05_100.3": 1424,
+    "g05_100.4": 1440,
+    "g05_100.5": 1436,
+    "g05_100.6": 1434,
+    "g05_100.7": 1431,
+    "g05_100.8": 1432,
+    "g05_100.9": 1430,
+    "g05_60.0": 536,
+    "g05_60.1": 532,
+    "g05_60.2": 529,
+    "g05_60.3": 538,
+    "g05_60.4": 527,
+    "g05_60.5": 533,
+    "g05_60.6": 531,
+    "g05_60.7": 535,
+    "g05_60.8": 530,
+    "g05_60.9": 533,
+    "g05_80.0": 929,
+    "g05_80.1": 941,
+    "g05_80.2": 934,
+    "g05_80.3": 923,
+    "g05_80.4": 932,
+    "g05_80.5": 926,
+    "g05_80.6": 929,
+    "g05_80.7": 929,
+    "g05_80.8": 925,
+    "g05_80.9": 923,
+    "heavyhex-d3-pm1-s1": 10,
+    "heavyhex-d3-pm1-s2": 7,
+    "heavyhex-d5-pm1-s1": 30,
+    "heavyhex-d5-pm1-s2": 28,
+    "heavyhex-d7-pm1-s1": 75,
+    "heavyhex-d7-pm1-s2": 66,
+    "ibm-eagle127-pm1-s1": 68,
+    "ibm-eagle127-pm1-s2": 62,
+    "ibm-heron133-pm1-s1": 77,
+    "ibm-heron133-pm1-s2": 65,
+    "ibm-heron156-pm1-s1": 82,
+    "ibm-heron156-pm1-s2": 93,
+    "ising2.5-100_5555": 2460049,
+    "ising2.5-100_6666": 2031217,
+    "ising2.5-100_7777": 3363230,
+    "ising2.5-150_5555": 4363532,
+    "ising2.5-150_6666": 4057153,
+    "ising2.5-150_7777": 4243269,
+    "ising3.0-100_5555": 2448189,
+    "ising3.0-100_6666": 1984099,
+    "ising3.0-100_7777": 3335814,
+    "ising3.0-150_5555": 4279261,
+    "ising3.0-150_6666": 3949317,
+    "ising3.0-150_7777": 4211158,
+    "pegasus-P2-pm1-s1": 41,
+    "pegasus-P2-pm1-s2": 37,
+    "pegasus-P3-pm1-s1": 144,
+    "pegasus-P3-pm1-s2": 150,
+    "planted-loops-ibm-eagle127-a0.1": 110,
+    "planted-loops-ibm-heron156-a0.1": 104,
+    "planted-wishart-n100-a0.25": 577,
+    "planted-wishart-n100-a0.5": 1266,
+    "planted-wishart-n128-a0.25": 1224,
+    "planted-wishart-n128-a0.5": 1696,
+    "planted-wishart-n156-a0.25": 1951,
+    "planted-wishart-n156-a0.5": 3094,
+    "planted-wishart-n32-a0.25": 96,
+    "planted-wishart-n32-a0.5": 144,
+    "planted-wishart-n64-a0.25": 108,
+    "planted-wishart-n64-a0.5": 368,
+    "pm1d_100.0": 340,
+    "pm1d_100.1": 324,
+    "pm1d_100.2": 389,
+    "pm1d_100.3": 400,
+    "pm1d_100.4": 363,
+    "pm1d_100.5": 441,
+    "pm1d_100.6": 367,
+    "pm1d_100.7": 361,
+    "pm1d_100.8": 385,
+    "pm1d_100.9": 405,
+    "pm1d_80.0": 227,
+    "pm1d_80.1": 245,
+    "pm1d_80.2": 284,
+    "pm1d_80.3": 291,
+    "pm1d_80.4": 251,
+    "pm1d_80.5": 242,
+    "pm1d_80.6": 205,
+    "pm1d_80.7": 249,
+    "pm1d_80.8": 293,
+    "pm1d_80.9": 258,
+    "pm1s_100.0": 127,
+    "pm1s_100.1": 126,
+    "pm1s_100.2": 125,
+    "pm1s_100.3": 111,
+    "pm1s_100.4": 128,
+    "pm1s_100.5": 128,
+    "pm1s_100.6": 122,
+    "pm1s_100.7": 112,
+    "pm1s_100.8": 120,
+    "pm1s_100.9": 127,
+    "pm1s_80.0": 79,
+    "pm1s_80.1": 85,
+    "pm1s_80.2": 82,
+    "pm1s_80.3": 81,
+    "pm1s_80.4": 70,
+    "pm1s_80.5": 87,
+    "pm1s_80.6": 73,
+    "pm1s_80.7": 83,
+    "pm1s_80.8": 81,
+    "pm1s_80.9": 70,
+    "pw01_100.0": 2019,
+    "pw01_100.1": 2060,
+    "pw01_100.2": 2032,
+    "pw01_100.3": 2067,
+    "pw01_100.4": 2039,
+    "pw01_100.5": 2108,
+    "pw01_100.6": 2032,
+    "pw01_100.7": 2074,
+    "pw01_100.8": 2022,
+    "pw01_100.9": 2005,
+    "pw05_100.0": 8190,
+    "pw05_100.1": 8045,
+    "pw05_100.2": 8039,
+    "pw05_100.3": 8139,
+    "pw05_100.4": 8125,
+    "pw05_100.5": 8169,
+    "pw05_100.6": 8217,
+    "pw05_100.7": 8249,
+    "pw05_100.8": 8199,
+    "pw05_100.9": 8099,
+    "pw09_100.0": 13585,
+    "pw09_100.1": 13417,
+    "pw09_100.2": 13461,
+    "pw09_100.3": 13656,
+    "pw09_100.4": 13514,
+    "pw09_100.5": 13574,
+    "pw09_100.6": 13640,
+    "pw09_100.7": 13501,
+    "pw09_100.8": 13593,
+    "pw09_100.9": 13658,
+    "reg3-n100-s1": 137,
+    "reg3-n100-s2": 137,
+    "reg3-n100-s3": 137,
+    "reg3-n20-s1": 27,
+    "reg3-n20-s2": 27,
+    "reg3-n20-s3": 26,
+    "reg3-n30-s1": 41,
+    "reg3-n30-s2": 42,
+    "reg3-n30-s3": 40,
+    "reg3-n50-s1": 68,
+    "reg3-n50-s2": 69,
+    "reg3-n50-s3": 67,
+    "sg3dl051000": 110,
+    "sg3dl0510000": 112,
+    "sg3dl052000": 112,
+    "sg3dl053000": 106,
+    "sg3dl054000": 114,
+    "sg3dl055000": 112,
+    "sg3dl056000": 110,
+    "sg3dl057000": 112,
+    "sg3dl058000": 108,
+    "sg3dl059000": 110,
+    "sk-n100-s1": 380,
+    "sk-n100-s2": 377,
+    "sk-n100-s3": 329,
+    "sk-n20-s1": 20,
+    "sk-n20-s2": 21,
+    "sk-n20-s3": 28,
+    "sk-n30-s1": 55,
+    "sk-n30-s2": 71,
+    "sk-n30-s3": 56,
+    "sk-n50-s1": 146,
+    "sk-n50-s2": 147,
+    "sk-n50-s3": 130,
+    "t2g10_5555": 6049461,
+    "t2g10_6666": 5757868,
+    "t2g10_7777": 6509837,
+    "t3g5_5555": 10933215,
+    "t3g5_6666": 11582216,
+    "t3g5_7777": 11552046,
+    "w01_100.0": 651,
+    "w01_100.1": 719,
+    "w01_100.2": 676,
+    "w01_100.3": 813,
+    "w01_100.4": 668,
+    "w01_100.5": 643,
+    "w01_100.6": 654,
+    "w01_100.7": 725,
+    "w01_100.8": 721,
+    "w01_100.9": 729,
+    "w05_100.0": 1646,
+    "w05_100.1": 1606,
+    "w05_100.2": 1902,
+    "w05_100.3": 1627,
+    "w05_100.4": 1546,
+    "w05_100.5": 1581,
+    "w05_100.6": 1479,
+    "w05_100.7": 1987,
+    "w05_100.8": 1311,
+    "w05_100.9": 1752,
+    "w09_100.0": 2121,
+    "w09_100.1": 2096,
+    "w09_100.2": 2738,
+    "w09_100.3": 1990,
+    "w09_100.4": 2033,
+    "w09_100.5": 2433,
+    "w09_100.6": 2220,
+    "w09_100.7": 2252,
+    "w09_100.8": 1843,
+    "w09_100.9": 2043
    },
    "reported": {},
    "source": "verified"
