@@ -1,0 +1,21 @@
+[submission]
+method = "Foldtrail"
+authors = ["lyjlcbhtq"]
+paradigm = "classical"
+date = "2026-12-13"
+hardware = "Intel Core i7-13700H"
+time_limit_s = 24
+runs_per_instance = 10
+deterministic = false
+code = "https://github.com/lyjlcbhtq/qvsc/tree/a2f972d6e9bd8323d847e12c23cdd201ca3cd219/solver/foldtrail"
+cost_units = "energy evaluations"
+tuning = "none"
+tuning_budget = "none"
+parameters = "Hand-set, one configuration. Archive 48 per space, 4-way tournaments, walk length 4d to 8d for d free spins, tenure 2+floor(d/16)+U[0,1+floor(d/8)], 1024 hash slots, four perturbation draws at 2d stalls. Ordinary odd N mixes three folded walks per full walk. Seeds 20261213+200000*skew+1000*N+j for j=1..10."
+description = "A single-threaded tabu search on integer flip costs, with separate symmetry-normalized archives and periodic release of symmetry. Fresh process per trial. Stop on first hit or a 23.5 s internal budget. Wall times include process startup, independent validation and certificate writing. Two misses at N=84 took 25.094737100 and 24.220145100 s including return latency. Both are retained as failures. Neither changes its instance best. The generic build took 0.590 s once. Cost counts candidates, including all d neighbors per scan. The linked protocol discloses 44 exploratory JavaScript calls at four overlapping lengths before this campaign. No answer strings were reused. Developed and run with OpenAI Codex."
+
+[submission.environment]
+cpu = "Intel Core i7-13700H"
+threads = 1
+os = "Windows 11 x64 build 26300"
+compiler = "MSVC 19.50.35728 /O2 /arch:AVX2, CPython 3.12.10 driver"
