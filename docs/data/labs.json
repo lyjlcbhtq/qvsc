@@ -629,8 +629,8 @@
     "platform": "",
     "authors": "QvsC maintainers",
     "hardware": "GitHub-hosted runners (AMD EPYC 7763 / 9V45 / 9V74, Intel Xeon 8370C / 8573C; one CPU type per job, see notes), 1 thread per run",
-    "time_limit": 4800,
-    "budget": "4800 s per run",
+    "time_limit": 600,
+    "budget": "600 s per run",
     "source": "verified, re-run",
     "verified": true,
     "hits": 2,
@@ -9084,6 +9084,9 @@
     "date": "2026-11-30",
     "hardware": "GitHub-hosted runners (AMD EPYC 7763 / 9V45 / 9V74, Intel Xeon 8370C / 8573C; one CPU type per job, see notes), 1 thread per run",
     "time_limit_s": 4800,
+    "time_limit_s_by_track": {
+     "open": 600
+    },
     "runs_per_instance": 16,
     "deterministic": false,
     "rerun_by_qvsc": true,

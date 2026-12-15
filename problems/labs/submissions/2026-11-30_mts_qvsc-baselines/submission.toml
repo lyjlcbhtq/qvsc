@@ -5,6 +5,7 @@ paradigm = "classical"   # classical | quantum | hybrid
 date = "2026-11-30"
 hardware = "GitHub-hosted runners (AMD EPYC 7763 / 9V45 / 9V74, Intel Xeon 8370C / 8573C; one CPU type per job, see notes), 1 thread per run"
 time_limit_s = 4800   # per run for N <= 66 (each run stops at the optimum); 600 s per run for N = 67-128
+time_limit_s_by_track = { open = 600 }   # the lengths without a proven optimum (N = 67-128) ran 600 s per run
 runs_per_instance = 16   # independent runs (seeds) per instance
 deterministic = false
 rerun_by_qvsc = true   # QvsC ran the code: the times are measured by QvsC

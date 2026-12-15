@@ -284,7 +284,9 @@ are an upper bound for the same circuits on a device, not a hardware result.
 
 ## Budget
 
-`time_limit_s` is the wall-clock limit **per run**; with `runs_per_instance` it gives the total. Quantum and
+`time_limit_s` is the wall-clock limit **per run**; with `runs_per_instance` it gives the total. A submission
+whose limit differs between tracks states it with `time_limit_s_by_track` (for example `{ open = 600 }`,
+LABS only so far); the Budget column of each track shows its own limit. Quantum and
 hybrid submissions also declare the shots per run and the schedule (annealing time or circuit depth).
 
 ## Times
