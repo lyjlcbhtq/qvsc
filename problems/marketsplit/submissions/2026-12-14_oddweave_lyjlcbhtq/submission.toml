@@ -1,0 +1,20 @@
+[submission]
+method = "OddWeave"
+authors = ["lyjlcbhtq"]
+paradigm = "classical"
+date = "2026-12-14"
+hardware = "Intel Core i7-13700H"
+time_limit_s = 480
+runs_per_instance = 1
+deterministic = true
+code = "https://github.com/lyjlcbhtq/qvsc/tree/b66a0ab8771f8ffdcb988618f840dc38cc783f06/solver/oddweave"
+tuning = "tuned"
+tuning_budget = "127 distinct synthetic input digests, no benchmark instance. 394 solver processes including 84 tiny checks, 810 graph settings in 36 probes, 48 projection profiles. 18957.264 s summed process wall time at one thread per process. CPU was sampled only for 94 rows (11497.281 s). See CALIBRATION.md at the code link for settings, seeds, generator and accounting."
+parameters = "Level 3 throughout, fixed permutations and staged node limits. Up to 18 translated kernel searches, 12 frontier passes (lists of 196608), 5 residual lattice batches. Up to 16.6 billion enumeration nodes when effective rank is at most 98 and 9.15 billion otherwise. Stop on equality. No time-dependent choices."
+description = "Hidden track only. Of 72 trials, 69 are submitted. Three exact rediscoveries already credited to solvediophant are excluded to preserve first attribution in hidden.csv. All 39 misses are included. Single-threaded classical heuristic combining signed list joins, lattice reduction, projected search with fixed prefixes and residual refinement. All comments stripped before tokenizing. No QOBLIB instances used. Every improvement checked in integer arithmetic. One cold process per matrix, with decompression, parsing, startup, preprocessing and search charged. Time to equality measured after process exit and independent validation. Total also includes solution writing. One generic 1.511 s build outside the campaign. Deterministic on the recorded binary and floating-point environment. Developed and run with OpenAI Codex."
+
+[submission.environment]
+cpu = "Intel Core i7-13700H"
+threads = 1
+os = "Windows 11 x64 build 26300"
+compiler = "MSVC 19.50.35728.0 x64 /std:c++20 /O2 /fp:strict, CPython 3.12.10 driver"
