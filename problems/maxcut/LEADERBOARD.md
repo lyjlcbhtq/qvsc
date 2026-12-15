@@ -29,12 +29,13 @@
 | 6 | MOH, multiple search operator heuristic (Ma & Hao) | classical | reported (paper) | 77/401 | 91/401 | best of 20 runs | 0.02% [0.0055, 0.03] | *113 [43.7, 223]* | 20 runs per instance; 30 min per run (n < 5000), 120 min (5000 ≤ n < 10000), 240 min (n ≥ 10000) | Intel Xeon E5440 2.83 GHz, 2 GB RAM, one core | [literature/ma-hao-moh](reference/literature/ma-hao-moh) ([source](https://arxiv.org/pdf/1510.09156v1)) |
 | 7 | OR-Tools CP-SAT | classical | verified, re-run | 69/401 | 250/401 | 1 | 5.61% [4.59, 6.74] | – | 10 s | Intel(R) Xeon(R) Processor @ 2.10GHz, 4 CP-SAT threads | [2026-11-27_cpsat_qvsc-baselines](submissions/2026-11-27_cpsat_qvsc-baselines) |
 | 8 | BLS, breakout local search (Benlic & Hao) | classical | reported (paper) | 48/401 | 71/401 | best of 20 runs | 0.04% [0.02, 0.06] | *96.5 [70, 131]* | 20 runs per instance, 200,000 n iterations per run | Intel Xeon E5440 2.83 GHz, 2 GB RAM, one core | [literature/benlic-hao-bls](reference/literature/benlic-hao-bls) ([source](https://leria-info.univ-angers.fr/~jinkao.hao/papers/BenlicHaoMaxCut2012.pdf)) |
-| 9 | Exhaustive enumeration | classical | verified, re-run | 16/401 | 16/401 | 1 (deterministic) | 0% | 1.25 [0.00579, 55.7] | none (runs to completion) | Intel(R) Xeon(R) Processor @ 2.10GHz, 1 thread | [2026-11-27_exact_qvsc-baselines](submissions/2026-11-27_exact_qvsc-baselines) |
-| 10 | Greedy + 1-flip local search | classical | verified, re-run | 8/401 | 401/401 | 1 (deterministic) | 10.66% [9.92, 11.42] | 0.0008 [0.0003, 0.0073] | none (runs to completion) | Intel(R) Xeon(R) Processor @ 2.10GHz, 1 thread | [2026-11-27_greedy-ls_qvsc-baselines](submissions/2026-11-27_greedy-ls_qvsc-baselines) |
-| 11 | QAOA p = 1, published angles for 3-regular and SK graphs (noiseless simulator) | quantum (simulator) | verified, re-run | 6/401 | 6/401 | 10 | 0% | – | 10 runs × 1,000 shots | no quantum device: noiseless state-vector simulation on a classical computer, AMD EPYC 9V74 80-Core Processor, 1 thread | [2026-12-10_qaoa-p1-published-sim_qvsc-baselines](submissions/2026-12-10_qaoa-p1-published-sim_qvsc-baselines) |
-| 12 | QAOA p = 10, published angles for 3-regular and SK graphs (noiseless simulator) | quantum (simulator) | verified, re-run | 6/401 | 6/401 | 10 | 0% | – | 10 runs × 1,000 shots | no quantum device: noiseless state-vector simulation on a classical computer, AMD EPYC 9V74 80-Core Processor, 1 thread | [2026-12-10_qaoa-p10-published-sim_qvsc-baselines](submissions/2026-12-10_qaoa-p10-published-sim_qvsc-baselines) |
-| 13 | LR-QAOA p = 10, linear ramp (noiseless simulator) | quantum (simulator) | verified, re-run | 2/401 | 2/401 | 10 | 0% | – | 10 runs × 1,000 shots | no quantum device: noiseless state-vector simulation on a classical computer, AMD EPYC 9V74 80-Core Processor, 1 thread | [2026-12-10_lr-qaoa-p10-sim_qvsc-baselines](submissions/2026-12-10_lr-qaoa-p10-sim_qvsc-baselines) |
-| 14 | QAOA p = 1, angles optimised per instance (noiseless simulator) | quantum (simulator) | verified, re-run | 2/401 | 2/401 | 10 | 0% | – | 10 runs × 1,000 shots | no quantum device: noiseless state-vector simulation on a classical computer, AMD EPYC 9V74 80-Core Processor, 1 thread | [2026-12-10_qaoa-p1-sim_qvsc-baselines](submissions/2026-12-10_qaoa-p1-sim_qvsc-baselines) |
+| 9 | ParityCut | classical | verified | 25/401 | 28/401 | 1 (deterministic) | 0.31% [0, 0.77] | *0.0444 [0.0177, 0.196]* | 900 s | Intel Core i7-13700H | [2026-12-13_paritycut_lyjlcbhtq](submissions/2026-12-13_paritycut_lyjlcbhtq) |
+| 10 | Exhaustive enumeration | classical | verified, re-run | 16/401 | 16/401 | 1 (deterministic) | 0% | 1.25 [0.00579, 55.7] | none (runs to completion) | Intel(R) Xeon(R) Processor @ 2.10GHz, 1 thread | [2026-11-27_exact_qvsc-baselines](submissions/2026-11-27_exact_qvsc-baselines) |
+| 11 | Greedy + 1-flip local search | classical | verified, re-run | 8/401 | 401/401 | 1 (deterministic) | 10.66% [9.92, 11.42] | 0.0008 [0.0003, 0.0073] | none (runs to completion) | Intel(R) Xeon(R) Processor @ 2.10GHz, 1 thread | [2026-11-27_greedy-ls_qvsc-baselines](submissions/2026-11-27_greedy-ls_qvsc-baselines) |
+| 12 | QAOA p = 1, published angles for 3-regular and SK graphs (noiseless simulator) | quantum (simulator) | verified, re-run | 6/401 | 6/401 | 10 | 0% | – | 10 runs × 1,000 shots | no quantum device: noiseless state-vector simulation on a classical computer, AMD EPYC 9V74 80-Core Processor, 1 thread | [2026-12-10_qaoa-p1-published-sim_qvsc-baselines](submissions/2026-12-10_qaoa-p1-published-sim_qvsc-baselines) |
+| 13 | QAOA p = 10, published angles for 3-regular and SK graphs (noiseless simulator) | quantum (simulator) | verified, re-run | 6/401 | 6/401 | 10 | 0% | – | 10 runs × 1,000 shots | no quantum device: noiseless state-vector simulation on a classical computer, AMD EPYC 9V74 80-Core Processor, 1 thread | [2026-12-10_qaoa-p10-published-sim_qvsc-baselines](submissions/2026-12-10_qaoa-p10-published-sim_qvsc-baselines) |
+| 14 | LR-QAOA p = 10, linear ramp (noiseless simulator) | quantum (simulator) | verified, re-run | 2/401 | 2/401 | 10 | 0% | – | 10 runs × 1,000 shots | no quantum device: noiseless state-vector simulation on a classical computer, AMD EPYC 9V74 80-Core Processor, 1 thread | [2026-12-10_lr-qaoa-p10-sim_qvsc-baselines](submissions/2026-12-10_lr-qaoa-p10-sim_qvsc-baselines) |
+| 15 | QAOA p = 1, angles optimised per instance (noiseless simulator) | quantum (simulator) | verified, re-run | 2/401 | 2/401 | 10 | 0% | – | 10 runs × 1,000 shots | no quantum device: noiseless state-vector simulation on a classical computer, AMD EPYC 9V74 80-Core Processor, 1 thread | [2026-12-10_qaoa-p1-sim_qvsc-baselines](submissions/2026-12-10_qaoa-p1-sim_qvsc-baselines) |
 
 **Robustness over the runs**
 
@@ -137,10 +138,11 @@ As declared in submission.toml, or as stated by the authors for published rows (
 | 2 | Tabu search (1-flip) | classical | verified, re-run | 36/51 | 51/51 | 10 | 0.51% [0.21, 0.86] | 0.00177 [0.000298, 0.0111] | 10 s per run | Intel(R) Xeon(R) Processor @ 2.10GHz, 1 thread; seeds 2–10: GitHub-hosted runners, CPU per run in column cpu of results.csv | [2026-11-27_tabu_qvsc-baselines](submissions/2026-11-27_tabu_qvsc-baselines) |
 | 3 | Burer-Monteiro SDP + rounding | classical | verified, re-run | 33/51 | 51/51 | 10 | 0.82% [0.45, 1.25] | 0.000794 [0.000501, 0.00264] | 10 s per run | Intel(R) Xeon(R) Processor @ 2.10GHz, 1 thread; seeds 2–10: GitHub-hosted runners, CPU per run in column cpu of results.csv | [2026-11-27_bm_qvsc-baselines](submissions/2026-11-27_bm_qvsc-baselines) |
 | 4 | OR-Tools CP-SAT | classical | verified, re-run | 20/51 | 28/51 | 1 | 2.98% [1.24, 5.02] | – | 10 s | Intel(R) Xeon(R) Processor @ 2.10GHz, 4 CP-SAT threads | [2026-11-27_cpsat_qvsc-baselines](submissions/2026-11-27_cpsat_qvsc-baselines) |
-| 5 | Exhaustive enumeration | classical | verified, re-run | 2/51 | 2/51 | 1 (deterministic) | 0% | 0.00115 [0.00111, 0.00119] | none (runs to completion) | Intel(R) Xeon(R) Processor @ 2.10GHz, 1 thread | [2026-11-27_exact_qvsc-baselines](submissions/2026-11-27_exact_qvsc-baselines) |
-| 6 | LR-QAOA p = 10, linear ramp (noiseless simulator) | quantum (simulator) | verified, re-run | 2/51 | 2/51 | 10 | 0% | – | 10 runs × 1,000 shots | no quantum device: noiseless state-vector simulation on a classical computer, AMD EPYC 9V74 80-Core Processor, 1 thread | [2026-12-10_lr-qaoa-p10-sim_qvsc-baselines](submissions/2026-12-10_lr-qaoa-p10-sim_qvsc-baselines) |
-| 7 | QAOA p = 1, angles optimised per instance (noiseless simulator) | quantum (simulator) | verified, re-run | 2/51 | 2/51 | 10 | 0% | – | 10 runs × 1,000 shots | no quantum device: noiseless state-vector simulation on a classical computer, AMD EPYC 9V74 80-Core Processor, 1 thread | [2026-12-10_qaoa-p1-sim_qvsc-baselines](submissions/2026-12-10_qaoa-p1-sim_qvsc-baselines) |
-| 8 | Greedy + 1-flip local search | classical | verified, re-run | 0/51 | 51/51 | 1 (deterministic) | 21.26% [19.08, 23.72] | – | none (runs to completion) | Intel(R) Xeon(R) Processor @ 2.10GHz, 1 thread | [2026-11-27_greedy-ls_qvsc-baselines](submissions/2026-11-27_greedy-ls_qvsc-baselines) |
+| 5 | ParityCut | classical | verified | 11/51 | 11/51 | 1 (deterministic) | 0% | *0.0384 [0.00757, 0.601]* | 900 s | Intel Core i7-13700H | [2026-12-13_paritycut_lyjlcbhtq](submissions/2026-12-13_paritycut_lyjlcbhtq) |
+| 6 | Exhaustive enumeration | classical | verified, re-run | 2/51 | 2/51 | 1 (deterministic) | 0% | 0.00115 [0.00111, 0.00119] | none (runs to completion) | Intel(R) Xeon(R) Processor @ 2.10GHz, 1 thread | [2026-11-27_exact_qvsc-baselines](submissions/2026-11-27_exact_qvsc-baselines) |
+| 7 | LR-QAOA p = 10, linear ramp (noiseless simulator) | quantum (simulator) | verified, re-run | 2/51 | 2/51 | 10 | 0% | – | 10 runs × 1,000 shots | no quantum device: noiseless state-vector simulation on a classical computer, AMD EPYC 9V74 80-Core Processor, 1 thread | [2026-12-10_lr-qaoa-p10-sim_qvsc-baselines](submissions/2026-12-10_lr-qaoa-p10-sim_qvsc-baselines) |
+| 8 | QAOA p = 1, angles optimised per instance (noiseless simulator) | quantum (simulator) | verified, re-run | 2/51 | 2/51 | 10 | 0% | – | 10 runs × 1,000 shots | no quantum device: noiseless state-vector simulation on a classical computer, AMD EPYC 9V74 80-Core Processor, 1 thread | [2026-12-10_qaoa-p1-sim_qvsc-baselines](submissions/2026-12-10_qaoa-p1-sim_qvsc-baselines) |
+| 9 | Greedy + 1-flip local search | classical | verified, re-run | 0/51 | 51/51 | 1 (deterministic) | 21.26% [19.08, 23.72] | – | none (runs to completion) | Intel(R) Xeon(R) Processor @ 2.10GHz, 1 thread | [2026-11-27_greedy-ls_qvsc-baselines](submissions/2026-11-27_greedy-ls_qvsc-baselines) |
 
 **Robustness over the runs**
 
@@ -223,12 +225,13 @@ As declared in submission.toml, or as stated by the authors for published rows (
 
 | # | Method | Paradigm | Source | At target | Attempted | Runs | Mean gap [95% CI] | Median time to target (s) [95% CI] | Budget | Hardware | Submission |
 |--:|:--|:--|:--|--:|--:|--:|--:|--:|:--|:--|:--|
-| 1 | Simulated annealing | classical | verified, re-run | 17/28 | 28/28 | 10 | 1.01% [0.42, 1.66] | 0.114 [0.0185, 2.58] | 10 s per run | Intel(R) Xeon(R) Processor @ 2.10GHz, 1 thread; seeds 2–10: GitHub-hosted runners, CPU per run in column cpu of results.csv | [2026-11-27_sa_qvsc-baselines](submissions/2026-11-27_sa_qvsc-baselines) |
-| 2 | Burer-Monteiro SDP + rounding | classical | verified, re-run | 14/28 | 28/28 | 10 | 1.24% [0.60, 1.94] | 0.0027 [0.00146, 0.0282] | 10 s per run | Intel(R) Xeon(R) Processor @ 2.10GHz, 1 thread; seeds 2–10: GitHub-hosted runners, CPU per run in column cpu of results.csv | [2026-11-27_bm_qvsc-baselines](submissions/2026-11-27_bm_qvsc-baselines) |
-| 3 | Tabu search (1-flip) | classical | verified, re-run | 10/28 | 28/28 | 10 | 1.94% [1.18, 2.73] | 0.0483 [0.000732, 0.331] | 10 s per run | Intel(R) Xeon(R) Processor @ 2.10GHz, 1 thread; seeds 2–10: GitHub-hosted runners, CPU per run in column cpu of results.csv | [2026-11-27_tabu_qvsc-baselines](submissions/2026-11-27_tabu_qvsc-baselines) |
-| 4 | OR-Tools CP-SAT | classical | verified, re-run | 3/28 | 12/28 | 1 | 8.84% [5.03, 12.83] | – | 10 s | Intel(R) Xeon(R) Processor @ 2.10GHz, 4 CP-SAT threads | [2026-11-27_cpsat_qvsc-baselines](submissions/2026-11-27_cpsat_qvsc-baselines) |
-| 5 | Exhaustive enumeration | classical | verified, re-run | 2/28 | 2/28 | 1 (deterministic) | 0% | 192 [177, 206] | none (runs to completion) | Intel(R) Xeon(R) Processor @ 2.10GHz, 1 thread | [2026-11-27_exact_qvsc-baselines](submissions/2026-11-27_exact_qvsc-baselines) |
-| 6 | Greedy + 1-flip local search | classical | verified, re-run | 0/28 | 28/28 | 1 (deterministic) | 14.95% [11.79, 18.27] | – | none (runs to completion) | Intel(R) Xeon(R) Processor @ 2.10GHz, 1 thread | [2026-11-27_greedy-ls_qvsc-baselines](submissions/2026-11-27_greedy-ls_qvsc-baselines) |
+| 1 | ParityCut | classical | verified | 25/28 | 28/28 | 1 (deterministic) | 0.31% [0, 0.77] | *0.0444 [0.0177, 0.196]* | 900 s | Intel Core i7-13700H | [2026-12-13_paritycut_lyjlcbhtq](submissions/2026-12-13_paritycut_lyjlcbhtq) |
+| 2 | Simulated annealing | classical | verified, re-run | 17/28 | 28/28 | 10 | 1.01% [0.42, 1.66] | 0.114 [0.0185, 2.58] | 10 s per run | Intel(R) Xeon(R) Processor @ 2.10GHz, 1 thread; seeds 2–10: GitHub-hosted runners, CPU per run in column cpu of results.csv | [2026-11-27_sa_qvsc-baselines](submissions/2026-11-27_sa_qvsc-baselines) |
+| 3 | Burer-Monteiro SDP + rounding | classical | verified, re-run | 14/28 | 28/28 | 10 | 1.24% [0.60, 1.94] | 0.0027 [0.00146, 0.0282] | 10 s per run | Intel(R) Xeon(R) Processor @ 2.10GHz, 1 thread; seeds 2–10: GitHub-hosted runners, CPU per run in column cpu of results.csv | [2026-11-27_bm_qvsc-baselines](submissions/2026-11-27_bm_qvsc-baselines) |
+| 4 | Tabu search (1-flip) | classical | verified, re-run | 10/28 | 28/28 | 10 | 1.94% [1.18, 2.73] | 0.0483 [0.000732, 0.331] | 10 s per run | Intel(R) Xeon(R) Processor @ 2.10GHz, 1 thread; seeds 2–10: GitHub-hosted runners, CPU per run in column cpu of results.csv | [2026-11-27_tabu_qvsc-baselines](submissions/2026-11-27_tabu_qvsc-baselines) |
+| 5 | OR-Tools CP-SAT | classical | verified, re-run | 3/28 | 12/28 | 1 | 8.84% [5.03, 12.83] | – | 10 s | Intel(R) Xeon(R) Processor @ 2.10GHz, 4 CP-SAT threads | [2026-11-27_cpsat_qvsc-baselines](submissions/2026-11-27_cpsat_qvsc-baselines) |
+| 6 | Exhaustive enumeration | classical | verified, re-run | 2/28 | 2/28 | 1 (deterministic) | 0% | 192 [177, 206] | none (runs to completion) | Intel(R) Xeon(R) Processor @ 2.10GHz, 1 thread | [2026-11-27_exact_qvsc-baselines](submissions/2026-11-27_exact_qvsc-baselines) |
+| 7 | Greedy + 1-flip local search | classical | verified, re-run | 0/28 | 28/28 | 1 (deterministic) | 14.95% [11.79, 18.27] | – | none (runs to completion) | Intel(R) Xeon(R) Processor @ 2.10GHz, 1 thread | [2026-11-27_greedy-ls_qvsc-baselines](submissions/2026-11-27_greedy-ls_qvsc-baselines) |
 
 **Robustness over the runs**
 
@@ -262,11 +265,12 @@ As declared in submission.toml, or as stated by the authors for published rows (
 | 5 | MQLib: BURER2002 (Burer, Monteiro & Zhang rank-2 relaxation heuristic) | classical | reported (MQLib) | 146/210 | 158/210 | best of 5 runs | 0.02% [0.0093, 0.04] | – | per-instance limit (median 0.27 s, at most 491 s) × 5 seeds | Amazon EC2 m3.medium (Intel Xeon E5-2670) | [literature/mqlib-burer2002](reference/literature/mqlib-burer2002) ([source](https://github.com/MQLib/MQLib/tree/master/data)) |
 | 6 | OR-Tools CP-SAT | classical | verified, re-run | 59/210 | 210/210 | 1 | 5.46% [4.53, 6.43] | – | 10 s | Intel(R) Xeon(R) Processor @ 2.10GHz, 4 CP-SAT threads | [2026-11-27_cpsat_qvsc-baselines](submissions/2026-11-27_cpsat_qvsc-baselines) |
 | 7 | Exhaustive enumeration | classical | verified, re-run | 16/210 | 16/210 | 1 (deterministic) | 0% | 1.25 [0.00579, 55.7] | none (runs to completion) | Intel(R) Xeon(R) Processor @ 2.10GHz, 1 thread | [2026-11-27_exact_qvsc-baselines](submissions/2026-11-27_exact_qvsc-baselines) |
-| 8 | QAOA p = 1, published angles for 3-regular and SK graphs (noiseless simulator) | quantum (simulator) | verified, re-run | 6/210 | 6/210 | 10 | 0% | – | 10 runs × 1,000 shots | no quantum device: noiseless state-vector simulation on a classical computer, AMD EPYC 9V74 80-Core Processor, 1 thread | [2026-12-10_qaoa-p1-published-sim_qvsc-baselines](submissions/2026-12-10_qaoa-p1-published-sim_qvsc-baselines) |
-| 9 | QAOA p = 10, published angles for 3-regular and SK graphs (noiseless simulator) | quantum (simulator) | verified, re-run | 6/210 | 6/210 | 10 | 0% | – | 10 runs × 1,000 shots | no quantum device: noiseless state-vector simulation on a classical computer, AMD EPYC 9V74 80-Core Processor, 1 thread | [2026-12-10_qaoa-p10-published-sim_qvsc-baselines](submissions/2026-12-10_qaoa-p10-published-sim_qvsc-baselines) |
-| 10 | Greedy + 1-flip local search | classical | verified, re-run | 5/210 | 210/210 | 1 (deterministic) | 9.16% [8.13, 10.24] | 0.0004 [0.0001, 0.0011] | none (runs to completion) | Intel(R) Xeon(R) Processor @ 2.10GHz, 1 thread | [2026-11-27_greedy-ls_qvsc-baselines](submissions/2026-11-27_greedy-ls_qvsc-baselines) |
-| 11 | LR-QAOA p = 10, linear ramp (noiseless simulator) | quantum (simulator) | verified, re-run | 2/210 | 2/210 | 10 | 0% | – | 10 runs × 1,000 shots | no quantum device: noiseless state-vector simulation on a classical computer, AMD EPYC 9V74 80-Core Processor, 1 thread | [2026-12-10_lr-qaoa-p10-sim_qvsc-baselines](submissions/2026-12-10_lr-qaoa-p10-sim_qvsc-baselines) |
-| 12 | QAOA p = 1, angles optimised per instance (noiseless simulator) | quantum (simulator) | verified, re-run | 2/210 | 2/210 | 10 | 0% | – | 10 runs × 1,000 shots | no quantum device: noiseless state-vector simulation on a classical computer, AMD EPYC 9V74 80-Core Processor, 1 thread | [2026-12-10_qaoa-p1-sim_qvsc-baselines](submissions/2026-12-10_qaoa-p1-sim_qvsc-baselines) |
+| 8 | ParityCut | classical | verified | 12/210 | 12/210 | 1 (deterministic) | 0% | *0.0389 [0.00898, 0.118]* | 900 s | Intel Core i7-13700H | [2026-12-13_paritycut_lyjlcbhtq](submissions/2026-12-13_paritycut_lyjlcbhtq) |
+| 9 | QAOA p = 1, published angles for 3-regular and SK graphs (noiseless simulator) | quantum (simulator) | verified, re-run | 6/210 | 6/210 | 10 | 0% | – | 10 runs × 1,000 shots | no quantum device: noiseless state-vector simulation on a classical computer, AMD EPYC 9V74 80-Core Processor, 1 thread | [2026-12-10_qaoa-p1-published-sim_qvsc-baselines](submissions/2026-12-10_qaoa-p1-published-sim_qvsc-baselines) |
+| 10 | QAOA p = 10, published angles for 3-regular and SK graphs (noiseless simulator) | quantum (simulator) | verified, re-run | 6/210 | 6/210 | 10 | 0% | – | 10 runs × 1,000 shots | no quantum device: noiseless state-vector simulation on a classical computer, AMD EPYC 9V74 80-Core Processor, 1 thread | [2026-12-10_qaoa-p10-published-sim_qvsc-baselines](submissions/2026-12-10_qaoa-p10-published-sim_qvsc-baselines) |
+| 11 | Greedy + 1-flip local search | classical | verified, re-run | 5/210 | 210/210 | 1 (deterministic) | 9.16% [8.13, 10.24] | 0.0004 [0.0001, 0.0011] | none (runs to completion) | Intel(R) Xeon(R) Processor @ 2.10GHz, 1 thread | [2026-11-27_greedy-ls_qvsc-baselines](submissions/2026-11-27_greedy-ls_qvsc-baselines) |
+| 12 | LR-QAOA p = 10, linear ramp (noiseless simulator) | quantum (simulator) | verified, re-run | 2/210 | 2/210 | 10 | 0% | – | 10 runs × 1,000 shots | no quantum device: noiseless state-vector simulation on a classical computer, AMD EPYC 9V74 80-Core Processor, 1 thread | [2026-12-10_lr-qaoa-p10-sim_qvsc-baselines](submissions/2026-12-10_lr-qaoa-p10-sim_qvsc-baselines) |
+| 13 | QAOA p = 1, angles optimised per instance (noiseless simulator) | quantum (simulator) | verified, re-run | 2/210 | 2/210 | 10 | 0% | – | 10 runs × 1,000 shots | no quantum device: noiseless state-vector simulation on a classical computer, AMD EPYC 9V74 80-Core Processor, 1 thread | [2026-12-10_qaoa-p1-sim_qvsc-baselines](submissions/2026-12-10_qaoa-p1-sim_qvsc-baselines) |
 
 **Robustness over the runs**
 
@@ -318,409 +322,409 @@ As declared in submission.toml, or as stated by the authors for published rows (
 Bold: the cut reaches the target. Status: *optimal* (best known = proven bound), *best-known*,
 *below-reference* (no solution in this repository reaches the literature value yet), *open*.
 
-| Instance | Family | n | m | Weights | Target | Best verified | Upper bound | Status | Burer-Monteiro SDP + rounding | OR-Tools CP-SAT | Exhaustive enumeration | Greedy + 1-flip local search | Simulated annealing | Tabu search (1-flip) | LR-QAOA p = 10, linear ramp (noiseless simulator) | QAOA p = 1, published angles for 3-regular and SK graphs (noiseless simulator) | QAOA p = 1, angles optimised per instance (noiseless simulator) | QAOA p = 10, published angles for 3-regular and SK graphs (noiseless simulator) |
-|:--|:--|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| g05_60.0 | biqmac | 60 | 885 | unit | 536 | 536 | 597 | best-known | **536** | 521 |  | 522 | **536** | **536** |  |  |  |  |
-| g05_60.1 | biqmac | 60 | 885 | unit | 532 | 532 | 595 | best-known | **532** | 524 |  | 516 | **532** | **532** |  |  |  |  |
-| g05_60.2 | biqmac | 60 | 885 | unit | 529 | 529 | 598 | best-known | **529** | 518 |  | 520 | **529** | **529** |  |  |  |  |
-| g05_60.3 | biqmac | 60 | 885 | unit | 538 | 538 | 590 | best-known | **538** | 526 |  | 522 | **538** | **538** |  |  |  |  |
-| g05_60.4 | biqmac | 60 | 885 | unit | 527 | 527 | 590 | best-known | **527** | 523 |  | 520 | **527** | **527** |  |  |  |  |
-| g05_60.5 | biqmac | 60 | 885 | unit | 533 | 533 | 592 | best-known | **533** | **533** |  | 520 | **533** | **533** |  |  |  |  |
-| g05_60.6 | biqmac | 60 | 885 | unit | 531 | 531 | 592 | best-known | **531** | 523 |  | 526 | **531** | **531** |  |  |  |  |
-| g05_60.7 | biqmac | 60 | 885 | unit | 535 | 535 | 593 | best-known | **535** | 524 |  | 526 | **535** | **535** |  |  |  |  |
-| g05_60.8 | biqmac | 60 | 885 | unit | 530 | 530 | 596 | best-known | **530** | 525 |  | 524 | **530** | **530** |  |  |  |  |
-| g05_60.9 | biqmac | 60 | 885 | unit | 533 | 533 | 590 | best-known | **533** | **533** |  | 512 | **533** | **533** |  |  |  |  |
-| g05_80.0 | biqmac | 80 | 1580 | unit | 929 | 929 | 1080 | best-known | **929** | 908 |  | 900 | **929** | **929** |  |  |  |  |
-| g05_80.1 | biqmac | 80 | 1580 | unit | 941 | 941 | 1083 | best-known | **941** | 909 |  | **941** | **941** | **941** |  |  |  |  |
-| g05_80.2 | biqmac | 80 | 1580 | unit | 934 | 934 | 1068 | best-known | **934** | 911 |  | 920 | **934** | **934** |  |  |  |  |
-| g05_80.3 | biqmac | 80 | 1580 | unit | 923 | 923 | 1087 | best-known | **923** | 906 |  | 910 | **923** | **923** |  |  |  |  |
-| g05_80.4 | biqmac | 80 | 1580 | unit | 932 | 932 | 1074 | best-known | **932** | 916 |  | 926 | **932** | **932** |  |  |  |  |
-| g05_80.5 | biqmac | 80 | 1580 | unit | 926 | 926 | 1079 | best-known | **926** | 919 |  | 918 | **926** | **926** |  |  |  |  |
-| g05_80.6 | biqmac | 80 | 1580 | unit | 929 | 929 | 1089 | best-known | **929** | 925 |  | 910 | **929** | **929** |  |  |  |  |
-| g05_80.7 | biqmac | 80 | 1580 | unit | 929 | 929 | 1076 | best-known | **929** | 907 |  | 913 | **929** | **929** |  |  |  |  |
-| g05_80.8 | biqmac | 80 | 1580 | unit | 925 | 925 | 1079 | best-known | **925** | 913 |  | 897 | **925** | **925** |  |  |  |  |
-| g05_80.9 | biqmac | 80 | 1580 | unit | 923 | 923 | 1080 | best-known | **923** | 912 |  | 909 | **923** | **923** |  |  |  |  |
-| pm1d_80.0 | biqmac | 80 | 3128 | pm1 | 227 | 227 | 820 | best-known | **227** | 199 |  | 208 | **227** | **227** |  |  |  |  |
-| pm1d_80.1 | biqmac | 80 | 3128 | pm1 | 245 | 245 | 973 | best-known | **245** | 234 |  | 237 | **245** | **245** |  |  |  |  |
-| pm1d_80.2 | biqmac | 80 | 3128 | pm1 | 284 | 284 | 800 | best-known | **284** | 230 |  | 250 | **284** | **284** |  |  |  |  |
-| pm1d_80.3 | biqmac | 80 | 3128 | pm1 | 291 | 291 | 897 | best-known | **291** | 252 |  | 266 | **291** | **291** |  |  |  |  |
-| pm1d_80.4 | biqmac | 80 | 3128 | pm1 | 251 | 251 | 820 | best-known | **251** | 190 |  | 221 | **251** | **251** |  |  |  |  |
-| pm1d_80.5 | biqmac | 80 | 3128 | pm1 | 242 | 242 | 810 | best-known | **242** | 215 |  | 216 | **242** | **242** |  |  |  |  |
-| pm1d_80.6 | biqmac | 80 | 3128 | pm1 | 205 | 205 | 642 | best-known | **205** | 175 |  | 204 | **205** | **205** |  |  |  |  |
-| pm1d_80.7 | biqmac | 80 | 3128 | pm1 | 249 | 249 | 814 | best-known | **249** | 223 |  | 220 | **249** | **249** |  |  |  |  |
-| pm1d_80.8 | biqmac | 80 | 3128 | pm1 | 293 | 293 | 1430 | best-known | **293** | 263 |  | 283 | **293** | **293** |  |  |  |  |
-| pm1d_80.9 | biqmac | 80 | 3128 | pm1 | 258 | 258 | 802 | best-known | **258** | 226 |  | 234 | **258** | **258** |  |  |  |  |
-| pm1s_80.0 | biqmac | 80 | 316 | pm1 | 79 | 79 | 80 | best-known | **79** | 78 |  | 61 | **79** | **79** |  |  |  |  |
-| pm1s_80.1 | biqmac | 80 | 316 | pm1 | 85 | 85 | 90 | best-known | **85** | 81 |  | 64 | **85** | **85** |  |  |  |  |
-| pm1s_80.2 | biqmac | 80 | 316 | pm1 | 82 | 82 | 92 | best-known | **82** | 77 |  | 73 | **82** | **82** |  |  |  |  |
-| pm1s_80.3 | biqmac | 80 | 316 | pm1 | 81 | 81 | 83 | best-known | **81** | **81** |  | 79 | **81** | **81** |  |  |  |  |
-| pm1s_80.4 | biqmac | 80 | 316 | pm1 | 70 | 70 | 75 | best-known | **70** | 65 |  | 60 | **70** | **70** |  |  |  |  |
-| pm1s_80.5 | biqmac | 80 | 316 | pm1 | 87 | 87 | 87 | optimal | **87** | **87** |  | 71 | **87** | **87** |  |  |  |  |
-| pm1s_80.6 | biqmac | 80 | 316 | pm1 | 73 | 73 | 79 | best-known | **73** | 72 |  | 62 | **73** | **73** |  |  |  |  |
-| pm1s_80.7 | biqmac | 80 | 316 | pm1 | 83 | 83 | 88 | best-known | **83** | 82 |  | 73 | **83** | **83** |  |  |  |  |
-| pm1s_80.8 | biqmac | 80 | 316 | pm1 | 81 | 81 | 85 | best-known | **81** | 78 |  | 79 | **81** | **81** |  |  |  |  |
-| pm1s_80.9 | biqmac | 80 | 316 | pm1 | 70 | 70 | 73 | best-known | **70** | 69 |  | 60 | **70** | **70** |  |  |  |  |
-| g05_100.0 | biqmac | 100 | 2475 | unit | 1430 | 1430 | 1692 | best-known | **1430** | 1412 |  | 1403 | **1430** | **1430** |  |  |  |  |
-| g05_100.1 | biqmac | 100 | 2475 | unit | 1425 | 1425 | 1701 | best-known | **1425** | 1399 |  | 1408 | **1425** | **1425** |  |  |  |  |
-| g05_100.2 | biqmac | 100 | 2475 | unit | 1432 | 1432 | 1708 | best-known | **1432** | 1387 |  | 1411 | **1432** | **1432** |  |  |  |  |
-| g05_100.3 | biqmac | 100 | 2475 | unit | 1424 | 1424 | 1697 | best-known | **1424** | 1398 |  | 1394 | **1424** | **1424** |  |  |  |  |
-| g05_100.4 | biqmac | 100 | 2475 | unit | 1440 | 1440 | 1691 | best-known | **1440** | 1398 |  | 1391 | **1440** | **1440** |  |  |  |  |
-| g05_100.5 | biqmac | 100 | 2475 | unit | 1436 | 1436 | 1687 | best-known | **1436** | 1417 |  | 1401 | **1436** | **1436** |  |  |  |  |
-| g05_100.6 | biqmac | 100 | 2475 | unit | 1434 | 1434 | 1691 | best-known | **1434** | 1405 |  | 1386 | **1434** | **1434** |  |  |  |  |
-| g05_100.7 | biqmac | 100 | 2475 | unit | 1431 | 1431 | 1686 | best-known | **1431** | 1404 |  | 1413 | **1431** | **1431** |  |  |  |  |
-| g05_100.8 | biqmac | 100 | 2475 | unit | 1432 | 1432 | 1689 | best-known | **1432** | 1415 |  | 1425 | **1432** | **1432** |  |  |  |  |
-| g05_100.9 | biqmac | 100 | 2475 | unit | 1430 | 1430 | 1691 | best-known | **1430** | 1403 |  | 1415 | **1430** | **1430** |  |  |  |  |
-| ising2.5-100_5555 | biqmac | 100 | 4881 | integer | 2460049 | 2460049 | 2604355 | best-known | **2460049** | **2460049** |  | 2237729 | **2460049** | **2460049** |  |  |  |  |
-| ising2.5-100_6666 | biqmac | 100 | 4877 | integer | 2031217 | 2031217 | 2140160 | best-known | **2031217** | **2031217** |  | 1765427 | **2031217** | **2031217** |  |  |  |  |
-| ising2.5-100_7777 | biqmac | 100 | 4869 | integer | 3363230 | 3363230 | 3446273 | best-known | **3363230** | **3363230** |  | 3108006 | **3363230** | **3363230** |  |  |  |  |
-| ising3.0-100_5555 | biqmac | 100 | 4575 | integer | 2448189 | 2448189 | 2499342 | best-known | **2448189** | **2448189** |  | 2253670 | **2448189** | **2448189** |  |  |  |  |
-| ising3.0-100_6666 | biqmac | 100 | 4543 | integer | 1984099 | 1984099 | 2000754 | best-known | **1984099** | **1984099** |  | 1763947 | **1984099** | 1980555 |  |  |  |  |
-| ising3.0-100_7777 | biqmac | 100 | 4546 | integer | 3335814 | 3335814 | 3351068 | best-known | **3335814** | **3335814** |  | 3066985 | **3335814** | **3335814** |  |  |  |  |
-| pm1d_100.0 | biqmac | 100 | 4901 | pm1 | 340 | 340 | 2005 | best-known | **340** | 271 |  | 280 | **340** | **340** |  |  |  |  |
-| pm1d_100.1 | biqmac | 100 | 4901 | pm1 | 324 | 324 | 2167 | best-known | **324** | 249 |  | 297 | **324** | **324** |  |  |  |  |
-| pm1d_100.2 | biqmac | 100 | 4901 | pm1 | 389 | 389 | 1972 | best-known | **389** | 306 |  | 384 | **389** | **389** |  |  |  |  |
-| pm1d_100.3 | biqmac | 100 | 4901 | pm1 | 400 | 400 | 2171 | best-known | **400** | 341 |  | 319 | **400** | **400** |  |  |  |  |
-| pm1d_100.4 | biqmac | 100 | 4901 | pm1 | 363 | 363 | 1996 | best-known | **363** | 285 |  | 331 | **363** | **363** |  |  |  |  |
-| pm1d_100.5 | biqmac | 100 | 4901 | pm1 | 441 | 441 | 2084 | best-known | **441** | 374 |  | 410 | **441** | **441** |  |  |  |  |
-| pm1d_100.6 | biqmac | 100 | 4901 | pm1 | 367 | 367 | 2030 | best-known | **367** | 308 |  | 352 | **367** | **367** |  |  |  |  |
-| pm1d_100.7 | biqmac | 100 | 4901 | pm1 | 361 | 361 | 1957 | best-known | **361** | 284 |  | 307 | **361** | **361** |  |  |  |  |
-| pm1d_100.8 | biqmac | 100 | 4901 | pm1 | 385 | 385 | 2068 | best-known | **385** | 308 |  | 357 | **385** | **385** |  |  |  |  |
-| pm1d_100.9 | biqmac | 100 | 4901 | pm1 | 405 | 405 | 2075 | best-known | **405** | 349 |  | 384 | **405** | **405** |  |  |  |  |
-| pm1s_100.0 | biqmac | 100 | 495 | pm1 | 127 | 127 | 146 | best-known | **127** | 121 |  | 106 | **127** | **127** |  |  |  |  |
-| pm1s_100.1 | biqmac | 100 | 495 | pm1 | 126 | 126 | 146 | best-known | **126** | 118 |  | 98 | **126** | **126** |  |  |  |  |
-| pm1s_100.2 | biqmac | 100 | 495 | pm1 | 125 | 125 | 141 | best-known | **125** | 118 |  | 107 | **125** | **125** |  |  |  |  |
-| pm1s_100.3 | biqmac | 100 | 495 | pm1 | 111 | 111 | 133 | best-known | **111** | 110 |  | 85 | **111** | **111** |  |  |  |  |
-| pm1s_100.4 | biqmac | 100 | 495 | pm1 | 128 | 128 | 146 | best-known | **128** | **128** |  | 118 | **128** | **128** |  |  |  |  |
-| pm1s_100.5 | biqmac | 100 | 495 | pm1 | 128 | 128 | 150 | best-known | **128** | **128** |  | 108 | **128** | **128** |  |  |  |  |
-| pm1s_100.6 | biqmac | 100 | 495 | pm1 | 122 | 122 | 141 | best-known | **122** | 114 |  | 108 | **122** | **122** |  |  |  |  |
-| pm1s_100.7 | biqmac | 100 | 495 | pm1 | 112 | 112 | 127 | best-known | **112** | 101 |  | 95 | **112** | **112** |  |  |  |  |
-| pm1s_100.8 | biqmac | 100 | 495 | pm1 | 120 | 120 | 137 | best-known | **120** | 110 |  | 104 | **120** | **120** |  |  |  |  |
-| pm1s_100.9 | biqmac | 100 | 495 | pm1 | 127 | 127 | 141 | best-known | **127** | 117 |  | 107 | **127** | **127** |  |  |  |  |
-| pw01_100.0 | biqmac | 100 | 495 | positive | 2019 | 2019 | 2488 | best-known | **2019** | **2019** |  | 1934 | **2019** | **2019** |  |  |  |  |
-| pw01_100.1 | biqmac | 100 | 495 | positive | 2060 | 2060 | 2520 | best-known | **2060** | **2060** |  | 1992 | **2060** | **2060** |  |  |  |  |
-| pw01_100.2 | biqmac | 100 | 495 | positive | 2032 | 2032 | 2481 | best-known | **2032** | 1988 |  | 1975 | **2032** | **2032** |  |  |  |  |
-| pw01_100.3 | biqmac | 100 | 495 | positive | 2067 | 2067 | 2530 | best-known | **2067** | 2046 |  | 2040 | **2067** | **2067** |  |  |  |  |
-| pw01_100.4 | biqmac | 100 | 495 | positive | 2039 | 2039 | 2492 | best-known | **2039** | 2026 |  | 1900 | **2039** | **2039** |  |  |  |  |
-| pw01_100.5 | biqmac | 100 | 495 | positive | 2108 | 2108 | 2602 | best-known | **2108** | 2062 |  | 1988 | **2108** | **2108** |  |  |  |  |
-| pw01_100.6 | biqmac | 100 | 495 | positive | 2032 | 2032 | 2469 | best-known | **2032** | 1993 |  | 1944 | **2032** | **2032** |  |  |  |  |
-| pw01_100.7 | biqmac | 100 | 495 | positive | 2074 | 2074 | 2560 | best-known | **2074** | 2019 |  | 1970 | **2074** | **2074** |  |  |  |  |
-| pw01_100.8 | biqmac | 100 | 495 | positive | 2022 | 2022 | 2448 | best-known | **2022** | 2004 |  | 1940 | **2022** | **2022** |  |  |  |  |
-| pw01_100.9 | biqmac | 100 | 495 | positive | 2005 | 2005 | 2492 | best-known | **2005** | 1999 |  | 1896 | **2005** | **2005** |  |  |  |  |
-| pw05_100.0 | biqmac | 100 | 2475 | positive | 8190 | 8190 | 13291 | best-known | **8190** | 7977 |  | 8087 | **8190** | **8190** |  |  |  |  |
-| pw05_100.1 | biqmac | 100 | 2475 | positive | 8045 | 8045 | 12781 | best-known | **8045** | 7871 |  | 7881 | **8045** | **8045** |  |  |  |  |
-| pw05_100.2 | biqmac | 100 | 2475 | positive | 8039 | 8039 | 12689 | best-known | **8039** | 7908 |  | 7973 | **8039** | **8039** |  |  |  |  |
-| pw05_100.3 | biqmac | 100 | 2475 | positive | 8139 | 8139 | 13134 | best-known | **8139** | 7925 |  | 7895 | **8139** | **8139** |  |  |  |  |
-| pw05_100.4 | biqmac | 100 | 2475 | positive | 8125 | 8125 | 13233 | best-known | **8125** | 7982 |  | 7949 | **8125** | **8125** |  |  |  |  |
-| pw05_100.5 | biqmac | 100 | 2475 | positive | 8169 | 8169 | 13212 | best-known | **8169** | 8020 |  | 8100 | **8169** | **8169** |  |  |  |  |
-| pw05_100.6 | biqmac | 100 | 2475 | positive | 8217 | 8217 | 13082 | best-known | **8217** | 8098 |  | 8133 | **8217** | **8217** |  |  |  |  |
-| pw05_100.7 | biqmac | 100 | 2475 | positive | 8249 | 8249 | 12999 | best-known | **8249** | 8224 |  | 8044 | **8249** | **8249** |  |  |  |  |
-| pw05_100.8 | biqmac | 100 | 2475 | positive | 8199 | 8199 | 12851 | best-known | **8199** | 7952 |  | 8010 | **8199** | **8199** |  |  |  |  |
-| pw05_100.9 | biqmac | 100 | 2475 | positive | 8099 | 8099 | 13176 | best-known | **8099** | 7948 |  | 8032 | **8099** | **8099** |  |  |  |  |
-| pw09_100.0 | biqmac | 100 | 4455 | positive | 13585 | 13585 | 23557 | best-known | **13585** | 13231 |  | 13365 | **13585** | **13585** |  |  |  |  |
-| pw09_100.1 | biqmac | 100 | 4455 | positive | 13417 | 13417 | 23247 | best-known | **13417** | 13142 |  | 13290 | **13417** | **13417** |  |  |  |  |
-| pw09_100.2 | biqmac | 100 | 4455 | positive | 13461 | 13461 | 23342 | best-known | **13461** | 13137 |  | 13292 | **13461** | **13461** |  |  |  |  |
-| pw09_100.3 | biqmac | 100 | 4455 | positive | 13656 | 13656 | 23622 | best-known | **13656** | 13388 |  | 13586 | **13656** | **13656** |  |  |  |  |
-| pw09_100.4 | biqmac | 100 | 4455 | positive | 13514 | 13514 | 23461 | best-known | **13514** | 13228 |  | 13280 | **13514** | **13514** |  |  |  |  |
-| pw09_100.5 | biqmac | 100 | 4455 | positive | 13574 | 13574 | 23677 | best-known | **13574** | 13277 |  | 13554 | **13574** | **13574** |  |  |  |  |
-| pw09_100.6 | biqmac | 100 | 4455 | positive | 13640 | 13640 | 23666 | best-known | **13640** | 13337 |  | 13538 | **13640** | **13640** |  |  |  |  |
-| pw09_100.7 | biqmac | 100 | 4455 | positive | 13501 | 13501 | 23576 | best-known | **13501** | 13226 |  | 13495 | **13501** | **13501** |  |  |  |  |
-| pw09_100.8 | biqmac | 100 | 4455 | positive | 13593 | 13593 | 23555 | best-known | **13593** | 13400 |  | 13491 | **13593** | **13593** |  |  |  |  |
-| pw09_100.9 | biqmac | 100 | 4455 | positive | 13658 | 13658 | 23709 | best-known | **13658** | 13348 |  | 13541 | **13658** | **13658** |  |  |  |  |
-| t2g10_5555 | biqmac | 100 | 200 | integer | 6049461 | 6049461 | 6257862 | best-known | **6049461** | **6049461** |  | 5249155 | **6049461** | **6049461** |  |  |  |  |
-| t2g10_6666 | biqmac | 100 | 200 | integer | 5757868 | 5757868 | 5757868 | optimal | **5757868** | **5757868** |  | 4821968 | **5757868** | **5757868** |  |  |  |  |
-| t2g10_7777 | biqmac | 100 | 200 | integer | 6509837 | 6509837 | 6509837 | optimal | **6509837** | **6509837** |  | 5785630 | **6509837** | **6509837** |  |  |  |  |
-| w01_100.0 | biqmac | 100 | 466 | integer | 651 | 651 | 1051 | best-known | **651** | 590 |  | 525 | **651** | **651** |  |  |  |  |
-| w01_100.1 | biqmac | 100 | 468 | integer | 719 | 719 | 1074 | best-known | **719** | 709 |  | 676 | **719** | **719** |  |  |  |  |
-| w01_100.2 | biqmac | 100 | 460 | integer | 676 | 676 | 1139 | best-known | **676** | 657 |  | 610 | **676** | **676** |  |  |  |  |
-| w01_100.3 | biqmac | 100 | 475 | integer | 813 | 813 | 1217 | best-known | **813** | 768 |  | 729 | **813** | **813** |  |  |  |  |
-| w01_100.4 | biqmac | 100 | 464 | integer | 668 | 668 | 1003 | best-known | **668** | **668** |  | 585 | **668** | **668** |  |  |  |  |
-| w01_100.5 | biqmac | 100 | 473 | integer | 643 | 643 | 1029 | best-known | **643** | 624 |  | 554 | **643** | **643** |  |  |  |  |
-| w01_100.6 | biqmac | 100 | 474 | integer | 654 | 654 | 1044 | best-known | **654** | **654** |  | 558 | **654** | **654** |  |  |  |  |
-| w01_100.7 | biqmac | 100 | 476 | integer | 725 | 725 | 1154 | best-known | **725** | **725** |  | 623 | **725** | **725** |  |  |  |  |
-| w01_100.8 | biqmac | 100 | 473 | integer | 721 | 721 | 1081 | best-known | **721** | 634 |  | 702 | **721** | **721** |  |  |  |  |
-| w01_100.9 | biqmac | 100 | 475 | integer | 729 | 729 | 1122 | best-known | **729** | 675 |  | 611 | **729** | **729** |  |  |  |  |
-| w05_100.0 | biqmac | 100 | 2343 | integer | 1646 | 1646 | 5906 | best-known | **1646** | 1511 |  | 1464 | **1646** | **1646** |  |  |  |  |
-| w05_100.1 | biqmac | 100 | 2357 | integer | 1606 | 1606 | 5685 | best-known | **1606** | 1491 |  | 1467 | **1606** | **1606** |  |  |  |  |
-| w05_100.2 | biqmac | 100 | 2352 | integer | 1902 | 1902 | 6025 | best-known | **1902** | 1797 |  | 1643 | **1902** | **1902** |  |  |  |  |
-| w05_100.3 | biqmac | 100 | 2365 | integer | 1627 | 1627 | 5847 | best-known | **1627** | 1498 |  | 1377 | **1627** | **1627** |  |  |  |  |
-| w05_100.4 | biqmac | 100 | 2348 | integer | 1546 | 1546 | 5573 | best-known | **1546** | 1341 |  | 1239 | **1546** | **1546** |  |  |  |  |
-| w05_100.5 | biqmac | 100 | 2360 | integer | 1581 | 1581 | 5859 | best-known | **1581** | 1509 |  | 1467 | **1581** | **1581** |  |  |  |  |
-| w05_100.6 | biqmac | 100 | 2355 | integer | 1479 | 1479 | 5766 | best-known | **1479** | 1217 |  | 1254 | **1479** | **1479** |  |  |  |  |
-| w05_100.7 | biqmac | 100 | 2365 | integer | 1987 | 1987 | 6164 | best-known | **1987** | 1662 |  | 1867 | **1987** | **1987** |  |  |  |  |
-| w05_100.8 | biqmac | 100 | 2364 | integer | 1311 | 1311 | 5417 | best-known | **1311** | 1079 |  | 1151 | **1311** | **1311** |  |  |  |  |
-| w05_100.9 | biqmac | 100 | 2355 | integer | 1752 | 1752 | 5853 | best-known | **1752** | 1430 |  | 1507 | **1752** | **1752** |  |  |  |  |
-| w09_100.0 | biqmac | 100 | 4223 | integer | 2121 | 2121 | 10817 | best-known | **2121** | 1621 |  | 1881 | **2121** | **2121** |  |  |  |  |
-| w09_100.1 | biqmac | 100 | 4222 | integer | 2096 | 2096 | 10812 | best-known | **2096** | 1484 |  | 1927 | **2096** | **2096** |  |  |  |  |
-| w09_100.2 | biqmac | 100 | 4252 | integer | 2738 | 2738 | 11470 | best-known | **2738** | 2353 |  | 2678 | **2738** | **2738** |  |  |  |  |
-| w09_100.3 | biqmac | 100 | 4254 | integer | 1990 | 1990 | 10762 | best-known | **1990** | 1667 |  | 1796 | **1990** | **1990** |  |  |  |  |
-| w09_100.4 | biqmac | 100 | 4222 | integer | 2033 | 2033 | 10557 | best-known | **2033** | 1492 |  | 1939 | **2033** | **2033** |  |  |  |  |
-| w09_100.5 | biqmac | 100 | 4258 | integer | 2433 | 2433 | 10966 | best-known | **2433** | 2015 |  | 2120 | **2433** | **2433** |  |  |  |  |
-| w09_100.6 | biqmac | 100 | 4245 | integer | 2220 | 2220 | 10697 | best-known | **2220** | 1729 |  | 2039 | **2220** | **2220** |  |  |  |  |
-| w09_100.7 | biqmac | 100 | 4258 | integer | 2252 | 2252 | 10944 | best-known | **2252** | 1706 |  | 2092 | **2252** | **2252** |  |  |  |  |
-| w09_100.8 | biqmac | 100 | 4258 | integer | 1843 | 1843 | 10354 | best-known | **1843** | 1628 |  | 1336 | **1843** | **1843** |  |  |  |  |
-| w09_100.9 | biqmac | 100 | 4258 | integer | 2043 | 2043 | 10698 | best-known | **2043** | 1692 |  | 1971 | **2043** | **2043** |  |  |  |  |
-| t3g5_5555 | biqmac | 125 | 375 | integer | 10933215 | 10933215 | 13328389 | best-known | **10933215** | 10906193 |  | 9890824 | **10933215** | **10933215** |  |  |  |  |
-| t3g5_6666 | biqmac | 125 | 375 | integer | 11582216 | 11582216 | 14311279 | best-known | **11582216** | **11582216** |  | 10140209 | **11582216** | **11582216** |  |  |  |  |
-| t3g5_7777 | biqmac | 125 | 375 | integer | 11552046 | 11552046 | 13790951 | best-known | **11552046** | 11363709 |  | 9615517 | **11552046** | **11552046** |  |  |  |  |
-| ising2.5-150_5555 | biqmac | 150 | 10711 | integer | 4363532 | 4363532 | 4746181 | best-known | **4363532** | 4359704 |  | 4120887 | 4354687 | **4363532** |  |  |  |  |
-| ising2.5-150_6666 | biqmac | 150 | 10722 | integer | 4057153 | 4057153 | 4408645 | best-known | **4057153** | **4057153** |  | 3698549 | 4050730 | 4049125 |  |  |  |  |
-| ising2.5-150_7777 | biqmac | 150 | 10698 | integer | 4243269 | 4243269 | 4634366 | best-known | **4243269** | 4238120 |  | 4079117 | 4238120 | **4243269** |  |  |  |  |
-| ising3.0-150_5555 | biqmac | 150 | 8390 | integer | 4279261 | 4279261 | 4371039 | best-known | **4279261** | **4279261** |  | 3959623 | **4279261** | **4279261** |  |  |  |  |
-| ising3.0-150_6666 | biqmac | 150 | 8432 | integer | 3949317 | 3949317 | 4064824 | best-known | **3949317** | **3949317** |  | 3559886 | 3945007 | **3949317** |  |  |  |  |
-| ising3.0-150_7777 | biqmac | 150 | 8413 | integer | 4211158 | 4211158 | 4313567 | best-known | **4211158** | **4211158** |  | 3988315 | 4197117 | 4207282 |  |  |  |  |
-| ising2.5-200_5555 | biqmac | 200 | 18237 | integer | 6294701 | 6294701 | 7150406 | best-known | **6294701** | 6269953 |  | 5740995 | 6265836 | 6292051 |  |  |  |  |
-| ising2.5-200_6666 | biqmac | 200 | 18246 | integer | 6795365 | 6795365 | 7783965 | best-known | **6795365** | 6720140 |  | 6291052 | 6765378 | 6791117 |  |  |  |  |
-| ising2.5-200_7777 | biqmac | 200 | 18230 | integer | 5568272 | 5568272 | 6503283 | best-known | **5568272** | 5529479 |  | 5165693 | 5552091 | 5563058 |  |  |  |  |
-| ising3.0-200_5555 | biqmac | 200 | 10459 | integer | 6215531 | 6215531 | 6454498 | best-known | **6215531** | 6212591 |  | 5848173 | 6208487 | 6205007 |  |  |  |  |
-| ising3.0-200_6666 | biqmac | 200 | 10474 | integer | 6756263 | 6756263 | 7022390 | best-known | **6756263** | **6756263** |  | 6318435 | 6723333 | 6749508 |  |  |  |  |
-| ising3.0-200_7777 | biqmac | 200 | 10492 | integer | 5560824 | 5560824 | 5823518 | best-known | **5560824** | 5560064 |  | 5076642 | 5542231 | 5552641 |  |  |  |  |
-| t3g6_5555 | biqmac | 216 | 648 | integer | 17434469 | 17434469 | 23157277 | best-known | **17434469** | 16456199 |  | 14325830 | **17434469** | **17434469** |  |  |  |  |
-| t3g6_6666 | biqmac | 216 | 648 | integer | 20217380 | 20217380 | 25785973 | best-known | 20214949 | 19893812 |  | 17415627 | **20217380** | **20217380** |  |  |  |  |
-| t3g6_7777 | biqmac | 216 | 648 | integer | 19475011 | 19475011 | 25093991 | best-known | **19475011** | 19212371 |  | 17002031 | **19475011** | **19475011** |  |  |  |  |
-| t2g15_5555 | biqmac | 225 | 450 | integer | 15051133 | 15051133 | 16237121 | best-known | 15031588 | **15051133** |  | 13275844 | **15051133** | **15051133** |  |  |  |  |
-| t2g15_6666 | biqmac | 225 | 450 | integer | 15763716 | 15763716 | 16586883 | best-known | **15763716** | 15752637 |  | 14345113 | **15763716** | 15752637 |  |  |  |  |
-| t2g15_7777 | biqmac | 225 | 450 | integer | 15269399 | 15269399 | 16277335 | best-known | **15269399** | 15214820 |  | 13066867 | **15269399** | **15269399** |  |  |  |  |
-| ising2.5-250_5555 | biqmac | 250 | 26522 | integer | 7919449 | 7919143 |  | below-reference | 7919143 |  |  | 7290793 | 7875883 | 7912891 |  |  |  |  |
-| ising2.5-250_6666 | biqmac | 250 | 26533 | integer | 6925717 | 6922648 |  | below-reference | 6922648 |  |  | 6307993 | 6899680 | 6900328 |  |  |  |  |
-| ising2.5-250_7777 | biqmac | 250 | 26534 | integer | 6596797 | 6596797 |  | best-known | **6596797** |  |  | 6098104 | 6542986 | 6575152 |  |  |  |  |
-| ising3.0-250_5555 | biqmac | 250 | 12039 | integer | 7823791 | 7823791 | 8324401 | best-known | **7823791** | 7818586 |  | 7148006 | 7783244 | 7814543 |  |  |  |  |
-| ising3.0-250_6666 | biqmac | 250 | 12008 | integer | 6903351 | 6903351 | 7425636 | best-known | **6903351** | 6892616 |  | 6416692 | 6858842 | 6887373 |  |  |  |  |
-| ising3.0-250_7777 | biqmac | 250 | 12031 | integer | 6418276 | 6418276 | 6875567 | best-known | **6418276** | **6418276** |  | 6069152 | 6385491 | 6409579 |  |  |  |  |
-| ising2.5-300_5555 | biqmac | 300 | 34576 | integer | 8579363 | 8572591 |  | below-reference | 8572591 |  |  | 7904104 | 8507902 | 8545414 |  |  |  |  |
-| ising2.5-300_6666 | biqmac | 300 | 34753 | integer | 9102033 | 9098732 |  | below-reference | 9098732 |  |  | 8299047 | 9013502 | 9093418 |  |  |  |  |
-| ising2.5-300_7777 | biqmac | 300 | 34717 | integer | 8323804 | 8316557 |  | below-reference | 8316557 |  |  | 7782374 | 8252617 | 8309186 |  |  |  |  |
-| ising3.0-300_5555 | biqmac | 300 | 14011 | integer | 8493173 | 8489959 | 9314584 | below-reference | 8489959 | 8469388 |  | 7583377 | 8436340 | 8476800 |  |  |  |  |
-| ising3.0-300_6666 | biqmac | 300 | 13882 | integer | 8915110 | 8915110 | 9662808 | best-known | **8915110** | 8903024 |  | 8131697 | 8866756 | 8903057 |  |  |  |  |
-| ising3.0-300_7777 | biqmac | 300 | 13983 | integer | 8242904 | 8241481 | 9138840 | below-reference | 8241481 | 8199481 |  | 7659234 | 8201194 | 8215491 |  |  |  |  |
-| t3g7_5555 | biqmac | 343 | 1029 | integer | 28302918 | 28302918 | 37907547 | best-known | 28235737 | 26586006 |  | 24200480 | **28302918** | **28302918** |  |  |  |  |
-| t3g7_6666 | biqmac | 343 | 1029 | integer | 33611981 | 33611981 | 42948090 | best-known | 33542142 | 33393381 |  | 28033908 | **33611981** | **33611981** |  |  |  |  |
-| t3g7_7777 | biqmac | 343 | 1029 | integer | 29118445 | 29118445 | 39120716 | best-known | 28969392 | 27864448 |  | 25633569 | **29118445** | 29109603 |  |  |  |  |
-| t2g20_5555 | biqmac | 400 | 800 | integer | 24838942 | 24761356 | 27482900 | below-reference | 24754046 | 24760088 |  | 21410346 | 24761356 | 24717785 |  |  |  |  |
-| t2g20_6666 | biqmac | 400 | 800 | integer | 29290570 | 29290570 | 32269735 | best-known | 29254704 | 29019514 |  | 26440964 | 29234286 | **29290570** |  |  |  |  |
-| t2g20_7777 | biqmac | 400 | 800 | integer | 28349398 | 28300105 | 31126162 | below-reference | 28238799 | 28015855 |  | 24596042 | 28300105 | 28210924 |  |  |  |  |
-| G1 | gset | 800 | 19176 | unit | 11624 | 11624 |  | best-known | 11598 |  |  | 11404 | **11624** | **11624** |  |  |  |  |
-| G10 | gset | 800 | 19176 | pm1 | 2000 | 2000 |  | best-known | 1976 |  |  | 1740 | 1999 | **2000** |  |  |  |  |
-| G11 | gset | 800 | 1600 | pm1 | 564 | 564 |  | best-known | 552 |  |  | 464 | **564** | **564** |  |  |  |  |
-| G12 | gset | 800 | 1600 | pm1 | 556 | 556 |  | best-known | 548 |  |  | 452 | **556** | **556** |  |  |  |  |
-| G13 | gset | 800 | 1600 | pm1 | 582 | 582 |  | best-known | 574 |  |  | 468 | **582** | **582** |  |  |  |  |
-| G14 | gset | 800 | 4694 | unit | 3064 | 3063 |  | below-reference | 3041 |  |  | 2960 | 3063 | 3063 |  |  |  |  |
-| G15 | gset | 800 | 4661 | unit | 3050 | 3050 |  | best-known | 3031 |  |  | 2928 | **3050** | 3042 |  |  |  |  |
-| G16 | gset | 800 | 4672 | unit | 3052 | 3052 |  | best-known | 3029 |  |  | 2938 | **3052** | 3048 |  |  |  |  |
-| G17 | gset | 800 | 4667 | unit | 3047 | 3047 |  | best-known | 3023 |  |  | 2939 | **3047** | 3042 |  |  |  |  |
-| G18 | gset | 800 | 4694 | pm1 | 992 | 991 |  | below-reference | 976 |  |  | 861 | 991 | 991 |  |  |  |  |
-| G19 | gset | 800 | 4661 | pm1 | 906 | 906 |  | best-known | 891 |  |  | 756 | **906** | **906** |  |  |  |  |
-| G2 | gset | 800 | 19176 | unit | 11620 | 11620 |  | best-known | 11596 |  |  | 11301 | **11620** | 11617 |  |  |  |  |
-| G20 | gset | 800 | 4672 | pm1 | 941 | 941 |  | best-known | 926 |  |  | 778 | **941** | **941** |  |  |  |  |
-| G21 | gset | 800 | 4667 | pm1 | 931 | 931 |  | best-known | 918 |  |  | 779 | **931** | **931** |  |  |  |  |
-| G3 | gset | 800 | 19176 | unit | 11622 | 11622 |  | best-known | 11592 |  |  | 11406 | **11622** | **11622** |  |  |  |  |
-| G4 | gset | 800 | 19176 | unit | 11646 | 11646 |  | best-known | 11626 |  |  | 11326 | **11646** | **11646** |  |  |  |  |
-| G5 | gset | 800 | 19176 | unit | 11631 | 11631 |  | best-known | 11605 |  |  | 11345 | **11631** | **11631** |  |  |  |  |
-| G6 | gset | 800 | 19176 | pm1 | 2178 | 2178 |  | best-known | 2147 |  |  | 2003 | **2178** | **2178** |  |  |  |  |
-| G7 | gset | 800 | 19176 | pm1 | 2006 | 2006 |  | best-known | 1972 |  |  | 1711 | **2006** | **2006** |  |  |  |  |
-| G8 | gset | 800 | 19176 | pm1 | 2005 | 2005 |  | best-known | 1981 |  |  | 1823 | **2005** | 2003 |  |  |  |  |
-| G9 | gset | 800 | 19176 | pm1 | 2054 | 2054 |  | best-known | 2023 |  |  | 1804 | **2054** | **2054** |  |  |  |  |
-| G43 | gset | 1000 | 9990 | unit | 6660 | 6660 |  | best-known | 6640 |  |  | 6471 | **6660** | **6660** |  |  |  |  |
-| G44 | gset | 1000 | 9990 | unit | 6650 | 6650 |  | best-known | 6616 |  |  | 6410 | **6650** | **6650** |  |  |  |  |
-| G45 | gset | 1000 | 9990 | unit | 6654 | 6654 |  | best-known | 6611 |  |  | 6360 | **6654** | 6650 |  |  |  |  |
-| G46 | gset | 1000 | 9990 | unit | 6649 | 6649 |  | best-known | 6614 |  |  | 6379 | **6649** | 6647 |  |  |  |  |
-| G47 | gset | 1000 | 9990 | unit | 6657 | 6657 |  | best-known | 6625 |  |  | 6356 | **6657** | 6655 |  |  |  |  |
-| G51 | gset | 1000 | 5909 | unit | 3848 | 3848 |  | best-known | 3815 |  |  | 3723 | **3848** | 3841 |  |  |  |  |
-| G52 | gset | 1000 | 5916 | unit | 3851 | 3849 |  | below-reference | 3818 |  |  | 3729 | 3849 | 3847 |  |  |  |  |
-| G53 | gset | 1000 | 5914 | unit | 3850 | 3849 |  | below-reference | 3816 |  |  | 3727 | 3849 | 3847 |  |  |  |  |
-| G54 | gset | 1000 | 5916 | unit | 3852 | 3851 |  | below-reference | 3819 |  |  | 3702 | 3851 | 3840 |  |  |  |  |
-| G22 | gset | 2000 | 19990 | unit | 13359 | 13359 |  | best-known | 13252 |  |  | 12856 | **13359** | 13352 |  |  |  |  |
-| G23 | gset | 2000 | 19990 | unit | 13344 | 13344 |  | best-known | 13236 |  |  | 12852 | **13344** | 13342 |  |  |  |  |
-| G24 | gset | 2000 | 19990 | unit | 13337 | 13337 |  | best-known | 13235 |  |  | 12810 | **13337** | 13332 |  |  |  |  |
-| G25 | gset | 2000 | 19990 | unit | 13340 | 13338 |  | below-reference | 13235 |  |  | 12760 | 13338 | 13330 |  |  |  |  |
-| G26 | gset | 2000 | 19990 | unit | 13328 | 13326 |  | below-reference | 13222 |  |  | 12787 | 13326 | 13315 |  |  |  |  |
-| G27 | gset | 2000 | 19990 | pm1 | 3341 | 3341 |  | best-known | 3247 |  |  | 2774 | **3341** | 3311 |  |  |  |  |
-| G28 | gset | 2000 | 19990 | pm1 | 3298 | 3298 |  | best-known | 3195 |  |  | 2785 | **3298** | 3280 |  |  |  |  |
-| G29 | gset | 2000 | 19990 | pm1 | 3405 | 3405 |  | best-known | 3290 |  |  | 2870 | **3405** | 3400 |  |  |  |  |
-| G30 | gset | 2000 | 19990 | pm1 | 3413 | 3412 |  | below-reference | 3316 |  |  | 2948 | 3412 | 3412 |  |  |  |  |
-| G31 | gset | 2000 | 19990 | pm1 | 3310 | 3309 |  | below-reference | 3198 |  |  | 2773 | 3309 | 3295 |  |  |  |  |
-| G32 | gset | 2000 | 4000 | pm1 | 1410 | 1408 |  | below-reference | 1352 |  |  | 1154 | 1406 | 1408 |  |  |  |  |
-| G33 | gset | 2000 | 4000 | pm1 | 1382 | 1378 |  | below-reference | 1326 |  |  | 1112 | 1378 | 1374 |  |  |  |  |
-| G34 | gset | 2000 | 4000 | pm1 | 1384 | 1380 |  | below-reference | 1336 |  |  | 1124 | 1380 | 1380 |  |  |  |  |
-| G35 | gset | 2000 | 11778 | unit | 7687 | 7680 |  | below-reference | 7605 |  |  | 7380 | 7680 | 7661 |  |  |  |  |
-| G36 | gset | 2000 | 11766 | unit | 7680 | 7669 |  | below-reference | 7592 |  |  | 7391 | 7669 | 7642 |  |  |  |  |
-| G37 | gset | 2000 | 11785 | unit | 7691 | 7683 |  | below-reference | 7610 |  |  | 7399 | 7683 | 7671 |  |  |  |  |
-| G38 | gset | 2000 | 11779 | unit | 7688 | 7683 |  | below-reference | 7608 |  |  | 7411 | 7683 | 7660 |  |  |  |  |
-| G39 | gset | 2000 | 11778 | pm1 | 2408 | 2405 |  | below-reference | 2334 |  |  | 2047 | 2405 | 2366 |  |  |  |  |
-| G40 | gset | 2000 | 11766 | pm1 | 2400 | 2397 |  | below-reference | 2325 |  |  | 2048 | 2397 | 2363 |  |  |  |  |
-| G41 | gset | 2000 | 11785 | pm1 | 2405 | 2403 |  | below-reference | 2346 |  |  | 2062 | 2403 | 2387 |  |  |  |  |
-| G42 | gset | 2000 | 11779 | pm1 | 2481 | 2475 |  | below-reference | 2425 |  |  | 2073 | 2475 | 2447 |  |  |  |  |
-| G48 | gset | 3000 | 6000 | unit | 6000 | 6000 |  | best-known | **6000** |  |  | **6000** | **6000** | **6000** |  |  |  |  |
-| G49 | gset | 3000 | 6000 | unit | 6000 | 6000 |  | best-known | **6000** |  |  | **6000** | **6000** | **6000** |  |  |  |  |
-| G50 | gset | 3000 | 6000 | unit | 5880 | 5880 |  | best-known | 5876 |  |  | **5880** | **5880** | **5880** |  |  |  |  |
-| G55 | gset | 5000 | 12498 | unit | 10299 | 10288 |  | below-reference | 10134 |  |  | 9627 | 10288 | 10237 |  |  |  |  |
-| G56 | gset | 5000 | 12498 | pm1 | 4017 | 4008 |  | below-reference | 3856 |  |  | 3233 | 4008 | 3972 |  |  |  |  |
-| G57 | gset | 5000 | 10000 | pm1 | 3494 | 3472 |  | below-reference | 3310 |  |  | 2846 | 3472 | 3442 |  |  |  |  |
-| G58 | gset | 5000 | 29570 | unit | 19294 | 19254 |  | below-reference | 19030 |  |  | 18594 | 19254 | 19168 |  |  |  |  |
-| G59 | gset | 5000 | 29570 | pm1 | 6088 | 6045 |  | below-reference | 5827 |  |  | 5280 | 6045 | 5936 |  |  |  |  |
-| G60 | gset | 7000 | 17148 | unit | 14190 | 14174 |  | below-reference | 13956 |  |  | 13274 | 14174 | 14094 |  |  |  |  |
-| G61 | gset | 7000 | 17148 | pm1 | 5799 | 5772 |  | below-reference | 5555 |  |  | 4724 | 5772 | 5696 |  |  |  |  |
-| G62 | gset | 7000 | 14000 | pm1 | 4872 | 4828 |  | below-reference | 4602 |  |  | 3922 | 4828 | 4792 |  |  |  |  |
-| G63 | gset | 7000 | 41459 | unit | 27045 | 26982 |  | below-reference | 26657 |  |  | 26047 | 26982 | 26867 |  |  |  |  |
-| G64 | gset | 7000 | 41459 | pm1 | 8752 | 8720 |  | below-reference | 8376 |  |  | 7491 | 8720 | 8513 |  |  |  |  |
-| G65 | gset | 8000 | 16000 | pm1 | 5562 | 5522 |  | below-reference | 5250 |  |  | 4502 | 5522 | 5466 |  |  |  |  |
-| G66 | gset | 9000 | 18000 | pm1 | 6364 | 6298 |  | below-reference | 5976 |  |  | 5194 | 6298 | 6236 |  |  |  |  |
-| G67 | gset | 10000 | 20000 | pm1 | 6950 | 6892 |  | below-reference | 6534 |  |  | 5582 | 6892 | 6804 |  |  |  |  |
-| G70 | gset | 10000 | 9999 | unit | 9595 | 9564 |  | below-reference | 9519 |  |  | 8948 | 9564 | 9264 |  |  |  |  |
-| G72 | gset | 10000 | 20000 | pm1 | 7008 | 6942 |  | below-reference | 6594 |  |  | 5648 | 6942 | 6854 |  |  |  |  |
-| G77 | gset | 14000 | 28000 | pm1 | 9940 | 9850 |  | below-reference | 9332 |  |  | 8072 | 9850 | 9748 |  |  |  |  |
-| G81 | gset | 20000 | 40000 | pm1 | 14060 | 13908 |  | below-reference | 13152 |  |  | 11382 | 13908 | 13746 |  |  |  |  |
-| heavyhex-d3-pm1-s1 | heavyhex | 19 | 20 | pm1 | 10 | 10 | 10 | optimal | **10** | **10** | **10** | 9 | **10** | **10** | **10** |  | **10** |  |
-| heavyhex-d3-pm1-s2 | heavyhex | 19 | 20 | pm1 | 7 | 7 | 7 | optimal | **7** | **7** | **7** | 3 | **7** | **7** | **7** |  | **7** |  |
-| heavyhex-d5-pm1-s1 | heavyhex | 57 | 64 | pm1 | 30 | 30 | 30 | optimal | **30** | **30** |  | 20 | **30** | **30** |  |  |  |  |
-| heavyhex-d5-pm1-s2 | heavyhex | 57 | 64 | pm1 | 28 | 28 | 28 | optimal | **28** | **28** |  | 22 | **28** | **28** |  |  |  |  |
-| heavyhex-d7-pm1-s1 | heavyhex | 115 | 132 | pm1 | 75 | 75 | 75 | optimal | **75** | **75** |  | 56 | **75** | **75** |  |  |  |  |
-| heavyhex-d7-pm1-s2 | heavyhex | 115 | 132 | pm1 | 66 | 66 | 66 | optimal | **66** | **66** |  | 46 | **66** | **66** |  |  |  |  |
-| ibm-eagle127-pm1-s1 | heavyhex | 127 | 144 | pm1 | 68 | 68 | 68 | optimal | **68** | **68** |  | 54 | **68** | **68** |  |  |  |  |
-| ibm-eagle127-pm1-s2 | heavyhex | 127 | 144 | pm1 | 62 | 62 | 62 | optimal | **62** | **62** |  | 43 | **62** | **62** |  |  |  |  |
-| ibm-heron133-pm1-s1 | heavyhex | 133 | 150 | pm1 | 77 | 77 | 77 | optimal | **77** | **77** |  | 60 | **77** | **77** |  |  |  |  |
-| ibm-heron133-pm1-s2 | heavyhex | 133 | 150 | pm1 | 65 | 65 | 65 | optimal | **65** | **65** |  | 46 | **65** | **65** |  |  |  |  |
-| ibm-heron156-pm1-s1 | heavyhex | 156 | 176 | pm1 | 82 | 82 | 82 | optimal | **82** | **82** |  | 64 | **82** | **82** |  |  |  |  |
-| ibm-heron156-pm1-s2 | heavyhex | 156 | 176 | pm1 | 93 | 93 | 93 | optimal | **93** | **93** |  | 72 | **93** | **93** |  |  |  |  |
-| heavyhex-d9-pm1-s1 | heavyhex | 193 | 224 | pm1 | 94 | 94 | 94 | optimal | **94** | **94** |  | 64 | **94** | **94** |  |  |  |  |
-| heavyhex-d9-pm1-s2 | heavyhex | 193 | 224 | pm1 | 105 | 105 | 105 | optimal | **105** | **105** |  | 86 | **105** | **105** |  |  |  |  |
-| heavyhex-d11-pm1-s1 | heavyhex | 291 | 340 | pm1 | 148 | 148 | 148 | optimal | **148** | **148** |  | 101 | **148** | **148** |  |  |  |  |
-| heavyhex-d11-pm1-s2 | heavyhex | 291 | 340 | pm1 | 143 | 143 | 143 | optimal | **143** | **143** |  | 103 | **143** | **143** |  |  |  |  |
-| heavyhex-d15-pm1-s1 | heavyhex | 547 | 644 | pm1 | 313 | 313 |  | best-known | **313** |  |  | 226 | **313** | **313** |  |  |  |  |
-| heavyhex-d15-pm1-s2 | heavyhex | 547 | 644 | pm1 | 291 | 291 |  | best-known | **291** |  |  | 225 | **291** | **291** |  |  |  |  |
-| sg3dl051000 | mqlib | 125 | 375 | pm1 | 110 | 110 | 114 | best-known | **110** | 102 |  | 96 | **110** | **110** |  |  |  |  |
-| sg3dl0510000 | mqlib | 125 | 375 | pm1 | 112 | 112 | 114 | best-known | **112** | 108 |  | 98 | **112** | **112** |  |  |  |  |
-| sg3dl052000 | mqlib | 125 | 375 | pm1 | 112 | 112 | 114 | best-known | **112** | 106 |  | 96 | **112** | **112** |  |  |  |  |
-| sg3dl053000 | mqlib | 125 | 375 | pm1 | 106 | 106 | 112 | best-known | **106** | 104 |  | 84 | **106** | **106** |  |  |  |  |
-| sg3dl054000 | mqlib | 125 | 375 | pm1 | 114 | 114 | 114 | optimal | **114** | **114** |  | 92 | **114** | **114** |  |  |  |  |
-| sg3dl055000 | mqlib | 125 | 375 | pm1 | 112 | 112 | 116 | best-known | **112** | 100 |  | 102 | **112** | **112** |  |  |  |  |
-| sg3dl056000 | mqlib | 125 | 375 | pm1 | 110 | 110 | 113 | best-known | **110** | 100 |  | 94 | **110** | **110** |  |  |  |  |
-| sg3dl057000 | mqlib | 125 | 375 | pm1 | 112 | 112 | 118 | best-known | **112** | 104 |  | 92 | **112** | **112** |  |  |  |  |
-| sg3dl058000 | mqlib | 125 | 375 | pm1 | 108 | 108 | 113 | best-known | **108** | 106 |  | 80 | **108** | **108** |  |  |  |  |
-| sg3dl059000 | mqlib | 125 | 375 | pm1 | 110 | 110 | 111 | best-known | **110** | 104 |  | 102 | **110** | **110** |  |  |  |  |
-| Torus_3_8_50 | mqlib | 512 | 1536 | pm1 | 458 | 458 |  | best-known | 450 |  |  | 408 | **458** | **458** |  |  |  |  |
-| Torusg_3_8 | mqlib | 512 | 1536 | integer | 41684814 | 41684814 |  | best-known | 41471593 |  |  | 34281414 | 41679408 | **41684814** |  |  |  |  |
-| sg3dl101000 | mqlib | 1000 | 3000 | pm1 | 896 | 894 |  | below-reference | 864 |  |  | 746 | 894 | 894 |  |  |  |  |
-| sg3dl1010000 | mqlib | 1000 | 3000 | pm1 | 894 | 894 |  | best-known | 872 |  |  | 732 | **894** | **894** |  |  |  |  |
-| sg3dl102000 | mqlib | 1000 | 3000 | pm1 | 900 | 900 |  | best-known | 876 |  |  | 728 | **900** | **900** |  |  |  |  |
-| sg3dl103000 | mqlib | 1000 | 3000 | pm1 | 892 | 892 |  | best-known | 864 |  |  | 772 | **892** | 890 |  |  |  |  |
-| sg3dl104000 | mqlib | 1000 | 3000 | pm1 | 898 | 898 |  | best-known | 874 |  |  | 724 | **898** | **898** |  |  |  |  |
-| sg3dl105000 | mqlib | 1000 | 3000 | pm1 | 886 | 886 |  | best-known | 864 |  |  | 714 | 884 | **886** |  |  |  |  |
-| sg3dl106000 | mqlib | 1000 | 3000 | pm1 | 888 | 888 |  | best-known | 860 |  |  | 724 | **888** | **888** |  |  |  |  |
-| sg3dl107000 | mqlib | 1000 | 3000 | pm1 | 900 | 900 |  | best-known | 874 |  |  | 750 | **900** | 898 |  |  |  |  |
-| sg3dl108000 | mqlib | 1000 | 3000 | pm1 | 882 | 880 |  | below-reference | 864 |  |  | 774 | 880 | 880 |  |  |  |  |
-| sg3dl109000 | mqlib | 1000 | 3000 | pm1 | 902 | 902 |  | best-known | 870 |  |  | 766 | **902** | **902** |  |  |  |  |
-| sg3dl141000 | mqlib | 2744 | 8232 | pm1 | 2446 | 2438 |  | below-reference | 2330 |  |  | 2068 | 2438 | 2438 |  |  |  |  |
-| sg3dl1410000 | mqlib | 2744 | 8232 | pm1 | 2458 | 2452 |  | below-reference | 2340 |  |  | 2096 | 2448 | 2452 |  |  |  |  |
-| sg3dl142000 | mqlib | 2744 | 8232 | pm1 | 2458 | 2454 |  | below-reference | 2342 |  |  | 2020 | 2454 | 2454 |  |  |  |  |
-| sg3dl143000 | mqlib | 2744 | 8232 | pm1 | 2444 | 2434 |  | below-reference | 2330 |  |  | 2058 | 2434 | 2434 |  |  |  |  |
-| sg3dl144000 | mqlib | 2744 | 8232 | pm1 | 2450 | 2444 |  | below-reference | 2344 |  |  | 2066 | 2444 | 2444 |  |  |  |  |
-| sg3dl145000 | mqlib | 2744 | 8232 | pm1 | 2446 | 2442 |  | below-reference | 2326 |  |  | 2000 | 2442 | 2442 |  |  |  |  |
-| sg3dl146000 | mqlib | 2744 | 8232 | pm1 | 2452 | 2446 |  | below-reference | 2334 |  |  | 2060 | 2446 | 2444 |  |  |  |  |
-| sg3dl147000 | mqlib | 2744 | 8232 | pm1 | 2444 | 2436 |  | below-reference | 2328 |  |  | 2106 | 2436 | 2432 |  |  |  |  |
-| sg3dl148000 | mqlib | 2744 | 8232 | pm1 | 2448 | 2442 |  | below-reference | 2348 |  |  | 2076 | 2440 | 2442 |  |  |  |  |
-| sg3dl149000 | mqlib | 2744 | 8232 | pm1 | 2428 | 2420 |  | below-reference | 2302 |  |  | 2058 | 2420 | 2416 |  |  |  |  |
-| Torus_3_15_50 | mqlib | 3375 | 10125 | pm1 | 3006 | 3006 |  | best-known | 2866 |  |  | 2564 | **3006** | **3006** |  |  |  |  |
-| Torusg_3_15 | mqlib | 3375 | 10125 | integer | 283807744 | 283807744 |  | best-known | 278923324 |  |  | 242274421 | **283807744** | 274391046 |  |  |  |  |
-| pegasus-P2-pm1-s1 | pegasus | 40 | 164 | pm1 | 41 | 41 | 41 | optimal | **41** | **41** |  | 36 | **41** | **41** |  |  |  |  |
-| pegasus-P2-pm1-s2 | pegasus | 40 | 164 | pm1 | 37 | 37 | 37 | optimal | **37** | **37** |  | 35 | **37** | **37** |  |  |  |  |
-| pegasus-P3-pm1-s1 | pegasus | 128 | 704 | pm1 | 144 | 144 | 158 | best-known | **144** | 126 |  | 120 | **144** | **144** |  |  |  |  |
-| pegasus-P3-pm1-s2 | pegasus | 128 | 704 | pm1 | 150 | 150 | 174 | best-known | **150** | 146 |  | 128 | **150** | **150** |  |  |  |  |
-| pegasus-P4-pm1-s1 | pegasus | 264 | 1604 | pm1 | 333 | 333 | 394 | best-known | 331 | 291 |  | 256 | **333** | **333** |  |  |  |  |
-| pegasus-P4-pm1-s2 | pegasus | 264 | 1604 | pm1 | 337 | 337 | 425 | best-known | 334 | 303 |  | 280 | **337** | **337** |  |  |  |  |
-| pegasus-P6-pm1-s1 | pegasus | 680 | 4484 | pm1 | 902 | 902 |  | best-known | 884 |  |  | 776 | **902** | **902** |  |  |  |  |
-| pegasus-P6-pm1-s2 | pegasus | 680 | 4484 | pm1 | 933 | 933 |  | best-known | 920 |  |  | 766 | **933** | **933** |  |  |  |  |
-| pegasus-P8-pm1-s1 | pegasus | 1288 | 8804 | pm1 | 1742 | 1742 |  | best-known | 1699 |  |  | 1489 | **1742** | 1734 |  |  |  |  |
-| pegasus-P8-pm1-s2 | pegasus | 1288 | 8804 | pm1 | 1722 | 1722 |  | best-known | 1669 |  |  | 1491 | **1722** | 1706 |  |  |  |  |
-| pegasus-P16-pm1-s1 | pegasus | 5640 | 40484 | pm1 | 7808 | 7808 |  | best-known | 7479 |  |  | 6761 | **7808** | 7657 |  |  |  |  |
-| pegasus-P16-pm1-s2 | pegasus | 5640 | 40484 | pm1 | 8133 | 8133 |  | best-known | 7835 |  |  | 7028 | **8133** | 8023 |  |  |  |  |
-| planted-wishart-n32-a0.25 | planted | 32 | 350 | integer | 96 | 96 | 96 | optimal | **96** | **96** | **96** | 92 | **96** | **96** |  |  |  |  |
-| planted-wishart-n32-a0.5 | planted | 32 | 402 | integer | 144 | 144 | 144 | optimal | **144** | 136 | **144** | 128 | **144** | **144** |  |  |  |  |
-| planted-wishart-n64-a0.25 | planted | 64 | 1606 | integer | 108 | 108 | 108 | optimal | **108** | 100 |  | 92 | **108** | **108** |  |  |  |  |
-| planted-wishart-n64-a0.5 | planted | 64 | 1719 | integer | 368 | 368 | 368 | optimal | **368** | 320 |  | 328 | **368** | **368** |  |  |  |  |
-| planted-wishart-n100-a0.25 | planted | 100 | 4950 | integer | 577 | 577 | 577 | optimal | 573 | 529 |  | 537 | **577** | **577** |  |  |  |  |
-| planted-wishart-n100-a0.5 | planted | 100 | 4414 | integer | 1266 | 1226 | 1266 | below-reference | 1218 | 1104 |  | 1146 | 1218 | 1226 |  |  |  |  |
-| planted-loops-ibm-eagle127-a0.1 | planted | 127 | 124 | integer | 110 | 110 | 110 | optimal | **110** | **110** |  | 98 | **110** | **110** |  |  |  |  |
-| planted-wishart-n128-a0.25 | planted | 128 | 7012 | integer | 1224 | 1220 | 1224 | below-reference | 1212 | 1160 |  | 1168 | 1212 | 1220 |  |  |  |  |
-| planted-wishart-n128-a0.5 | planted | 128 | 7321 | integer | 1696 | 1616 | 1696 | below-reference | 1612 | 1312 |  | 1480 | 1612 | 1616 |  |  |  |  |
-| planted-loops-ibm-heron156-a0.1 | planted | 156 | 124 | integer | 104 | 104 | 104 | optimal | **104** | **104** |  | 90 | **104** | **104** |  |  |  |  |
-| planted-wishart-n156-a0.25 | planted | 156 | 12090 | integer | 1951 | 1939 | 1951 | below-reference | 1927 | 1687 |  | 1911 | 1927 | 1939 |  |  |  |  |
-| planted-wishart-n156-a0.5 | planted | 156 | 11039 | integer | 3094 | 2970 | 3094 | below-reference | 2952 | 2552 |  | 2840 | 2960 | 2970 |  |  |  |  |
-| planted-wishart-n256-a0.25 | planted | 256 | 29502 | integer | 5156 | 5092 | 5156 | below-reference | 5076 |  |  | 4972 | 5084 | 5092 |  |  |  |  |
-| planted-wishart-n256-a0.5 | planted | 256 | 30322 | integer | 9472 | 9096 | 9472 | below-reference | 9048 |  |  | 8712 | 9096 | 9096 |  |  |  |  |
-| planted-loops-cubic-L8-a0.2 | planted | 512 | 764 | integer | 478 | 478 | 478 | optimal | **478** |  |  | 366 | **478** | **478** |  |  |  |  |
-| planted-wishart-n512-a0.25 | planted | 512 | 121767 | integer | 16964 | 16636 | 16964 | below-reference | 16564 |  |  | 16316 | 16612 | 16636 |  |  |  |  |
-| planted-wishart-n512-a0.5 | planted | 512 | 124339 | integer | 32780 | 31100 | 32780 | below-reference | 30772 |  |  | 29644 | 31100 | 31016 |  |  |  |  |
-| planted-loops-heavyhex-d15-a0.1 | planted | 547 | 496 | integer | 434 | 434 | 434 | optimal | **434** |  |  | 358 | **434** | 430 |  |  |  |  |
-| planted-loops-zephyr-Z4-a0.15 | planted | 576 | 809 | integer | 352 | 352 | 352 | optimal | **352** |  |  | 258 | **352** | 350 |  |  |  |  |
-| planted-loops-zephyr-Z4-a0.3 | planted | 576 | 1485 | integer | 738 | 738 | 738 | optimal | **738** |  |  | 642 | **738** | **738** |  |  |  |  |
-| planted-loops-pegasus-P6-a0.15 | planted | 680 | 926 | integer | 392 | 392 | 392 | optimal | **392** |  |  | 300 | **392** | 388 |  |  |  |  |
-| planted-loops-pegasus-P6-a0.3 | planted | 680 | 1652 | integer | 844 | 844 | 844 | optimal | **844** |  |  | 588 | **844** | **844** |  |  |  |  |
-| planted-loops-cubic-L16-a0.15 | planted | 4096 | 4495 | integer | 2442 | 2438 | 2442 | below-reference | 2418 |  |  | 2048 | 2438 | 2362 |  |  |  |  |
-| planted-loops-cubic-L16-a0.3 | planted | 4096 | 7131 | integer | 4330 | 4330 | 4330 | optimal | 4326 |  |  | 3326 | **4330** | 4054 |  |  |  |  |
-| planted-loops-zephyr-Z12-a0.15 | planted | 4800 | 7091 | integer | 3270 | 3270 | 3270 | optimal | 3230 |  |  | 2392 | **3270** | 3130 |  |  |  |  |
-| planted-loops-zephyr-Z12-a0.3 | planted | 4800 | 13089 | integer | 6428 | 6428 | 6428 | optimal | **6428** |  |  | 4602 | **6428** | 6210 |  |  |  |  |
-| planted-loops-pegasus-P16-a0.15 | planted | 5640 | 7887 | integer | 3552 | 3544 | 3552 | below-reference | 3494 |  |  | 2666 | 3544 | 3426 |  |  |  |  |
-| planted-loops-pegasus-P16-a0.3 | planted | 5640 | 14142 | integer | 7246 | 7246 | 7246 | optimal | **7246** |  |  | 5056 | **7246** | 6832 |  |  |  |  |
-| reg3-n20-s1 | reg3 | 20 | 30 | unit | 27 | 27 | 27 | optimal | **27** | **27** | **27** | 26 | **27** | **27** |  | **27** |  | **27** |
-| reg3-n20-s2 | reg3 | 20 | 30 | unit | 27 | 27 | 27 | optimal | **27** | **27** | **27** | 26 | **27** | **27** |  | **27** |  | **27** |
-| reg3-n20-s3 | reg3 | 20 | 30 | unit | 26 | 26 | 26 | optimal | **26** | **26** | **26** | **26** | **26** | **26** |  | **26** |  | **26** |
-| reg3-n30-s1 | reg3 | 30 | 45 | unit | 41 | 41 | 41 | optimal | **41** | **41** | **41** | 39 | **41** | **41** |  |  |  |  |
-| reg3-n30-s2 | reg3 | 30 | 45 | unit | 42 | 42 | 42 | optimal | **42** | **42** | **42** | 37 | **42** | **42** |  |  |  |  |
-| reg3-n30-s3 | reg3 | 30 | 45 | unit | 40 | 40 | 40 | optimal | **40** | **40** | **40** | 36 | **40** | **40** |  |  |  |  |
-| reg3-n50-s1 | reg3 | 50 | 75 | unit | 68 | 68 | 68 | optimal | **68** | **68** |  | 66 | **68** | **68** |  |  |  |  |
-| reg3-n50-s2 | reg3 | 50 | 75 | unit | 69 | 69 | 69 | optimal | **69** | **69** |  | 63 | **69** | **69** |  |  |  |  |
-| reg3-n50-s3 | reg3 | 50 | 75 | unit | 67 | 67 | 67 | optimal | **67** | **67** |  | 64 | **67** | **67** |  |  |  |  |
-| reg3-n100-s1 | reg3 | 100 | 150 | unit | 137 | 137 | 137 | optimal | **137** | **137** |  | 129 | **137** | **137** |  |  |  |  |
-| reg3-n100-s2 | reg3 | 100 | 150 | unit | 137 | 137 | 137 | optimal | **137** | **137** |  | 125 | **137** | **137** |  |  |  |  |
-| reg3-n100-s3 | reg3 | 100 | 150 | unit | 137 | 137 | 137 | optimal | **137** | **137** |  | 129 | **137** | **137** |  |  |  |  |
-| reg3-n200-s1 | reg3 | 200 | 300 | unit | 274 | 274 | 276 | best-known | **274** | **274** |  | 259 | **274** | **274** |  |  |  |  |
-| reg3-n200-s2 | reg3 | 200 | 300 | unit | 272 | 272 | 272 | optimal | **272** | **272** |  | 251 | **272** | **272** |  |  |  |  |
-| reg3-n200-s3 | reg3 | 200 | 300 | unit | 276 | 276 | 276 | optimal | **276** | **276** |  | 263 | **276** | **276** |  |  |  |  |
-| reg3-n500-s1 | reg3 | 500 | 750 | unit | 691 | 691 |  | best-known | **691** |  |  | 639 | **691** | 690 |  |  |  |  |
-| reg3-n500-s2 | reg3 | 500 | 750 | unit | 692 | 692 |  | best-known | **692** |  |  | 643 | **692** | **692** |  |  |  |  |
-| reg3-n500-s3 | reg3 | 500 | 750 | unit | 689 | 689 |  | best-known | **689** |  |  | 646 | **689** | 688 |  |  |  |  |
-| reg3-n1000-s1 | reg3 | 1000 | 1500 | unit | 1382 | 1382 |  | best-known | 1379 |  |  | 1283 | **1382** | 1376 |  |  |  |  |
-| reg3-n1000-s2 | reg3 | 1000 | 1500 | unit | 1380 | 1380 |  | best-known | 1377 |  |  | 1304 | **1380** | 1371 |  |  |  |  |
-| reg3-n1000-s3 | reg3 | 1000 | 1500 | unit | 1381 | 1381 |  | best-known | 1376 |  |  | 1285 | **1381** | 1372 |  |  |  |  |
-| reg3-n2000-s1 | reg3 | 2000 | 3000 | unit | 2765 | 2765 |  | best-known | 2753 |  |  | 2565 | **2765** | 2726 |  |  |  |  |
-| reg3-n2000-s2 | reg3 | 2000 | 3000 | unit | 2767 | 2767 |  | best-known | 2756 |  |  | 2573 | **2767** | 2730 |  |  |  |  |
-| reg3-n2000-s3 | reg3 | 2000 | 3000 | unit | 2765 | 2765 |  | best-known | 2757 |  |  | 2570 | **2765** | 2731 |  |  |  |  |
-| reg3-n5000-s1 | reg3 | 5000 | 7500 | unit | 6912 | 6912 |  | best-known | 6868 |  |  | 6411 | **6912** | 6716 |  |  |  |  |
-| reg3-n5000-s2 | reg3 | 5000 | 7500 | unit | 6919 | 6919 |  | best-known | 6872 |  |  | 6414 | **6919** | 6773 |  |  |  |  |
-| reg3-n5000-s3 | reg3 | 5000 | 7500 | unit | 6915 | 6915 |  | best-known | 6871 |  |  | 6396 | **6915** | 6761 |  |  |  |  |
-| reg3-n10000-s1 | reg3 | 10000 | 15000 | unit | 13796 | 13796 |  | best-known | 13713 |  |  | 12809 | **13796** | 13445 |  |  |  |  |
-| reg3-n10000-s2 | reg3 | 10000 | 15000 | unit | 13807 | 13807 |  | best-known | 13716 |  |  | 12812 | **13807** | 13466 |  |  |  |  |
-| reg3-n10000-s3 | reg3 | 10000 | 15000 | unit | 13808 | 13808 |  | best-known | 13725 |  |  | 12777 | **13808** | 13473 |  |  |  |  |
-| sk-n20-s1 | sk | 20 | 190 | pm1 | 20 | 20 | 20 | optimal | **20** | **20** | **20** | **20** | **20** | **20** |  | **20** |  | **20** |
-| sk-n20-s2 | sk | 20 | 190 | pm1 | 21 | 21 | 21 | optimal | **21** | **21** | **21** | 18 | **21** | **21** |  | **21** |  | **21** |
-| sk-n20-s3 | sk | 20 | 190 | pm1 | 28 | 28 | 28 | optimal | **28** | **28** | **28** | 23 | **28** | **28** |  | **28** |  | **28** |
-| sk-n30-s1 | sk | 30 | 435 | pm1 | 55 | 55 | 55 | optimal | **55** | **55** | **55** | **55** | **55** | **55** |  |  |  |  |
-| sk-n30-s2 | sk | 30 | 435 | pm1 | 71 | 71 | 71 | optimal | **71** | 70 | **71** | **71** | **71** | **71** |  |  |  |  |
-| sk-n30-s3 | sk | 30 | 435 | pm1 | 56 | 56 | 56 | optimal | **56** | 54 | **56** | 49 | **56** | **56** |  |  |  |  |
-| sk-n50-s1 | sk | 50 | 1225 | pm1 | 146 | 146 | 241 | best-known | **146** | 133 |  | 128 | **146** | **146** |  |  |  |  |
-| sk-n50-s2 | sk | 50 | 1225 | pm1 | 147 | 147 | 246 | best-known | **147** | 134 |  | 139 | **147** | **147** |  |  |  |  |
-| sk-n50-s3 | sk | 50 | 1225 | pm1 | 130 | 130 | 220 | best-known | **130** | 115 |  | 103 | **130** | **130** |  |  |  |  |
-| sk-n100-s1 | sk | 100 | 4950 | pm1 | 380 | 380 | 1984 | best-known | **380** | 281 |  | 352 | **380** | **380** |  |  |  |  |
-| sk-n100-s2 | sk | 100 | 4950 | pm1 | 377 | 377 | 2236 | best-known | **377** | 294 |  | 332 | **377** | **377** |  |  |  |  |
-| sk-n100-s3 | sk | 100 | 4950 | pm1 | 329 | 329 | 2188 | best-known | **329** | 233 |  | 311 | **329** | **329** |  |  |  |  |
-| sk-n200-s1 | sk | 200 | 19900 | pm1 | 959 | 959 | 9721 | best-known | **959** | 472 |  | 881 | **959** | **959** |  |  |  |  |
-| sk-n200-s2 | sk | 200 | 19900 | pm1 | 1012 | 1012 | 9766 | best-known | **1012** | 440 |  | 960 | **1012** | **1012** |  |  |  |  |
-| sk-n200-s3 | sk | 200 | 19900 | pm1 | 1074 | 1074 | 9844 | best-known | **1074** | 509 |  | 955 | **1074** | **1074** |  |  |  |  |
-| sk-n500-s1 | sk | 500 | 124750 | pm1 | 4213 | 4213 |  | best-known | **4213** |  |  | 3969 | **4213** | **4213** |  |  |  |  |
-| sk-n500-s2 | sk | 500 | 124750 | pm1 | 4093 | 4093 |  | best-known | 4082 |  |  | 3964 | **4093** | **4093** |  |  |  |  |
-| sk-n500-s3 | sk | 500 | 124750 | pm1 | 4050 | 4050 |  | best-known | 4045 |  |  | 3681 | **4050** | **4050** |  |  |  |  |
-| sk-n1000-s1 | sk | 1000 | 499500 | pm1 | 11968 | 11968 |  | best-known | 11832 |  |  | 10833 | **11968** | 11964 |  |  |  |  |
-| sk-n2000-s1 | sk | 2000 | 1999000 | pm1 | 33115 | 33115 |  | best-known | 32593 |  |  | 30234 | **33115** | 33073 |  |  |  |  |
-| zephyr-Z2-pm1-s1 | zephyr | 160 | 1224 | pm1 | 247 | 247 | 307 | best-known | **247** | 219 |  | 215 | **247** | **247** |  |  |  |  |
-| zephyr-Z2-pm1-s2 | zephyr | 160 | 1224 | pm1 | 220 | 220 | 276 | best-known | **220** | 205 |  | 178 | **220** | **220** |  |  |  |  |
-| zephyr-Z3-pm1-s1 | zephyr | 336 | 2808 | pm1 | 475 | 475 | 684 | best-known | 473 | 419 |  | 370 | **475** | **475** |  |  |  |  |
-| zephyr-Z3-pm1-s2 | zephyr | 336 | 2808 | pm1 | 459 | 459 | 671 | best-known | 458 | 387 |  | 353 | **459** | **459** |  |  |  |  |
-| zephyr-Z4-pm1-s1 | zephyr | 576 | 5032 | pm1 | 924 | 924 |  | best-known | 906 |  |  | 797 | **924** | **924** |  |  |  |  |
-| zephyr-Z4-pm1-s2 | zephyr | 576 | 5032 | pm1 | 832 | 832 |  | best-known | 823 |  |  | 690 | **832** | 831 |  |  |  |  |
-| zephyr-Z6-pm1-s1 | zephyr | 1248 | 11400 | pm1 | 2081 | 2081 |  | best-known | 2012 |  |  | 1711 | **2081** | **2081** |  |  |  |  |
-| zephyr-Z6-pm1-s2 | zephyr | 1248 | 11400 | pm1 | 2059 | 2059 |  | best-known | 1997 |  |  | 1741 | **2059** | 2058 |  |  |  |  |
-| zephyr-Z12-pm1-s1 | zephyr | 4800 | 45864 | pm1 | 7744 | 7744 |  | best-known | 7317 |  |  | 6373 | **7744** | 7683 |  |  |  |  |
-| zephyr-Z12-pm1-s2 | zephyr | 4800 | 45864 | pm1 | 7597 | 7597 |  | best-known | 7193 |  |  | 6156 | **7597** | 7538 |  |  |  |  |
+| Instance | Family | n | m | Weights | Target | Best verified | Upper bound | Status | Burer-Monteiro SDP + rounding | OR-Tools CP-SAT | Exhaustive enumeration | Greedy + 1-flip local search | Simulated annealing | Tabu search (1-flip) | LR-QAOA p = 10, linear ramp (noiseless simulator) | QAOA p = 1, published angles for 3-regular and SK graphs (noiseless simulator) | QAOA p = 1, angles optimised per instance (noiseless simulator) | QAOA p = 10, published angles for 3-regular and SK graphs (noiseless simulator) | ParityCut |
+|:--|:--|--:|--:|:--|--:|--:|--:|:--|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| g05_60.0 | biqmac | 60 | 885 | unit | 536 | 536 | 597 | best-known | **536** | 521 |  | 522 | **536** | **536** |  |  |  |  |  |
+| g05_60.1 | biqmac | 60 | 885 | unit | 532 | 532 | 595 | best-known | **532** | 524 |  | 516 | **532** | **532** |  |  |  |  |  |
+| g05_60.2 | biqmac | 60 | 885 | unit | 529 | 529 | 598 | best-known | **529** | 518 |  | 520 | **529** | **529** |  |  |  |  |  |
+| g05_60.3 | biqmac | 60 | 885 | unit | 538 | 538 | 590 | best-known | **538** | 526 |  | 522 | **538** | **538** |  |  |  |  |  |
+| g05_60.4 | biqmac | 60 | 885 | unit | 527 | 527 | 590 | best-known | **527** | 523 |  | 520 | **527** | **527** |  |  |  |  |  |
+| g05_60.5 | biqmac | 60 | 885 | unit | 533 | 533 | 592 | best-known | **533** | **533** |  | 520 | **533** | **533** |  |  |  |  |  |
+| g05_60.6 | biqmac | 60 | 885 | unit | 531 | 531 | 592 | best-known | **531** | 523 |  | 526 | **531** | **531** |  |  |  |  |  |
+| g05_60.7 | biqmac | 60 | 885 | unit | 535 | 535 | 593 | best-known | **535** | 524 |  | 526 | **535** | **535** |  |  |  |  |  |
+| g05_60.8 | biqmac | 60 | 885 | unit | 530 | 530 | 596 | best-known | **530** | 525 |  | 524 | **530** | **530** |  |  |  |  |  |
+| g05_60.9 | biqmac | 60 | 885 | unit | 533 | 533 | 590 | best-known | **533** | **533** |  | 512 | **533** | **533** |  |  |  |  |  |
+| g05_80.0 | biqmac | 80 | 1580 | unit | 929 | 929 | 1080 | best-known | **929** | 908 |  | 900 | **929** | **929** |  |  |  |  |  |
+| g05_80.1 | biqmac | 80 | 1580 | unit | 941 | 941 | 1083 | best-known | **941** | 909 |  | **941** | **941** | **941** |  |  |  |  |  |
+| g05_80.2 | biqmac | 80 | 1580 | unit | 934 | 934 | 1068 | best-known | **934** | 911 |  | 920 | **934** | **934** |  |  |  |  |  |
+| g05_80.3 | biqmac | 80 | 1580 | unit | 923 | 923 | 1087 | best-known | **923** | 906 |  | 910 | **923** | **923** |  |  |  |  |  |
+| g05_80.4 | biqmac | 80 | 1580 | unit | 932 | 932 | 1074 | best-known | **932** | 916 |  | 926 | **932** | **932** |  |  |  |  |  |
+| g05_80.5 | biqmac | 80 | 1580 | unit | 926 | 926 | 1079 | best-known | **926** | 919 |  | 918 | **926** | **926** |  |  |  |  |  |
+| g05_80.6 | biqmac | 80 | 1580 | unit | 929 | 929 | 1089 | best-known | **929** | 925 |  | 910 | **929** | **929** |  |  |  |  |  |
+| g05_80.7 | biqmac | 80 | 1580 | unit | 929 | 929 | 1076 | best-known | **929** | 907 |  | 913 | **929** | **929** |  |  |  |  |  |
+| g05_80.8 | biqmac | 80 | 1580 | unit | 925 | 925 | 1079 | best-known | **925** | 913 |  | 897 | **925** | **925** |  |  |  |  |  |
+| g05_80.9 | biqmac | 80 | 1580 | unit | 923 | 923 | 1080 | best-known | **923** | 912 |  | 909 | **923** | **923** |  |  |  |  |  |
+| pm1d_80.0 | biqmac | 80 | 3128 | pm1 | 227 | 227 | 820 | best-known | **227** | 199 |  | 208 | **227** | **227** |  |  |  |  |  |
+| pm1d_80.1 | biqmac | 80 | 3128 | pm1 | 245 | 245 | 973 | best-known | **245** | 234 |  | 237 | **245** | **245** |  |  |  |  |  |
+| pm1d_80.2 | biqmac | 80 | 3128 | pm1 | 284 | 284 | 800 | best-known | **284** | 230 |  | 250 | **284** | **284** |  |  |  |  |  |
+| pm1d_80.3 | biqmac | 80 | 3128 | pm1 | 291 | 291 | 897 | best-known | **291** | 252 |  | 266 | **291** | **291** |  |  |  |  |  |
+| pm1d_80.4 | biqmac | 80 | 3128 | pm1 | 251 | 251 | 820 | best-known | **251** | 190 |  | 221 | **251** | **251** |  |  |  |  |  |
+| pm1d_80.5 | biqmac | 80 | 3128 | pm1 | 242 | 242 | 810 | best-known | **242** | 215 |  | 216 | **242** | **242** |  |  |  |  |  |
+| pm1d_80.6 | biqmac | 80 | 3128 | pm1 | 205 | 205 | 642 | best-known | **205** | 175 |  | 204 | **205** | **205** |  |  |  |  |  |
+| pm1d_80.7 | biqmac | 80 | 3128 | pm1 | 249 | 249 | 814 | best-known | **249** | 223 |  | 220 | **249** | **249** |  |  |  |  |  |
+| pm1d_80.8 | biqmac | 80 | 3128 | pm1 | 293 | 293 | 1430 | best-known | **293** | 263 |  | 283 | **293** | **293** |  |  |  |  |  |
+| pm1d_80.9 | biqmac | 80 | 3128 | pm1 | 258 | 258 | 802 | best-known | **258** | 226 |  | 234 | **258** | **258** |  |  |  |  |  |
+| pm1s_80.0 | biqmac | 80 | 316 | pm1 | 79 | 79 | 80 | best-known | **79** | 78 |  | 61 | **79** | **79** |  |  |  |  |  |
+| pm1s_80.1 | biqmac | 80 | 316 | pm1 | 85 | 85 | 90 | best-known | **85** | 81 |  | 64 | **85** | **85** |  |  |  |  |  |
+| pm1s_80.2 | biqmac | 80 | 316 | pm1 | 82 | 82 | 92 | best-known | **82** | 77 |  | 73 | **82** | **82** |  |  |  |  |  |
+| pm1s_80.3 | biqmac | 80 | 316 | pm1 | 81 | 81 | 83 | best-known | **81** | **81** |  | 79 | **81** | **81** |  |  |  |  |  |
+| pm1s_80.4 | biqmac | 80 | 316 | pm1 | 70 | 70 | 75 | best-known | **70** | 65 |  | 60 | **70** | **70** |  |  |  |  |  |
+| pm1s_80.5 | biqmac | 80 | 316 | pm1 | 87 | 87 | 87 | optimal | **87** | **87** |  | 71 | **87** | **87** |  |  |  |  |  |
+| pm1s_80.6 | biqmac | 80 | 316 | pm1 | 73 | 73 | 79 | best-known | **73** | 72 |  | 62 | **73** | **73** |  |  |  |  |  |
+| pm1s_80.7 | biqmac | 80 | 316 | pm1 | 83 | 83 | 88 | best-known | **83** | 82 |  | 73 | **83** | **83** |  |  |  |  |  |
+| pm1s_80.8 | biqmac | 80 | 316 | pm1 | 81 | 81 | 85 | best-known | **81** | 78 |  | 79 | **81** | **81** |  |  |  |  |  |
+| pm1s_80.9 | biqmac | 80 | 316 | pm1 | 70 | 70 | 73 | best-known | **70** | 69 |  | 60 | **70** | **70** |  |  |  |  |  |
+| g05_100.0 | biqmac | 100 | 2475 | unit | 1430 | 1430 | 1692 | best-known | **1430** | 1412 |  | 1403 | **1430** | **1430** |  |  |  |  |  |
+| g05_100.1 | biqmac | 100 | 2475 | unit | 1425 | 1425 | 1701 | best-known | **1425** | 1399 |  | 1408 | **1425** | **1425** |  |  |  |  |  |
+| g05_100.2 | biqmac | 100 | 2475 | unit | 1432 | 1432 | 1708 | best-known | **1432** | 1387 |  | 1411 | **1432** | **1432** |  |  |  |  |  |
+| g05_100.3 | biqmac | 100 | 2475 | unit | 1424 | 1424 | 1697 | best-known | **1424** | 1398 |  | 1394 | **1424** | **1424** |  |  |  |  |  |
+| g05_100.4 | biqmac | 100 | 2475 | unit | 1440 | 1440 | 1691 | best-known | **1440** | 1398 |  | 1391 | **1440** | **1440** |  |  |  |  |  |
+| g05_100.5 | biqmac | 100 | 2475 | unit | 1436 | 1436 | 1687 | best-known | **1436** | 1417 |  | 1401 | **1436** | **1436** |  |  |  |  |  |
+| g05_100.6 | biqmac | 100 | 2475 | unit | 1434 | 1434 | 1691 | best-known | **1434** | 1405 |  | 1386 | **1434** | **1434** |  |  |  |  |  |
+| g05_100.7 | biqmac | 100 | 2475 | unit | 1431 | 1431 | 1686 | best-known | **1431** | 1404 |  | 1413 | **1431** | **1431** |  |  |  |  |  |
+| g05_100.8 | biqmac | 100 | 2475 | unit | 1432 | 1432 | 1689 | best-known | **1432** | 1415 |  | 1425 | **1432** | **1432** |  |  |  |  |  |
+| g05_100.9 | biqmac | 100 | 2475 | unit | 1430 | 1430 | 1691 | best-known | **1430** | 1403 |  | 1415 | **1430** | **1430** |  |  |  |  |  |
+| ising2.5-100_5555 | biqmac | 100 | 4881 | integer | 2460049 | 2460049 | 2604355 | best-known | **2460049** | **2460049** |  | 2237729 | **2460049** | **2460049** |  |  |  |  |  |
+| ising2.5-100_6666 | biqmac | 100 | 4877 | integer | 2031217 | 2031217 | 2140160 | best-known | **2031217** | **2031217** |  | 1765427 | **2031217** | **2031217** |  |  |  |  |  |
+| ising2.5-100_7777 | biqmac | 100 | 4869 | integer | 3363230 | 3363230 | 3446273 | best-known | **3363230** | **3363230** |  | 3108006 | **3363230** | **3363230** |  |  |  |  |  |
+| ising3.0-100_5555 | biqmac | 100 | 4575 | integer | 2448189 | 2448189 | 2499342 | best-known | **2448189** | **2448189** |  | 2253670 | **2448189** | **2448189** |  |  |  |  |  |
+| ising3.0-100_6666 | biqmac | 100 | 4543 | integer | 1984099 | 1984099 | 2000754 | best-known | **1984099** | **1984099** |  | 1763947 | **1984099** | 1980555 |  |  |  |  |  |
+| ising3.0-100_7777 | biqmac | 100 | 4546 | integer | 3335814 | 3335814 | 3351068 | best-known | **3335814** | **3335814** |  | 3066985 | **3335814** | **3335814** |  |  |  |  |  |
+| pm1d_100.0 | biqmac | 100 | 4901 | pm1 | 340 | 340 | 2005 | best-known | **340** | 271 |  | 280 | **340** | **340** |  |  |  |  |  |
+| pm1d_100.1 | biqmac | 100 | 4901 | pm1 | 324 | 324 | 2167 | best-known | **324** | 249 |  | 297 | **324** | **324** |  |  |  |  |  |
+| pm1d_100.2 | biqmac | 100 | 4901 | pm1 | 389 | 389 | 1972 | best-known | **389** | 306 |  | 384 | **389** | **389** |  |  |  |  |  |
+| pm1d_100.3 | biqmac | 100 | 4901 | pm1 | 400 | 400 | 2171 | best-known | **400** | 341 |  | 319 | **400** | **400** |  |  |  |  |  |
+| pm1d_100.4 | biqmac | 100 | 4901 | pm1 | 363 | 363 | 1996 | best-known | **363** | 285 |  | 331 | **363** | **363** |  |  |  |  |  |
+| pm1d_100.5 | biqmac | 100 | 4901 | pm1 | 441 | 441 | 2084 | best-known | **441** | 374 |  | 410 | **441** | **441** |  |  |  |  |  |
+| pm1d_100.6 | biqmac | 100 | 4901 | pm1 | 367 | 367 | 2030 | best-known | **367** | 308 |  | 352 | **367** | **367** |  |  |  |  |  |
+| pm1d_100.7 | biqmac | 100 | 4901 | pm1 | 361 | 361 | 1957 | best-known | **361** | 284 |  | 307 | **361** | **361** |  |  |  |  |  |
+| pm1d_100.8 | biqmac | 100 | 4901 | pm1 | 385 | 385 | 2068 | best-known | **385** | 308 |  | 357 | **385** | **385** |  |  |  |  |  |
+| pm1d_100.9 | biqmac | 100 | 4901 | pm1 | 405 | 405 | 2075 | best-known | **405** | 349 |  | 384 | **405** | **405** |  |  |  |  |  |
+| pm1s_100.0 | biqmac | 100 | 495 | pm1 | 127 | 127 | 146 | best-known | **127** | 121 |  | 106 | **127** | **127** |  |  |  |  |  |
+| pm1s_100.1 | biqmac | 100 | 495 | pm1 | 126 | 126 | 146 | best-known | **126** | 118 |  | 98 | **126** | **126** |  |  |  |  |  |
+| pm1s_100.2 | biqmac | 100 | 495 | pm1 | 125 | 125 | 141 | best-known | **125** | 118 |  | 107 | **125** | **125** |  |  |  |  |  |
+| pm1s_100.3 | biqmac | 100 | 495 | pm1 | 111 | 111 | 133 | best-known | **111** | 110 |  | 85 | **111** | **111** |  |  |  |  |  |
+| pm1s_100.4 | biqmac | 100 | 495 | pm1 | 128 | 128 | 146 | best-known | **128** | **128** |  | 118 | **128** | **128** |  |  |  |  |  |
+| pm1s_100.5 | biqmac | 100 | 495 | pm1 | 128 | 128 | 150 | best-known | **128** | **128** |  | 108 | **128** | **128** |  |  |  |  |  |
+| pm1s_100.6 | biqmac | 100 | 495 | pm1 | 122 | 122 | 141 | best-known | **122** | 114 |  | 108 | **122** | **122** |  |  |  |  |  |
+| pm1s_100.7 | biqmac | 100 | 495 | pm1 | 112 | 112 | 127 | best-known | **112** | 101 |  | 95 | **112** | **112** |  |  |  |  |  |
+| pm1s_100.8 | biqmac | 100 | 495 | pm1 | 120 | 120 | 137 | best-known | **120** | 110 |  | 104 | **120** | **120** |  |  |  |  |  |
+| pm1s_100.9 | biqmac | 100 | 495 | pm1 | 127 | 127 | 141 | best-known | **127** | 117 |  | 107 | **127** | **127** |  |  |  |  |  |
+| pw01_100.0 | biqmac | 100 | 495 | positive | 2019 | 2019 | 2488 | best-known | **2019** | **2019** |  | 1934 | **2019** | **2019** |  |  |  |  |  |
+| pw01_100.1 | biqmac | 100 | 495 | positive | 2060 | 2060 | 2520 | best-known | **2060** | **2060** |  | 1992 | **2060** | **2060** |  |  |  |  |  |
+| pw01_100.2 | biqmac | 100 | 495 | positive | 2032 | 2032 | 2481 | best-known | **2032** | 1988 |  | 1975 | **2032** | **2032** |  |  |  |  |  |
+| pw01_100.3 | biqmac | 100 | 495 | positive | 2067 | 2067 | 2530 | best-known | **2067** | 2046 |  | 2040 | **2067** | **2067** |  |  |  |  |  |
+| pw01_100.4 | biqmac | 100 | 495 | positive | 2039 | 2039 | 2492 | best-known | **2039** | 2026 |  | 1900 | **2039** | **2039** |  |  |  |  |  |
+| pw01_100.5 | biqmac | 100 | 495 | positive | 2108 | 2108 | 2602 | best-known | **2108** | 2062 |  | 1988 | **2108** | **2108** |  |  |  |  |  |
+| pw01_100.6 | biqmac | 100 | 495 | positive | 2032 | 2032 | 2469 | best-known | **2032** | 1993 |  | 1944 | **2032** | **2032** |  |  |  |  |  |
+| pw01_100.7 | biqmac | 100 | 495 | positive | 2074 | 2074 | 2560 | best-known | **2074** | 2019 |  | 1970 | **2074** | **2074** |  |  |  |  |  |
+| pw01_100.8 | biqmac | 100 | 495 | positive | 2022 | 2022 | 2448 | best-known | **2022** | 2004 |  | 1940 | **2022** | **2022** |  |  |  |  |  |
+| pw01_100.9 | biqmac | 100 | 495 | positive | 2005 | 2005 | 2492 | best-known | **2005** | 1999 |  | 1896 | **2005** | **2005** |  |  |  |  |  |
+| pw05_100.0 | biqmac | 100 | 2475 | positive | 8190 | 8190 | 13291 | best-known | **8190** | 7977 |  | 8087 | **8190** | **8190** |  |  |  |  |  |
+| pw05_100.1 | biqmac | 100 | 2475 | positive | 8045 | 8045 | 12781 | best-known | **8045** | 7871 |  | 7881 | **8045** | **8045** |  |  |  |  |  |
+| pw05_100.2 | biqmac | 100 | 2475 | positive | 8039 | 8039 | 12689 | best-known | **8039** | 7908 |  | 7973 | **8039** | **8039** |  |  |  |  |  |
+| pw05_100.3 | biqmac | 100 | 2475 | positive | 8139 | 8139 | 13134 | best-known | **8139** | 7925 |  | 7895 | **8139** | **8139** |  |  |  |  |  |
+| pw05_100.4 | biqmac | 100 | 2475 | positive | 8125 | 8125 | 13233 | best-known | **8125** | 7982 |  | 7949 | **8125** | **8125** |  |  |  |  |  |
+| pw05_100.5 | biqmac | 100 | 2475 | positive | 8169 | 8169 | 13212 | best-known | **8169** | 8020 |  | 8100 | **8169** | **8169** |  |  |  |  |  |
+| pw05_100.6 | biqmac | 100 | 2475 | positive | 8217 | 8217 | 13082 | best-known | **8217** | 8098 |  | 8133 | **8217** | **8217** |  |  |  |  |  |
+| pw05_100.7 | biqmac | 100 | 2475 | positive | 8249 | 8249 | 12999 | best-known | **8249** | 8224 |  | 8044 | **8249** | **8249** |  |  |  |  |  |
+| pw05_100.8 | biqmac | 100 | 2475 | positive | 8199 | 8199 | 12851 | best-known | **8199** | 7952 |  | 8010 | **8199** | **8199** |  |  |  |  |  |
+| pw05_100.9 | biqmac | 100 | 2475 | positive | 8099 | 8099 | 13176 | best-known | **8099** | 7948 |  | 8032 | **8099** | **8099** |  |  |  |  |  |
+| pw09_100.0 | biqmac | 100 | 4455 | positive | 13585 | 13585 | 23557 | best-known | **13585** | 13231 |  | 13365 | **13585** | **13585** |  |  |  |  |  |
+| pw09_100.1 | biqmac | 100 | 4455 | positive | 13417 | 13417 | 23247 | best-known | **13417** | 13142 |  | 13290 | **13417** | **13417** |  |  |  |  |  |
+| pw09_100.2 | biqmac | 100 | 4455 | positive | 13461 | 13461 | 23342 | best-known | **13461** | 13137 |  | 13292 | **13461** | **13461** |  |  |  |  |  |
+| pw09_100.3 | biqmac | 100 | 4455 | positive | 13656 | 13656 | 23622 | best-known | **13656** | 13388 |  | 13586 | **13656** | **13656** |  |  |  |  |  |
+| pw09_100.4 | biqmac | 100 | 4455 | positive | 13514 | 13514 | 23461 | best-known | **13514** | 13228 |  | 13280 | **13514** | **13514** |  |  |  |  |  |
+| pw09_100.5 | biqmac | 100 | 4455 | positive | 13574 | 13574 | 23677 | best-known | **13574** | 13277 |  | 13554 | **13574** | **13574** |  |  |  |  |  |
+| pw09_100.6 | biqmac | 100 | 4455 | positive | 13640 | 13640 | 23666 | best-known | **13640** | 13337 |  | 13538 | **13640** | **13640** |  |  |  |  |  |
+| pw09_100.7 | biqmac | 100 | 4455 | positive | 13501 | 13501 | 23576 | best-known | **13501** | 13226 |  | 13495 | **13501** | **13501** |  |  |  |  |  |
+| pw09_100.8 | biqmac | 100 | 4455 | positive | 13593 | 13593 | 23555 | best-known | **13593** | 13400 |  | 13491 | **13593** | **13593** |  |  |  |  |  |
+| pw09_100.9 | biqmac | 100 | 4455 | positive | 13658 | 13658 | 23709 | best-known | **13658** | 13348 |  | 13541 | **13658** | **13658** |  |  |  |  |  |
+| t2g10_5555 | biqmac | 100 | 200 | integer | 6049461 | 6049461 | 6257862 | best-known | **6049461** | **6049461** |  | 5249155 | **6049461** | **6049461** |  |  |  |  |  |
+| t2g10_6666 | biqmac | 100 | 200 | integer | 5757868 | 5757868 | 5757868 | optimal | **5757868** | **5757868** |  | 4821968 | **5757868** | **5757868** |  |  |  |  |  |
+| t2g10_7777 | biqmac | 100 | 200 | integer | 6509837 | 6509837 | 6509837 | optimal | **6509837** | **6509837** |  | 5785630 | **6509837** | **6509837** |  |  |  |  |  |
+| w01_100.0 | biqmac | 100 | 466 | integer | 651 | 651 | 1051 | best-known | **651** | 590 |  | 525 | **651** | **651** |  |  |  |  |  |
+| w01_100.1 | biqmac | 100 | 468 | integer | 719 | 719 | 1074 | best-known | **719** | 709 |  | 676 | **719** | **719** |  |  |  |  |  |
+| w01_100.2 | biqmac | 100 | 460 | integer | 676 | 676 | 1139 | best-known | **676** | 657 |  | 610 | **676** | **676** |  |  |  |  |  |
+| w01_100.3 | biqmac | 100 | 475 | integer | 813 | 813 | 1217 | best-known | **813** | 768 |  | 729 | **813** | **813** |  |  |  |  |  |
+| w01_100.4 | biqmac | 100 | 464 | integer | 668 | 668 | 1003 | best-known | **668** | **668** |  | 585 | **668** | **668** |  |  |  |  |  |
+| w01_100.5 | biqmac | 100 | 473 | integer | 643 | 643 | 1029 | best-known | **643** | 624 |  | 554 | **643** | **643** |  |  |  |  |  |
+| w01_100.6 | biqmac | 100 | 474 | integer | 654 | 654 | 1044 | best-known | **654** | **654** |  | 558 | **654** | **654** |  |  |  |  |  |
+| w01_100.7 | biqmac | 100 | 476 | integer | 725 | 725 | 1154 | best-known | **725** | **725** |  | 623 | **725** | **725** |  |  |  |  |  |
+| w01_100.8 | biqmac | 100 | 473 | integer | 721 | 721 | 1081 | best-known | **721** | 634 |  | 702 | **721** | **721** |  |  |  |  |  |
+| w01_100.9 | biqmac | 100 | 475 | integer | 729 | 729 | 1122 | best-known | **729** | 675 |  | 611 | **729** | **729** |  |  |  |  |  |
+| w05_100.0 | biqmac | 100 | 2343 | integer | 1646 | 1646 | 5906 | best-known | **1646** | 1511 |  | 1464 | **1646** | **1646** |  |  |  |  |  |
+| w05_100.1 | biqmac | 100 | 2357 | integer | 1606 | 1606 | 5685 | best-known | **1606** | 1491 |  | 1467 | **1606** | **1606** |  |  |  |  |  |
+| w05_100.2 | biqmac | 100 | 2352 | integer | 1902 | 1902 | 6025 | best-known | **1902** | 1797 |  | 1643 | **1902** | **1902** |  |  |  |  |  |
+| w05_100.3 | biqmac | 100 | 2365 | integer | 1627 | 1627 | 5847 | best-known | **1627** | 1498 |  | 1377 | **1627** | **1627** |  |  |  |  |  |
+| w05_100.4 | biqmac | 100 | 2348 | integer | 1546 | 1546 | 5573 | best-known | **1546** | 1341 |  | 1239 | **1546** | **1546** |  |  |  |  |  |
+| w05_100.5 | biqmac | 100 | 2360 | integer | 1581 | 1581 | 5859 | best-known | **1581** | 1509 |  | 1467 | **1581** | **1581** |  |  |  |  |  |
+| w05_100.6 | biqmac | 100 | 2355 | integer | 1479 | 1479 | 5766 | best-known | **1479** | 1217 |  | 1254 | **1479** | **1479** |  |  |  |  |  |
+| w05_100.7 | biqmac | 100 | 2365 | integer | 1987 | 1987 | 6164 | best-known | **1987** | 1662 |  | 1867 | **1987** | **1987** |  |  |  |  |  |
+| w05_100.8 | biqmac | 100 | 2364 | integer | 1311 | 1311 | 5417 | best-known | **1311** | 1079 |  | 1151 | **1311** | **1311** |  |  |  |  |  |
+| w05_100.9 | biqmac | 100 | 2355 | integer | 1752 | 1752 | 5853 | best-known | **1752** | 1430 |  | 1507 | **1752** | **1752** |  |  |  |  |  |
+| w09_100.0 | biqmac | 100 | 4223 | integer | 2121 | 2121 | 10817 | best-known | **2121** | 1621 |  | 1881 | **2121** | **2121** |  |  |  |  |  |
+| w09_100.1 | biqmac | 100 | 4222 | integer | 2096 | 2096 | 10812 | best-known | **2096** | 1484 |  | 1927 | **2096** | **2096** |  |  |  |  |  |
+| w09_100.2 | biqmac | 100 | 4252 | integer | 2738 | 2738 | 11470 | best-known | **2738** | 2353 |  | 2678 | **2738** | **2738** |  |  |  |  |  |
+| w09_100.3 | biqmac | 100 | 4254 | integer | 1990 | 1990 | 10762 | best-known | **1990** | 1667 |  | 1796 | **1990** | **1990** |  |  |  |  |  |
+| w09_100.4 | biqmac | 100 | 4222 | integer | 2033 | 2033 | 10557 | best-known | **2033** | 1492 |  | 1939 | **2033** | **2033** |  |  |  |  |  |
+| w09_100.5 | biqmac | 100 | 4258 | integer | 2433 | 2433 | 10966 | best-known | **2433** | 2015 |  | 2120 | **2433** | **2433** |  |  |  |  |  |
+| w09_100.6 | biqmac | 100 | 4245 | integer | 2220 | 2220 | 10697 | best-known | **2220** | 1729 |  | 2039 | **2220** | **2220** |  |  |  |  |  |
+| w09_100.7 | biqmac | 100 | 4258 | integer | 2252 | 2252 | 10944 | best-known | **2252** | 1706 |  | 2092 | **2252** | **2252** |  |  |  |  |  |
+| w09_100.8 | biqmac | 100 | 4258 | integer | 1843 | 1843 | 10354 | best-known | **1843** | 1628 |  | 1336 | **1843** | **1843** |  |  |  |  |  |
+| w09_100.9 | biqmac | 100 | 4258 | integer | 2043 | 2043 | 10698 | best-known | **2043** | 1692 |  | 1971 | **2043** | **2043** |  |  |  |  |  |
+| t3g5_5555 | biqmac | 125 | 375 | integer | 10933215 | 10933215 | 13328389 | best-known | **10933215** | 10906193 |  | 9890824 | **10933215** | **10933215** |  |  |  |  |  |
+| t3g5_6666 | biqmac | 125 | 375 | integer | 11582216 | 11582216 | 14311279 | best-known | **11582216** | **11582216** |  | 10140209 | **11582216** | **11582216** |  |  |  |  |  |
+| t3g5_7777 | biqmac | 125 | 375 | integer | 11552046 | 11552046 | 13790951 | best-known | **11552046** | 11363709 |  | 9615517 | **11552046** | **11552046** |  |  |  |  |  |
+| ising2.5-150_5555 | biqmac | 150 | 10711 | integer | 4363532 | 4363532 | 4746181 | best-known | **4363532** | 4359704 |  | 4120887 | 4354687 | **4363532** |  |  |  |  |  |
+| ising2.5-150_6666 | biqmac | 150 | 10722 | integer | 4057153 | 4057153 | 4408645 | best-known | **4057153** | **4057153** |  | 3698549 | 4050730 | 4049125 |  |  |  |  |  |
+| ising2.5-150_7777 | biqmac | 150 | 10698 | integer | 4243269 | 4243269 | 4634366 | best-known | **4243269** | 4238120 |  | 4079117 | 4238120 | **4243269** |  |  |  |  |  |
+| ising3.0-150_5555 | biqmac | 150 | 8390 | integer | 4279261 | 4279261 | 4371039 | best-known | **4279261** | **4279261** |  | 3959623 | **4279261** | **4279261** |  |  |  |  |  |
+| ising3.0-150_6666 | biqmac | 150 | 8432 | integer | 3949317 | 3949317 | 4064824 | best-known | **3949317** | **3949317** |  | 3559886 | 3945007 | **3949317** |  |  |  |  |  |
+| ising3.0-150_7777 | biqmac | 150 | 8413 | integer | 4211158 | 4211158 | 4313567 | best-known | **4211158** | **4211158** |  | 3988315 | 4197117 | 4207282 |  |  |  |  |  |
+| ising2.5-200_5555 | biqmac | 200 | 18237 | integer | 6294701 | 6294701 | 7150406 | best-known | **6294701** | 6269953 |  | 5740995 | 6265836 | 6292051 |  |  |  |  |  |
+| ising2.5-200_6666 | biqmac | 200 | 18246 | integer | 6795365 | 6795365 | 7783965 | best-known | **6795365** | 6720140 |  | 6291052 | 6765378 | 6791117 |  |  |  |  |  |
+| ising2.5-200_7777 | biqmac | 200 | 18230 | integer | 5568272 | 5568272 | 6503283 | best-known | **5568272** | 5529479 |  | 5165693 | 5552091 | 5563058 |  |  |  |  |  |
+| ising3.0-200_5555 | biqmac | 200 | 10459 | integer | 6215531 | 6215531 | 6454498 | best-known | **6215531** | 6212591 |  | 5848173 | 6208487 | 6205007 |  |  |  |  |  |
+| ising3.0-200_6666 | biqmac | 200 | 10474 | integer | 6756263 | 6756263 | 7022390 | best-known | **6756263** | **6756263** |  | 6318435 | 6723333 | 6749508 |  |  |  |  |  |
+| ising3.0-200_7777 | biqmac | 200 | 10492 | integer | 5560824 | 5560824 | 5823518 | best-known | **5560824** | 5560064 |  | 5076642 | 5542231 | 5552641 |  |  |  |  |  |
+| t3g6_5555 | biqmac | 216 | 648 | integer | 17434469 | 17434469 | 23157277 | best-known | **17434469** | 16456199 |  | 14325830 | **17434469** | **17434469** |  |  |  |  |  |
+| t3g6_6666 | biqmac | 216 | 648 | integer | 20217380 | 20217380 | 25785973 | best-known | 20214949 | 19893812 |  | 17415627 | **20217380** | **20217380** |  |  |  |  |  |
+| t3g6_7777 | biqmac | 216 | 648 | integer | 19475011 | 19475011 | 25093991 | best-known | **19475011** | 19212371 |  | 17002031 | **19475011** | **19475011** |  |  |  |  |  |
+| t2g15_5555 | biqmac | 225 | 450 | integer | 15051133 | 15051133 | 16237121 | best-known | 15031588 | **15051133** |  | 13275844 | **15051133** | **15051133** |  |  |  |  |  |
+| t2g15_6666 | biqmac | 225 | 450 | integer | 15763716 | 15763716 | 16586883 | best-known | **15763716** | 15752637 |  | 14345113 | **15763716** | 15752637 |  |  |  |  |  |
+| t2g15_7777 | biqmac | 225 | 450 | integer | 15269399 | 15269399 | 16277335 | best-known | **15269399** | 15214820 |  | 13066867 | **15269399** | **15269399** |  |  |  |  |  |
+| ising2.5-250_5555 | biqmac | 250 | 26522 | integer | 7919449 | 7919143 |  | below-reference | 7919143 |  |  | 7290793 | 7875883 | 7912891 |  |  |  |  |  |
+| ising2.5-250_6666 | biqmac | 250 | 26533 | integer | 6925717 | 6922648 |  | below-reference | 6922648 |  |  | 6307993 | 6899680 | 6900328 |  |  |  |  |  |
+| ising2.5-250_7777 | biqmac | 250 | 26534 | integer | 6596797 | 6596797 |  | best-known | **6596797** |  |  | 6098104 | 6542986 | 6575152 |  |  |  |  |  |
+| ising3.0-250_5555 | biqmac | 250 | 12039 | integer | 7823791 | 7823791 | 8324401 | best-known | **7823791** | 7818586 |  | 7148006 | 7783244 | 7814543 |  |  |  |  |  |
+| ising3.0-250_6666 | biqmac | 250 | 12008 | integer | 6903351 | 6903351 | 7425636 | best-known | **6903351** | 6892616 |  | 6416692 | 6858842 | 6887373 |  |  |  |  |  |
+| ising3.0-250_7777 | biqmac | 250 | 12031 | integer | 6418276 | 6418276 | 6875567 | best-known | **6418276** | **6418276** |  | 6069152 | 6385491 | 6409579 |  |  |  |  |  |
+| ising2.5-300_5555 | biqmac | 300 | 34576 | integer | 8579363 | 8572591 |  | below-reference | 8572591 |  |  | 7904104 | 8507902 | 8545414 |  |  |  |  |  |
+| ising2.5-300_6666 | biqmac | 300 | 34753 | integer | 9102033 | 9098732 |  | below-reference | 9098732 |  |  | 8299047 | 9013502 | 9093418 |  |  |  |  |  |
+| ising2.5-300_7777 | biqmac | 300 | 34717 | integer | 8323804 | 8316557 |  | below-reference | 8316557 |  |  | 7782374 | 8252617 | 8309186 |  |  |  |  |  |
+| ising3.0-300_5555 | biqmac | 300 | 14011 | integer | 8493173 | 8489959 | 9314584 | below-reference | 8489959 | 8469388 |  | 7583377 | 8436340 | 8476800 |  |  |  |  |  |
+| ising3.0-300_6666 | biqmac | 300 | 13882 | integer | 8915110 | 8915110 | 9662808 | best-known | **8915110** | 8903024 |  | 8131697 | 8866756 | 8903057 |  |  |  |  |  |
+| ising3.0-300_7777 | biqmac | 300 | 13983 | integer | 8242904 | 8241481 | 9138840 | below-reference | 8241481 | 8199481 |  | 7659234 | 8201194 | 8215491 |  |  |  |  |  |
+| t3g7_5555 | biqmac | 343 | 1029 | integer | 28302918 | 28302918 | 37907547 | best-known | 28235737 | 26586006 |  | 24200480 | **28302918** | **28302918** |  |  |  |  |  |
+| t3g7_6666 | biqmac | 343 | 1029 | integer | 33611981 | 33611981 | 42948090 | best-known | 33542142 | 33393381 |  | 28033908 | **33611981** | **33611981** |  |  |  |  |  |
+| t3g7_7777 | biqmac | 343 | 1029 | integer | 29118445 | 29118445 | 39120716 | best-known | 28969392 | 27864448 |  | 25633569 | **29118445** | 29109603 |  |  |  |  |  |
+| t2g20_5555 | biqmac | 400 | 800 | integer | 24838942 | 24761356 | 27482900 | below-reference | 24754046 | 24760088 |  | 21410346 | 24761356 | 24717785 |  |  |  |  |  |
+| t2g20_6666 | biqmac | 400 | 800 | integer | 29290570 | 29290570 | 32269735 | best-known | 29254704 | 29019514 |  | 26440964 | 29234286 | **29290570** |  |  |  |  |  |
+| t2g20_7777 | biqmac | 400 | 800 | integer | 28349398 | 28300105 | 31126162 | below-reference | 28238799 | 28015855 |  | 24596042 | 28300105 | 28210924 |  |  |  |  |  |
+| G1 | gset | 800 | 19176 | unit | 11624 | 11624 |  | best-known | 11598 |  |  | 11404 | **11624** | **11624** |  |  |  |  |  |
+| G10 | gset | 800 | 19176 | pm1 | 2000 | 2000 |  | best-known | 1976 |  |  | 1740 | 1999 | **2000** |  |  |  |  |  |
+| G11 | gset | 800 | 1600 | pm1 | 564 | 564 |  | best-known | 552 |  |  | 464 | **564** | **564** |  |  |  |  |  |
+| G12 | gset | 800 | 1600 | pm1 | 556 | 556 |  | best-known | 548 |  |  | 452 | **556** | **556** |  |  |  |  |  |
+| G13 | gset | 800 | 1600 | pm1 | 582 | 582 |  | best-known | 574 |  |  | 468 | **582** | **582** |  |  |  |  |  |
+| G14 | gset | 800 | 4694 | unit | 3064 | 3063 |  | below-reference | 3041 |  |  | 2960 | 3063 | 3063 |  |  |  |  |  |
+| G15 | gset | 800 | 4661 | unit | 3050 | 3050 |  | best-known | 3031 |  |  | 2928 | **3050** | 3042 |  |  |  |  |  |
+| G16 | gset | 800 | 4672 | unit | 3052 | 3052 |  | best-known | 3029 |  |  | 2938 | **3052** | 3048 |  |  |  |  |  |
+| G17 | gset | 800 | 4667 | unit | 3047 | 3047 |  | best-known | 3023 |  |  | 2939 | **3047** | 3042 |  |  |  |  |  |
+| G18 | gset | 800 | 4694 | pm1 | 992 | 991 |  | below-reference | 976 |  |  | 861 | 991 | 991 |  |  |  |  |  |
+| G19 | gset | 800 | 4661 | pm1 | 906 | 906 |  | best-known | 891 |  |  | 756 | **906** | **906** |  |  |  |  |  |
+| G2 | gset | 800 | 19176 | unit | 11620 | 11620 |  | best-known | 11596 |  |  | 11301 | **11620** | 11617 |  |  |  |  |  |
+| G20 | gset | 800 | 4672 | pm1 | 941 | 941 |  | best-known | 926 |  |  | 778 | **941** | **941** |  |  |  |  |  |
+| G21 | gset | 800 | 4667 | pm1 | 931 | 931 |  | best-known | 918 |  |  | 779 | **931** | **931** |  |  |  |  |  |
+| G3 | gset | 800 | 19176 | unit | 11622 | 11622 |  | best-known | 11592 |  |  | 11406 | **11622** | **11622** |  |  |  |  |  |
+| G4 | gset | 800 | 19176 | unit | 11646 | 11646 |  | best-known | 11626 |  |  | 11326 | **11646** | **11646** |  |  |  |  |  |
+| G5 | gset | 800 | 19176 | unit | 11631 | 11631 |  | best-known | 11605 |  |  | 11345 | **11631** | **11631** |  |  |  |  |  |
+| G6 | gset | 800 | 19176 | pm1 | 2178 | 2178 |  | best-known | 2147 |  |  | 2003 | **2178** | **2178** |  |  |  |  |  |
+| G7 | gset | 800 | 19176 | pm1 | 2006 | 2006 |  | best-known | 1972 |  |  | 1711 | **2006** | **2006** |  |  |  |  |  |
+| G8 | gset | 800 | 19176 | pm1 | 2005 | 2005 |  | best-known | 1981 |  |  | 1823 | **2005** | 2003 |  |  |  |  |  |
+| G9 | gset | 800 | 19176 | pm1 | 2054 | 2054 |  | best-known | 2023 |  |  | 1804 | **2054** | **2054** |  |  |  |  |  |
+| G43 | gset | 1000 | 9990 | unit | 6660 | 6660 |  | best-known | 6640 |  |  | 6471 | **6660** | **6660** |  |  |  |  |  |
+| G44 | gset | 1000 | 9990 | unit | 6650 | 6650 |  | best-known | 6616 |  |  | 6410 | **6650** | **6650** |  |  |  |  |  |
+| G45 | gset | 1000 | 9990 | unit | 6654 | 6654 |  | best-known | 6611 |  |  | 6360 | **6654** | 6650 |  |  |  |  |  |
+| G46 | gset | 1000 | 9990 | unit | 6649 | 6649 |  | best-known | 6614 |  |  | 6379 | **6649** | 6647 |  |  |  |  |  |
+| G47 | gset | 1000 | 9990 | unit | 6657 | 6657 |  | best-known | 6625 |  |  | 6356 | **6657** | 6655 |  |  |  |  |  |
+| G51 | gset | 1000 | 5909 | unit | 3848 | 3848 |  | best-known | 3815 |  |  | 3723 | **3848** | 3841 |  |  |  |  |  |
+| G52 | gset | 1000 | 5916 | unit | 3851 | 3849 |  | below-reference | 3818 |  |  | 3729 | 3849 | 3847 |  |  |  |  |  |
+| G53 | gset | 1000 | 5914 | unit | 3850 | 3849 |  | below-reference | 3816 |  |  | 3727 | 3849 | 3847 |  |  |  |  |  |
+| G54 | gset | 1000 | 5916 | unit | 3852 | 3851 |  | below-reference | 3819 |  |  | 3702 | 3851 | 3840 |  |  |  |  |  |
+| G22 | gset | 2000 | 19990 | unit | 13359 | 13359 |  | best-known | 13252 |  |  | 12856 | **13359** | 13352 |  |  |  |  |  |
+| G23 | gset | 2000 | 19990 | unit | 13344 | 13344 |  | best-known | 13236 |  |  | 12852 | **13344** | 13342 |  |  |  |  |  |
+| G24 | gset | 2000 | 19990 | unit | 13337 | 13337 |  | best-known | 13235 |  |  | 12810 | **13337** | 13332 |  |  |  |  |  |
+| G25 | gset | 2000 | 19990 | unit | 13340 | 13338 |  | below-reference | 13235 |  |  | 12760 | 13338 | 13330 |  |  |  |  |  |
+| G26 | gset | 2000 | 19990 | unit | 13328 | 13326 |  | below-reference | 13222 |  |  | 12787 | 13326 | 13315 |  |  |  |  |  |
+| G27 | gset | 2000 | 19990 | pm1 | 3341 | 3341 |  | best-known | 3247 |  |  | 2774 | **3341** | 3311 |  |  |  |  |  |
+| G28 | gset | 2000 | 19990 | pm1 | 3298 | 3298 |  | best-known | 3195 |  |  | 2785 | **3298** | 3280 |  |  |  |  |  |
+| G29 | gset | 2000 | 19990 | pm1 | 3405 | 3405 |  | best-known | 3290 |  |  | 2870 | **3405** | 3400 |  |  |  |  |  |
+| G30 | gset | 2000 | 19990 | pm1 | 3413 | 3412 |  | below-reference | 3316 |  |  | 2948 | 3412 | 3412 |  |  |  |  |  |
+| G31 | gset | 2000 | 19990 | pm1 | 3310 | 3309 |  | below-reference | 3198 |  |  | 2773 | 3309 | 3295 |  |  |  |  |  |
+| G32 | gset | 2000 | 4000 | pm1 | 1410 | 1408 |  | below-reference | 1352 |  |  | 1154 | 1406 | 1408 |  |  |  |  |  |
+| G33 | gset | 2000 | 4000 | pm1 | 1382 | 1378 |  | below-reference | 1326 |  |  | 1112 | 1378 | 1374 |  |  |  |  |  |
+| G34 | gset | 2000 | 4000 | pm1 | 1384 | 1380 |  | below-reference | 1336 |  |  | 1124 | 1380 | 1380 |  |  |  |  |  |
+| G35 | gset | 2000 | 11778 | unit | 7687 | 7680 |  | below-reference | 7605 |  |  | 7380 | 7680 | 7661 |  |  |  |  |  |
+| G36 | gset | 2000 | 11766 | unit | 7680 | 7669 |  | below-reference | 7592 |  |  | 7391 | 7669 | 7642 |  |  |  |  |  |
+| G37 | gset | 2000 | 11785 | unit | 7691 | 7683 |  | below-reference | 7610 |  |  | 7399 | 7683 | 7671 |  |  |  |  |  |
+| G38 | gset | 2000 | 11779 | unit | 7688 | 7683 |  | below-reference | 7608 |  |  | 7411 | 7683 | 7660 |  |  |  |  |  |
+| G39 | gset | 2000 | 11778 | pm1 | 2408 | 2405 |  | below-reference | 2334 |  |  | 2047 | 2405 | 2366 |  |  |  |  |  |
+| G40 | gset | 2000 | 11766 | pm1 | 2400 | 2397 |  | below-reference | 2325 |  |  | 2048 | 2397 | 2363 |  |  |  |  |  |
+| G41 | gset | 2000 | 11785 | pm1 | 2405 | 2403 |  | below-reference | 2346 |  |  | 2062 | 2403 | 2387 |  |  |  |  |  |
+| G42 | gset | 2000 | 11779 | pm1 | 2481 | 2475 |  | below-reference | 2425 |  |  | 2073 | 2475 | 2447 |  |  |  |  |  |
+| G48 | gset | 3000 | 6000 | unit | 6000 | 6000 |  | best-known | **6000** |  |  | **6000** | **6000** | **6000** |  |  |  |  |  |
+| G49 | gset | 3000 | 6000 | unit | 6000 | 6000 |  | best-known | **6000** |  |  | **6000** | **6000** | **6000** |  |  |  |  |  |
+| G50 | gset | 3000 | 6000 | unit | 5880 | 5880 |  | best-known | 5876 |  |  | **5880** | **5880** | **5880** |  |  |  |  |  |
+| G55 | gset | 5000 | 12498 | unit | 10299 | 10288 |  | below-reference | 10134 |  |  | 9627 | 10288 | 10237 |  |  |  |  |  |
+| G56 | gset | 5000 | 12498 | pm1 | 4017 | 4008 |  | below-reference | 3856 |  |  | 3233 | 4008 | 3972 |  |  |  |  |  |
+| G57 | gset | 5000 | 10000 | pm1 | 3494 | 3472 |  | below-reference | 3310 |  |  | 2846 | 3472 | 3442 |  |  |  |  |  |
+| G58 | gset | 5000 | 29570 | unit | 19294 | 19254 |  | below-reference | 19030 |  |  | 18594 | 19254 | 19168 |  |  |  |  |  |
+| G59 | gset | 5000 | 29570 | pm1 | 6088 | 6045 |  | below-reference | 5827 |  |  | 5280 | 6045 | 5936 |  |  |  |  |  |
+| G60 | gset | 7000 | 17148 | unit | 14190 | 14174 |  | below-reference | 13956 |  |  | 13274 | 14174 | 14094 |  |  |  |  |  |
+| G61 | gset | 7000 | 17148 | pm1 | 5799 | 5772 |  | below-reference | 5555 |  |  | 4724 | 5772 | 5696 |  |  |  |  |  |
+| G62 | gset | 7000 | 14000 | pm1 | 4872 | 4828 |  | below-reference | 4602 |  |  | 3922 | 4828 | 4792 |  |  |  |  |  |
+| G63 | gset | 7000 | 41459 | unit | 27045 | 26982 |  | below-reference | 26657 |  |  | 26047 | 26982 | 26867 |  |  |  |  |  |
+| G64 | gset | 7000 | 41459 | pm1 | 8752 | 8720 |  | below-reference | 8376 |  |  | 7491 | 8720 | 8513 |  |  |  |  |  |
+| G65 | gset | 8000 | 16000 | pm1 | 5562 | 5522 |  | below-reference | 5250 |  |  | 4502 | 5522 | 5466 |  |  |  |  |  |
+| G66 | gset | 9000 | 18000 | pm1 | 6364 | 6298 |  | below-reference | 5976 |  |  | 5194 | 6298 | 6236 |  |  |  |  |  |
+| G67 | gset | 10000 | 20000 | pm1 | 6950 | 6892 |  | below-reference | 6534 |  |  | 5582 | 6892 | 6804 |  |  |  |  |  |
+| G70 | gset | 10000 | 9999 | unit | 9595 | 9564 |  | below-reference | 9519 |  |  | 8948 | 9564 | 9264 |  |  |  |  |  |
+| G72 | gset | 10000 | 20000 | pm1 | 7008 | 6942 |  | below-reference | 6594 |  |  | 5648 | 6942 | 6854 |  |  |  |  |  |
+| G77 | gset | 14000 | 28000 | pm1 | 9940 | 9850 |  | below-reference | 9332 |  |  | 8072 | 9850 | 9748 |  |  |  |  |  |
+| G81 | gset | 20000 | 40000 | pm1 | 14060 | 13908 |  | below-reference | 13152 |  |  | 11382 | 13908 | 13746 |  |  |  |  |  |
+| heavyhex-d3-pm1-s1 | heavyhex | 19 | 20 | pm1 | 10 | 10 | 10 | optimal | **10** | **10** | **10** | 9 | **10** | **10** | **10** |  | **10** |  |  |
+| heavyhex-d3-pm1-s2 | heavyhex | 19 | 20 | pm1 | 7 | 7 | 7 | optimal | **7** | **7** | **7** | 3 | **7** | **7** | **7** |  | **7** |  |  |
+| heavyhex-d5-pm1-s1 | heavyhex | 57 | 64 | pm1 | 30 | 30 | 30 | optimal | **30** | **30** |  | 20 | **30** | **30** |  |  |  |  |  |
+| heavyhex-d5-pm1-s2 | heavyhex | 57 | 64 | pm1 | 28 | 28 | 28 | optimal | **28** | **28** |  | 22 | **28** | **28** |  |  |  |  |  |
+| heavyhex-d7-pm1-s1 | heavyhex | 115 | 132 | pm1 | 75 | 75 | 75 | optimal | **75** | **75** |  | 56 | **75** | **75** |  |  |  |  |  |
+| heavyhex-d7-pm1-s2 | heavyhex | 115 | 132 | pm1 | 66 | 66 | 66 | optimal | **66** | **66** |  | 46 | **66** | **66** |  |  |  |  |  |
+| ibm-eagle127-pm1-s1 | heavyhex | 127 | 144 | pm1 | 68 | 68 | 68 | optimal | **68** | **68** |  | 54 | **68** | **68** |  |  |  |  |  |
+| ibm-eagle127-pm1-s2 | heavyhex | 127 | 144 | pm1 | 62 | 62 | 62 | optimal | **62** | **62** |  | 43 | **62** | **62** |  |  |  |  |  |
+| ibm-heron133-pm1-s1 | heavyhex | 133 | 150 | pm1 | 77 | 77 | 77 | optimal | **77** | **77** |  | 60 | **77** | **77** |  |  |  |  |  |
+| ibm-heron133-pm1-s2 | heavyhex | 133 | 150 | pm1 | 65 | 65 | 65 | optimal | **65** | **65** |  | 46 | **65** | **65** |  |  |  |  |  |
+| ibm-heron156-pm1-s1 | heavyhex | 156 | 176 | pm1 | 82 | 82 | 82 | optimal | **82** | **82** |  | 64 | **82** | **82** |  |  |  |  |  |
+| ibm-heron156-pm1-s2 | heavyhex | 156 | 176 | pm1 | 93 | 93 | 93 | optimal | **93** | **93** |  | 72 | **93** | **93** |  |  |  |  |  |
+| heavyhex-d9-pm1-s1 | heavyhex | 193 | 224 | pm1 | 94 | 94 | 94 | optimal | **94** | **94** |  | 64 | **94** | **94** |  |  |  |  |  |
+| heavyhex-d9-pm1-s2 | heavyhex | 193 | 224 | pm1 | 105 | 105 | 105 | optimal | **105** | **105** |  | 86 | **105** | **105** |  |  |  |  |  |
+| heavyhex-d11-pm1-s1 | heavyhex | 291 | 340 | pm1 | 148 | 148 | 148 | optimal | **148** | **148** |  | 101 | **148** | **148** |  |  |  |  |  |
+| heavyhex-d11-pm1-s2 | heavyhex | 291 | 340 | pm1 | 143 | 143 | 143 | optimal | **143** | **143** |  | 103 | **143** | **143** |  |  |  |  |  |
+| heavyhex-d15-pm1-s1 | heavyhex | 547 | 644 | pm1 | 313 | 313 |  | best-known | **313** |  |  | 226 | **313** | **313** |  |  |  |  |  |
+| heavyhex-d15-pm1-s2 | heavyhex | 547 | 644 | pm1 | 291 | 291 |  | best-known | **291** |  |  | 225 | **291** | **291** |  |  |  |  |  |
+| sg3dl051000 | mqlib | 125 | 375 | pm1 | 110 | 110 | 114 | best-known | **110** | 102 |  | 96 | **110** | **110** |  |  |  |  |  |
+| sg3dl0510000 | mqlib | 125 | 375 | pm1 | 112 | 112 | 114 | best-known | **112** | 108 |  | 98 | **112** | **112** |  |  |  |  |  |
+| sg3dl052000 | mqlib | 125 | 375 | pm1 | 112 | 112 | 114 | best-known | **112** | 106 |  | 96 | **112** | **112** |  |  |  |  |  |
+| sg3dl053000 | mqlib | 125 | 375 | pm1 | 106 | 106 | 112 | best-known | **106** | 104 |  | 84 | **106** | **106** |  |  |  |  |  |
+| sg3dl054000 | mqlib | 125 | 375 | pm1 | 114 | 114 | 114 | optimal | **114** | **114** |  | 92 | **114** | **114** |  |  |  |  |  |
+| sg3dl055000 | mqlib | 125 | 375 | pm1 | 112 | 112 | 116 | best-known | **112** | 100 |  | 102 | **112** | **112** |  |  |  |  |  |
+| sg3dl056000 | mqlib | 125 | 375 | pm1 | 110 | 110 | 113 | best-known | **110** | 100 |  | 94 | **110** | **110** |  |  |  |  |  |
+| sg3dl057000 | mqlib | 125 | 375 | pm1 | 112 | 112 | 118 | best-known | **112** | 104 |  | 92 | **112** | **112** |  |  |  |  |  |
+| sg3dl058000 | mqlib | 125 | 375 | pm1 | 108 | 108 | 113 | best-known | **108** | 106 |  | 80 | **108** | **108** |  |  |  |  |  |
+| sg3dl059000 | mqlib | 125 | 375 | pm1 | 110 | 110 | 111 | best-known | **110** | 104 |  | 102 | **110** | **110** |  |  |  |  |  |
+| Torus_3_8_50 | mqlib | 512 | 1536 | pm1 | 458 | 458 |  | best-known | 450 |  |  | 408 | **458** | **458** |  |  |  |  |  |
+| Torusg_3_8 | mqlib | 512 | 1536 | integer | 41684814 | 41684814 |  | best-known | 41471593 |  |  | 34281414 | 41679408 | **41684814** |  |  |  |  |  |
+| sg3dl101000 | mqlib | 1000 | 3000 | pm1 | 896 | 894 |  | below-reference | 864 |  |  | 746 | 894 | 894 |  |  |  |  |  |
+| sg3dl1010000 | mqlib | 1000 | 3000 | pm1 | 894 | 894 |  | best-known | 872 |  |  | 732 | **894** | **894** |  |  |  |  |  |
+| sg3dl102000 | mqlib | 1000 | 3000 | pm1 | 900 | 900 |  | best-known | 876 |  |  | 728 | **900** | **900** |  |  |  |  |  |
+| sg3dl103000 | mqlib | 1000 | 3000 | pm1 | 892 | 892 |  | best-known | 864 |  |  | 772 | **892** | 890 |  |  |  |  |  |
+| sg3dl104000 | mqlib | 1000 | 3000 | pm1 | 898 | 898 |  | best-known | 874 |  |  | 724 | **898** | **898** |  |  |  |  |  |
+| sg3dl105000 | mqlib | 1000 | 3000 | pm1 | 886 | 886 |  | best-known | 864 |  |  | 714 | 884 | **886** |  |  |  |  |  |
+| sg3dl106000 | mqlib | 1000 | 3000 | pm1 | 888 | 888 |  | best-known | 860 |  |  | 724 | **888** | **888** |  |  |  |  |  |
+| sg3dl107000 | mqlib | 1000 | 3000 | pm1 | 900 | 900 |  | best-known | 874 |  |  | 750 | **900** | 898 |  |  |  |  |  |
+| sg3dl108000 | mqlib | 1000 | 3000 | pm1 | 882 | 880 |  | below-reference | 864 |  |  | 774 | 880 | 880 |  |  |  |  |  |
+| sg3dl109000 | mqlib | 1000 | 3000 | pm1 | 902 | 902 |  | best-known | 870 |  |  | 766 | **902** | **902** |  |  |  |  |  |
+| sg3dl141000 | mqlib | 2744 | 8232 | pm1 | 2446 | 2438 |  | below-reference | 2330 |  |  | 2068 | 2438 | 2438 |  |  |  |  |  |
+| sg3dl1410000 | mqlib | 2744 | 8232 | pm1 | 2458 | 2452 |  | below-reference | 2340 |  |  | 2096 | 2448 | 2452 |  |  |  |  |  |
+| sg3dl142000 | mqlib | 2744 | 8232 | pm1 | 2458 | 2454 |  | below-reference | 2342 |  |  | 2020 | 2454 | 2454 |  |  |  |  |  |
+| sg3dl143000 | mqlib | 2744 | 8232 | pm1 | 2444 | 2434 |  | below-reference | 2330 |  |  | 2058 | 2434 | 2434 |  |  |  |  |  |
+| sg3dl144000 | mqlib | 2744 | 8232 | pm1 | 2450 | 2444 |  | below-reference | 2344 |  |  | 2066 | 2444 | 2444 |  |  |  |  |  |
+| sg3dl145000 | mqlib | 2744 | 8232 | pm1 | 2446 | 2442 |  | below-reference | 2326 |  |  | 2000 | 2442 | 2442 |  |  |  |  |  |
+| sg3dl146000 | mqlib | 2744 | 8232 | pm1 | 2452 | 2446 |  | below-reference | 2334 |  |  | 2060 | 2446 | 2444 |  |  |  |  |  |
+| sg3dl147000 | mqlib | 2744 | 8232 | pm1 | 2444 | 2436 |  | below-reference | 2328 |  |  | 2106 | 2436 | 2432 |  |  |  |  |  |
+| sg3dl148000 | mqlib | 2744 | 8232 | pm1 | 2448 | 2442 |  | below-reference | 2348 |  |  | 2076 | 2440 | 2442 |  |  |  |  |  |
+| sg3dl149000 | mqlib | 2744 | 8232 | pm1 | 2428 | 2420 |  | below-reference | 2302 |  |  | 2058 | 2420 | 2416 |  |  |  |  |  |
+| Torus_3_15_50 | mqlib | 3375 | 10125 | pm1 | 3006 | 3006 |  | best-known | 2866 |  |  | 2564 | **3006** | **3006** |  |  |  |  |  |
+| Torusg_3_15 | mqlib | 3375 | 10125 | integer | 283807744 | 283807744 |  | best-known | 278923324 |  |  | 242274421 | **283807744** | 274391046 |  |  |  |  |  |
+| pegasus-P2-pm1-s1 | pegasus | 40 | 164 | pm1 | 41 | 41 | 41 | optimal | **41** | **41** |  | 36 | **41** | **41** |  |  |  |  |  |
+| pegasus-P2-pm1-s2 | pegasus | 40 | 164 | pm1 | 37 | 37 | 37 | optimal | **37** | **37** |  | 35 | **37** | **37** |  |  |  |  |  |
+| pegasus-P3-pm1-s1 | pegasus | 128 | 704 | pm1 | 144 | 144 | 158 | best-known | **144** | 126 |  | 120 | **144** | **144** |  |  |  |  |  |
+| pegasus-P3-pm1-s2 | pegasus | 128 | 704 | pm1 | 150 | 150 | 174 | best-known | **150** | 146 |  | 128 | **150** | **150** |  |  |  |  |  |
+| pegasus-P4-pm1-s1 | pegasus | 264 | 1604 | pm1 | 333 | 333 | 394 | best-known | 331 | 291 |  | 256 | **333** | **333** |  |  |  |  |  |
+| pegasus-P4-pm1-s2 | pegasus | 264 | 1604 | pm1 | 337 | 337 | 425 | best-known | 334 | 303 |  | 280 | **337** | **337** |  |  |  |  |  |
+| pegasus-P6-pm1-s1 | pegasus | 680 | 4484 | pm1 | 902 | 902 |  | best-known | 884 |  |  | 776 | **902** | **902** |  |  |  |  |  |
+| pegasus-P6-pm1-s2 | pegasus | 680 | 4484 | pm1 | 933 | 933 |  | best-known | 920 |  |  | 766 | **933** | **933** |  |  |  |  |  |
+| pegasus-P8-pm1-s1 | pegasus | 1288 | 8804 | pm1 | 1742 | 1742 |  | best-known | 1699 |  |  | 1489 | **1742** | 1734 |  |  |  |  |  |
+| pegasus-P8-pm1-s2 | pegasus | 1288 | 8804 | pm1 | 1722 | 1722 |  | best-known | 1669 |  |  | 1491 | **1722** | 1706 |  |  |  |  |  |
+| pegasus-P16-pm1-s1 | pegasus | 5640 | 40484 | pm1 | 7808 | 7808 |  | best-known | 7479 |  |  | 6761 | **7808** | 7657 |  |  |  |  |  |
+| pegasus-P16-pm1-s2 | pegasus | 5640 | 40484 | pm1 | 8133 | 8133 |  | best-known | 7835 |  |  | 7028 | **8133** | 8023 |  |  |  |  |  |
+| planted-wishart-n32-a0.25 | planted | 32 | 350 | integer | 96 | 96 | 96 | optimal | **96** | **96** | **96** | 92 | **96** | **96** |  |  |  |  | **96** |
+| planted-wishart-n32-a0.5 | planted | 32 | 402 | integer | 144 | 144 | 144 | optimal | **144** | 136 | **144** | 128 | **144** | **144** |  |  |  |  | **144** |
+| planted-wishart-n64-a0.25 | planted | 64 | 1606 | integer | 108 | 108 | 108 | optimal | **108** | 100 |  | 92 | **108** | **108** |  |  |  |  | **108** |
+| planted-wishart-n64-a0.5 | planted | 64 | 1719 | integer | 368 | 368 | 368 | optimal | **368** | 320 |  | 328 | **368** | **368** |  |  |  |  | **368** |
+| planted-wishart-n100-a0.25 | planted | 100 | 4950 | integer | 577 | 577 | 577 | optimal | 573 | 529 |  | 537 | **577** | **577** |  |  |  |  | **577** |
+| planted-wishart-n100-a0.5 | planted | 100 | 4414 | integer | 1266 | 1266 | 1266 | optimal | 1218 | 1104 |  | 1146 | 1218 | 1226 |  |  |  |  | **1266** |
+| planted-loops-ibm-eagle127-a0.1 | planted | 127 | 124 | integer | 110 | 110 | 110 | optimal | **110** | **110** |  | 98 | **110** | **110** |  |  |  |  | **110** |
+| planted-wishart-n128-a0.25 | planted | 128 | 7012 | integer | 1224 | 1224 | 1224 | optimal | 1212 | 1160 |  | 1168 | 1212 | 1220 |  |  |  |  | **1224** |
+| planted-wishart-n128-a0.5 | planted | 128 | 7321 | integer | 1696 | 1696 | 1696 | optimal | 1612 | 1312 |  | 1480 | 1612 | 1616 |  |  |  |  | **1696** |
+| planted-loops-ibm-heron156-a0.1 | planted | 156 | 124 | integer | 104 | 104 | 104 | optimal | **104** | **104** |  | 90 | **104** | **104** |  |  |  |  | **104** |
+| planted-wishart-n156-a0.25 | planted | 156 | 12090 | integer | 1951 | 1951 | 1951 | optimal | 1927 | 1687 |  | 1911 | 1927 | 1939 |  |  |  |  | **1951** |
+| planted-wishart-n156-a0.5 | planted | 156 | 11039 | integer | 3094 | 3094 | 3094 | optimal | 2952 | 2552 |  | 2840 | 2960 | 2970 |  |  |  |  | **3094** |
+| planted-wishart-n256-a0.25 | planted | 256 | 29502 | integer | 5156 | 5092 | 5156 | below-reference | 5076 |  |  | 4972 | 5084 | 5092 |  |  |  |  | 5084 |
+| planted-wishart-n256-a0.5 | planted | 256 | 30322 | integer | 9472 | 9472 | 9472 | optimal | 9048 |  |  | 8712 | 9096 | 9096 |  |  |  |  | **9472** |
+| planted-loops-cubic-L8-a0.2 | planted | 512 | 764 | integer | 478 | 478 | 478 | optimal | **478** |  |  | 366 | **478** | **478** |  |  |  |  | **478** |
+| planted-wishart-n512-a0.25 | planted | 512 | 121767 | integer | 16964 | 16636 | 16964 | below-reference | 16564 |  |  | 16316 | 16612 | 16636 |  |  |  |  | 16624 |
+| planted-wishart-n512-a0.5 | planted | 512 | 124339 | integer | 32780 | 31100 | 32780 | below-reference | 30772 |  |  | 29644 | 31100 | 31016 |  |  |  |  | 31004 |
+| planted-loops-heavyhex-d15-a0.1 | planted | 547 | 496 | integer | 434 | 434 | 434 | optimal | **434** |  |  | 358 | **434** | 430 |  |  |  |  | **434** |
+| planted-loops-zephyr-Z4-a0.15 | planted | 576 | 809 | integer | 352 | 352 | 352 | optimal | **352** |  |  | 258 | **352** | 350 |  |  |  |  | **352** |
+| planted-loops-zephyr-Z4-a0.3 | planted | 576 | 1485 | integer | 738 | 738 | 738 | optimal | **738** |  |  | 642 | **738** | **738** |  |  |  |  | **738** |
+| planted-loops-pegasus-P6-a0.15 | planted | 680 | 926 | integer | 392 | 392 | 392 | optimal | **392** |  |  | 300 | **392** | 388 |  |  |  |  | **392** |
+| planted-loops-pegasus-P6-a0.3 | planted | 680 | 1652 | integer | 844 | 844 | 844 | optimal | **844** |  |  | 588 | **844** | **844** |  |  |  |  | **844** |
+| planted-loops-cubic-L16-a0.15 | planted | 4096 | 4495 | integer | 2442 | 2442 | 2442 | optimal | 2418 |  |  | 2048 | 2438 | 2362 |  |  |  |  | **2442** |
+| planted-loops-cubic-L16-a0.3 | planted | 4096 | 7131 | integer | 4330 | 4330 | 4330 | optimal | 4326 |  |  | 3326 | **4330** | 4054 |  |  |  |  | **4330** |
+| planted-loops-zephyr-Z12-a0.15 | planted | 4800 | 7091 | integer | 3270 | 3270 | 3270 | optimal | 3230 |  |  | 2392 | **3270** | 3130 |  |  |  |  | **3270** |
+| planted-loops-zephyr-Z12-a0.3 | planted | 4800 | 13089 | integer | 6428 | 6428 | 6428 | optimal | **6428** |  |  | 4602 | **6428** | 6210 |  |  |  |  | **6428** |
+| planted-loops-pegasus-P16-a0.15 | planted | 5640 | 7887 | integer | 3552 | 3552 | 3552 | optimal | 3494 |  |  | 2666 | 3544 | 3426 |  |  |  |  | **3552** |
+| planted-loops-pegasus-P16-a0.3 | planted | 5640 | 14142 | integer | 7246 | 7246 | 7246 | optimal | **7246** |  |  | 5056 | **7246** | 6832 |  |  |  |  | **7246** |
+| reg3-n20-s1 | reg3 | 20 | 30 | unit | 27 | 27 | 27 | optimal | **27** | **27** | **27** | 26 | **27** | **27** |  | **27** |  | **27** |  |
+| reg3-n20-s2 | reg3 | 20 | 30 | unit | 27 | 27 | 27 | optimal | **27** | **27** | **27** | 26 | **27** | **27** |  | **27** |  | **27** |  |
+| reg3-n20-s3 | reg3 | 20 | 30 | unit | 26 | 26 | 26 | optimal | **26** | **26** | **26** | **26** | **26** | **26** |  | **26** |  | **26** |  |
+| reg3-n30-s1 | reg3 | 30 | 45 | unit | 41 | 41 | 41 | optimal | **41** | **41** | **41** | 39 | **41** | **41** |  |  |  |  |  |
+| reg3-n30-s2 | reg3 | 30 | 45 | unit | 42 | 42 | 42 | optimal | **42** | **42** | **42** | 37 | **42** | **42** |  |  |  |  |  |
+| reg3-n30-s3 | reg3 | 30 | 45 | unit | 40 | 40 | 40 | optimal | **40** | **40** | **40** | 36 | **40** | **40** |  |  |  |  |  |
+| reg3-n50-s1 | reg3 | 50 | 75 | unit | 68 | 68 | 68 | optimal | **68** | **68** |  | 66 | **68** | **68** |  |  |  |  |  |
+| reg3-n50-s2 | reg3 | 50 | 75 | unit | 69 | 69 | 69 | optimal | **69** | **69** |  | 63 | **69** | **69** |  |  |  |  |  |
+| reg3-n50-s3 | reg3 | 50 | 75 | unit | 67 | 67 | 67 | optimal | **67** | **67** |  | 64 | **67** | **67** |  |  |  |  |  |
+| reg3-n100-s1 | reg3 | 100 | 150 | unit | 137 | 137 | 137 | optimal | **137** | **137** |  | 129 | **137** | **137** |  |  |  |  |  |
+| reg3-n100-s2 | reg3 | 100 | 150 | unit | 137 | 137 | 137 | optimal | **137** | **137** |  | 125 | **137** | **137** |  |  |  |  |  |
+| reg3-n100-s3 | reg3 | 100 | 150 | unit | 137 | 137 | 137 | optimal | **137** | **137** |  | 129 | **137** | **137** |  |  |  |  |  |
+| reg3-n200-s1 | reg3 | 200 | 300 | unit | 274 | 274 | 276 | best-known | **274** | **274** |  | 259 | **274** | **274** |  |  |  |  |  |
+| reg3-n200-s2 | reg3 | 200 | 300 | unit | 272 | 272 | 272 | optimal | **272** | **272** |  | 251 | **272** | **272** |  |  |  |  |  |
+| reg3-n200-s3 | reg3 | 200 | 300 | unit | 276 | 276 | 276 | optimal | **276** | **276** |  | 263 | **276** | **276** |  |  |  |  |  |
+| reg3-n500-s1 | reg3 | 500 | 750 | unit | 691 | 691 |  | best-known | **691** |  |  | 639 | **691** | 690 |  |  |  |  |  |
+| reg3-n500-s2 | reg3 | 500 | 750 | unit | 692 | 692 |  | best-known | **692** |  |  | 643 | **692** | **692** |  |  |  |  |  |
+| reg3-n500-s3 | reg3 | 500 | 750 | unit | 689 | 689 |  | best-known | **689** |  |  | 646 | **689** | 688 |  |  |  |  |  |
+| reg3-n1000-s1 | reg3 | 1000 | 1500 | unit | 1382 | 1382 |  | best-known | 1379 |  |  | 1283 | **1382** | 1376 |  |  |  |  |  |
+| reg3-n1000-s2 | reg3 | 1000 | 1500 | unit | 1380 | 1380 |  | best-known | 1377 |  |  | 1304 | **1380** | 1371 |  |  |  |  |  |
+| reg3-n1000-s3 | reg3 | 1000 | 1500 | unit | 1381 | 1381 |  | best-known | 1376 |  |  | 1285 | **1381** | 1372 |  |  |  |  |  |
+| reg3-n2000-s1 | reg3 | 2000 | 3000 | unit | 2765 | 2765 |  | best-known | 2753 |  |  | 2565 | **2765** | 2726 |  |  |  |  |  |
+| reg3-n2000-s2 | reg3 | 2000 | 3000 | unit | 2767 | 2767 |  | best-known | 2756 |  |  | 2573 | **2767** | 2730 |  |  |  |  |  |
+| reg3-n2000-s3 | reg3 | 2000 | 3000 | unit | 2765 | 2765 |  | best-known | 2757 |  |  | 2570 | **2765** | 2731 |  |  |  |  |  |
+| reg3-n5000-s1 | reg3 | 5000 | 7500 | unit | 6912 | 6912 |  | best-known | 6868 |  |  | 6411 | **6912** | 6716 |  |  |  |  |  |
+| reg3-n5000-s2 | reg3 | 5000 | 7500 | unit | 6919 | 6919 |  | best-known | 6872 |  |  | 6414 | **6919** | 6773 |  |  |  |  |  |
+| reg3-n5000-s3 | reg3 | 5000 | 7500 | unit | 6915 | 6915 |  | best-known | 6871 |  |  | 6396 | **6915** | 6761 |  |  |  |  |  |
+| reg3-n10000-s1 | reg3 | 10000 | 15000 | unit | 13796 | 13796 |  | best-known | 13713 |  |  | 12809 | **13796** | 13445 |  |  |  |  |  |
+| reg3-n10000-s2 | reg3 | 10000 | 15000 | unit | 13807 | 13807 |  | best-known | 13716 |  |  | 12812 | **13807** | 13466 |  |  |  |  |  |
+| reg3-n10000-s3 | reg3 | 10000 | 15000 | unit | 13808 | 13808 |  | best-known | 13725 |  |  | 12777 | **13808** | 13473 |  |  |  |  |  |
+| sk-n20-s1 | sk | 20 | 190 | pm1 | 20 | 20 | 20 | optimal | **20** | **20** | **20** | **20** | **20** | **20** |  | **20** |  | **20** |  |
+| sk-n20-s2 | sk | 20 | 190 | pm1 | 21 | 21 | 21 | optimal | **21** | **21** | **21** | 18 | **21** | **21** |  | **21** |  | **21** |  |
+| sk-n20-s3 | sk | 20 | 190 | pm1 | 28 | 28 | 28 | optimal | **28** | **28** | **28** | 23 | **28** | **28** |  | **28** |  | **28** |  |
+| sk-n30-s1 | sk | 30 | 435 | pm1 | 55 | 55 | 55 | optimal | **55** | **55** | **55** | **55** | **55** | **55** |  |  |  |  |  |
+| sk-n30-s2 | sk | 30 | 435 | pm1 | 71 | 71 | 71 | optimal | **71** | 70 | **71** | **71** | **71** | **71** |  |  |  |  |  |
+| sk-n30-s3 | sk | 30 | 435 | pm1 | 56 | 56 | 56 | optimal | **56** | 54 | **56** | 49 | **56** | **56** |  |  |  |  |  |
+| sk-n50-s1 | sk | 50 | 1225 | pm1 | 146 | 146 | 241 | best-known | **146** | 133 |  | 128 | **146** | **146** |  |  |  |  |  |
+| sk-n50-s2 | sk | 50 | 1225 | pm1 | 147 | 147 | 246 | best-known | **147** | 134 |  | 139 | **147** | **147** |  |  |  |  |  |
+| sk-n50-s3 | sk | 50 | 1225 | pm1 | 130 | 130 | 220 | best-known | **130** | 115 |  | 103 | **130** | **130** |  |  |  |  |  |
+| sk-n100-s1 | sk | 100 | 4950 | pm1 | 380 | 380 | 1984 | best-known | **380** | 281 |  | 352 | **380** | **380** |  |  |  |  |  |
+| sk-n100-s2 | sk | 100 | 4950 | pm1 | 377 | 377 | 2236 | best-known | **377** | 294 |  | 332 | **377** | **377** |  |  |  |  |  |
+| sk-n100-s3 | sk | 100 | 4950 | pm1 | 329 | 329 | 2188 | best-known | **329** | 233 |  | 311 | **329** | **329** |  |  |  |  |  |
+| sk-n200-s1 | sk | 200 | 19900 | pm1 | 959 | 959 | 9721 | best-known | **959** | 472 |  | 881 | **959** | **959** |  |  |  |  |  |
+| sk-n200-s2 | sk | 200 | 19900 | pm1 | 1012 | 1012 | 9766 | best-known | **1012** | 440 |  | 960 | **1012** | **1012** |  |  |  |  |  |
+| sk-n200-s3 | sk | 200 | 19900 | pm1 | 1074 | 1074 | 9844 | best-known | **1074** | 509 |  | 955 | **1074** | **1074** |  |  |  |  |  |
+| sk-n500-s1 | sk | 500 | 124750 | pm1 | 4213 | 4213 |  | best-known | **4213** |  |  | 3969 | **4213** | **4213** |  |  |  |  |  |
+| sk-n500-s2 | sk | 500 | 124750 | pm1 | 4093 | 4093 |  | best-known | 4082 |  |  | 3964 | **4093** | **4093** |  |  |  |  |  |
+| sk-n500-s3 | sk | 500 | 124750 | pm1 | 4050 | 4050 |  | best-known | 4045 |  |  | 3681 | **4050** | **4050** |  |  |  |  |  |
+| sk-n1000-s1 | sk | 1000 | 499500 | pm1 | 11968 | 11968 |  | best-known | 11832 |  |  | 10833 | **11968** | 11964 |  |  |  |  |  |
+| sk-n2000-s1 | sk | 2000 | 1999000 | pm1 | 33115 | 33115 |  | best-known | 32593 |  |  | 30234 | **33115** | 33073 |  |  |  |  |  |
+| zephyr-Z2-pm1-s1 | zephyr | 160 | 1224 | pm1 | 247 | 247 | 307 | best-known | **247** | 219 |  | 215 | **247** | **247** |  |  |  |  |  |
+| zephyr-Z2-pm1-s2 | zephyr | 160 | 1224 | pm1 | 220 | 220 | 276 | best-known | **220** | 205 |  | 178 | **220** | **220** |  |  |  |  |  |
+| zephyr-Z3-pm1-s1 | zephyr | 336 | 2808 | pm1 | 475 | 475 | 684 | best-known | 473 | 419 |  | 370 | **475** | **475** |  |  |  |  |  |
+| zephyr-Z3-pm1-s2 | zephyr | 336 | 2808 | pm1 | 459 | 459 | 671 | best-known | 458 | 387 |  | 353 | **459** | **459** |  |  |  |  |  |
+| zephyr-Z4-pm1-s1 | zephyr | 576 | 5032 | pm1 | 924 | 924 |  | best-known | 906 |  |  | 797 | **924** | **924** |  |  |  |  |  |
+| zephyr-Z4-pm1-s2 | zephyr | 576 | 5032 | pm1 | 832 | 832 |  | best-known | 823 |  |  | 690 | **832** | 831 |  |  |  |  |  |
+| zephyr-Z6-pm1-s1 | zephyr | 1248 | 11400 | pm1 | 2081 | 2081 |  | best-known | 2012 |  |  | 1711 | **2081** | **2081** |  |  |  |  |  |
+| zephyr-Z6-pm1-s2 | zephyr | 1248 | 11400 | pm1 | 2059 | 2059 |  | best-known | 1997 |  |  | 1741 | **2059** | 2058 |  |  |  |  |  |
+| zephyr-Z12-pm1-s1 | zephyr | 4800 | 45864 | pm1 | 7744 | 7744 |  | best-known | 7317 |  |  | 6373 | **7744** | 7683 |  |  |  |  |  |
+| zephyr-Z12-pm1-s2 | zephyr | 4800 | 45864 | pm1 | 7597 | 7597 |  | best-known | 7193 |  |  | 6156 | **7597** | 7538 |  |  |  |  |  |
 
 ## Per-instance results of published methods
 

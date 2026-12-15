@@ -368,6 +368,64 @@
     "note": "Best cut over 20 runs (f_best; runs_at_value = how many of the 20 reached it); results.csv also gives f_avg, sigma, f_prev and the average time to reach f_best, used as time to target only when f_best reaches the target. As printed: G72 has the same f_avg and sigma as G67, and G64 has f_avg = f_best with sigma 9.6 (probably typos in the paper; transcribed unchanged). Parameters chosen on 15 of G1\u2013G54 (Sec. 3.1). No solutions published, so not rechecked."
    },
    {
+    "id": "2026-12-13_paritycut_lyjlcbhtq",
+    "method": "ParityCut",
+    "paradigm": "classical",
+    "paradigm_label": "classical",
+    "platform": "",
+    "authors": "lyjlcbhtq",
+    "hardware": "Intel Core i7-13700H",
+    "time_limit": 900,
+    "budget": "900 s",
+    "source": "verified",
+    "verified": true,
+    "hits": 25,
+    "with_target": 401,
+    "attempted": 28,
+    "total": 401,
+    "gap": 0.31495047825234623,
+    "gap_ci": [
+     0.0,
+     0.7739911095615793
+    ],
+    "tts": 0.0443773,
+    "tts_n": 25,
+    "tts_ci": [
+     0.0176811,
+     0.1964431
+    ],
+    "measured": false,
+    "runs": "1 (deterministic)",
+    "n_runs": 1,
+    "robust": {
+     "instances": 28,
+     "mean_p": 0.8928571428571429,
+     "median_run_hits": 25,
+     "best_hits": 25,
+     "with_target": 401,
+     "wilson_best": [
+      0.04258178523730931,
+      0.09041215029013606
+     ],
+     "wilson_median": [
+      0.04258178523730931,
+      0.09041215029013606
+     ],
+     "all_runs_hits": 25,
+     "time_iqr": [
+      0.0118368,
+      0.2138193
+     ],
+     "tts99": null
+    },
+    "timing": {
+     "total": 0.08062025
+    },
+    "link": "",
+    "where": "",
+    "note": ""
+   },
+   {
     "id": "2026-11-27_exact_qvsc-baselines",
     "method": "Exhaustive enumeration",
     "paradigm": "classical",
@@ -1324,6 +1382,64 @@
     "note": ""
    },
    {
+    "id": "2026-12-13_paritycut_lyjlcbhtq",
+    "method": "ParityCut",
+    "paradigm": "classical",
+    "paradigm_label": "classical",
+    "platform": "",
+    "authors": "lyjlcbhtq",
+    "hardware": "Intel Core i7-13700H",
+    "time_limit": 900,
+    "budget": "900 s",
+    "source": "verified",
+    "verified": true,
+    "hits": 11,
+    "with_target": 51,
+    "attempted": 11,
+    "total": 51,
+    "gap": 0.0,
+    "gap_ci": [
+     0.0,
+     0.0
+    ],
+    "tts": 0.0383604,
+    "tts_n": 11,
+    "tts_ci": [
+     0.0075658,
+     0.6011308
+    ],
+    "measured": false,
+    "runs": "1 (deterministic)",
+    "n_runs": 1,
+    "robust": {
+     "instances": 11,
+     "mean_p": 1.0,
+     "median_run_hits": 11,
+     "best_hits": 11,
+     "with_target": 51,
+     "wilson_best": [
+      0.12493938353646214,
+      0.3462635969901806
+     ],
+     "wilson_median": [
+      0.12493938353646214,
+      0.3462635969901806
+     ],
+     "all_runs_hits": 11,
+     "time_iqr": [
+      0.0097013,
+      0.47597995
+     ],
+     "tts99": null
+    },
+    "timing": {
+     "total": 0.0420067
+    },
+    "link": "",
+    "where": "",
+    "note": ""
+   },
+   {
     "id": "2026-11-27_exact_qvsc-baselines",
     "method": "Exhaustive enumeration",
     "paradigm": "classical",
@@ -1975,6 +2091,64 @@
    }
   ],
   "planted": [
+   {
+    "id": "2026-12-13_paritycut_lyjlcbhtq",
+    "method": "ParityCut",
+    "paradigm": "classical",
+    "paradigm_label": "classical",
+    "platform": "",
+    "authors": "lyjlcbhtq",
+    "hardware": "Intel Core i7-13700H",
+    "time_limit": 900,
+    "budget": "900 s",
+    "source": "verified",
+    "verified": true,
+    "hits": 25,
+    "with_target": 28,
+    "attempted": 28,
+    "total": 28,
+    "gap": 0.31495047825234623,
+    "gap_ci": [
+     0.0,
+     0.7739911095615793
+    ],
+    "tts": 0.0443773,
+    "tts_n": 25,
+    "tts_ci": [
+     0.0176811,
+     0.1964431
+    ],
+    "measured": false,
+    "runs": "1 (deterministic)",
+    "n_runs": 1,
+    "robust": {
+     "instances": 28,
+     "mean_p": 0.8928571428571429,
+     "median_run_hits": 25,
+     "best_hits": 25,
+     "with_target": 28,
+     "wilson_best": [
+      0.7280414829086315,
+      0.962881633460356
+     ],
+     "wilson_median": [
+      0.7280414829086315,
+      0.962881633460356
+     ],
+     "all_runs_hits": 25,
+     "time_iqr": [
+      0.0118368,
+      0.2138193
+     ],
+     "tts99": null
+    },
+    "timing": {
+     "total": 0.08062025
+    },
+    "link": "",
+    "where": "",
+    "note": ""
+   },
    {
     "id": "2026-11-27_sa_qvsc-baselines",
     "method": "Simulated annealing",
@@ -2654,6 +2828,64 @@
     },
     "timing": {
      "total": 1.2472500000000002
+    },
+    "link": "",
+    "where": "",
+    "note": ""
+   },
+   {
+    "id": "2026-12-13_paritycut_lyjlcbhtq",
+    "method": "ParityCut",
+    "paradigm": "classical",
+    "paradigm_label": "classical",
+    "platform": "",
+    "authors": "lyjlcbhtq",
+    "hardware": "Intel Core i7-13700H",
+    "time_limit": 900,
+    "budget": "900 s",
+    "source": "verified",
+    "verified": true,
+    "hits": 12,
+    "with_target": 210,
+    "attempted": 12,
+    "total": 210,
+    "gap": 0.0,
+    "gap_ci": [
+     0.0,
+     0.0
+    ],
+    "tts": 0.038946,
+    "tts_n": 12,
+    "tts_ci": [
+     0.00898025,
+     0.117566
+    ],
+    "measured": false,
+    "runs": "1 (deterministic)",
+    "n_runs": 1,
+    "robust": {
+     "instances": 12,
+     "mean_p": 1.0,
+     "median_run_hits": 12,
+     "best_hits": 12,
+     "with_target": 210,
+     "wilson_best": [
+      0.03298685367810144,
+      0.09720987724090557
+     ],
+     "wilson_median": [
+      0.03298685367810144,
+      0.09720987724090557
+     ],
+     "all_runs_hits": 12,
+     "time_iqr": [
+      0.009687475,
+      0.10570645
+     ],
+     "tts99": null
+    },
+    "timing": {
+     "total": 0.04121525
     },
     "link": "",
     "where": "",
@@ -4457,7 +4689,22 @@
     "n_runs": 10,
     "time_resolution": null
    },
-   "reported": null,
+   "reported": {
+    "id": "2026-12-13_paritycut_lyjlcbhtq",
+    "method": "ParityCut",
+    "paradigm": "classical",
+    "paradigm_label": "classical",
+    "source": "verified",
+    "measured": false,
+    "hits": 25,
+    "attempted": 28,
+    "with_target": 28,
+    "tts": 0.0443773,
+    "tts_n": 25,
+    "runs": "1 (deterministic)",
+    "n_runs": 1,
+    "time_resolution": null
+   },
    "classical_rows": 6,
    "classical_all": 0,
    "quantum": [],
@@ -11547,12 +11794,12 @@
    "n": 100,
    "m": 4414,
    "weights": "integer",
-   "best_known": 1226,
-   "status": "below-reference",
+   "best_known": 1266,
+   "status": "optimal",
    "upper_bound": 1266,
    "reference_value": 1266,
    "reference_source": "optimum known by construction (planted)",
-   "record_source": "2026-11-27_tabu_qvsc-baselines",
+   "record_source": "2026-12-13_paritycut_lyjlcbhtq",
    "sha256": "0f644dfd12e733aa3d025028d2b345c5a9515f8ef7feb4292047cc69482720fd",
    "origin": "generated (integer Wishart planted ensemble)",
    "license": "CC-BY-4.0 (QvsC)",
@@ -11592,12 +11839,12 @@
    "n": 128,
    "m": 7012,
    "weights": "integer",
-   "best_known": 1220,
-   "status": "below-reference",
+   "best_known": 1224,
+   "status": "optimal",
    "upper_bound": 1224,
    "reference_value": 1224,
    "reference_source": "optimum known by construction (planted)",
-   "record_source": "2026-11-27_tabu_qvsc-baselines",
+   "record_source": "2026-12-13_paritycut_lyjlcbhtq",
    "sha256": "6144950b8659905eb129b99952b68f11bd99bbe2891c849020830eff690bb9f0",
    "origin": "generated (integer Wishart planted ensemble)",
    "license": "CC-BY-4.0 (QvsC)",
@@ -11614,12 +11861,12 @@
    "n": 128,
    "m": 7321,
    "weights": "integer",
-   "best_known": 1616,
-   "status": "below-reference",
+   "best_known": 1696,
+   "status": "optimal",
    "upper_bound": 1696,
    "reference_value": 1696,
    "reference_source": "optimum known by construction (planted)",
-   "record_source": "2026-11-27_tabu_qvsc-baselines",
+   "record_source": "2026-12-13_paritycut_lyjlcbhtq",
    "sha256": "2ecae89f00e15df8467cd5b3ed2d250b15668e90b2f7ff3584a04433bef129bc",
    "origin": "generated (integer Wishart planted ensemble)",
    "license": "CC-BY-4.0 (QvsC)",
@@ -11659,12 +11906,12 @@
    "n": 156,
    "m": 12090,
    "weights": "integer",
-   "best_known": 1939,
-   "status": "below-reference",
+   "best_known": 1951,
+   "status": "optimal",
    "upper_bound": 1951,
    "reference_value": 1951,
    "reference_source": "optimum known by construction (planted)",
-   "record_source": "2026-11-27_tabu_qvsc-baselines",
+   "record_source": "2026-12-13_paritycut_lyjlcbhtq",
    "sha256": "0f7c29c81021c7dee7cd5d75701b2f7f7cc251559f4e4da53e8ac6faee329811",
    "origin": "generated (integer Wishart planted ensemble)",
    "license": "CC-BY-4.0 (QvsC)",
@@ -11681,12 +11928,12 @@
    "n": 156,
    "m": 11039,
    "weights": "integer",
-   "best_known": 2970,
-   "status": "below-reference",
+   "best_known": 3094,
+   "status": "optimal",
    "upper_bound": 3094,
    "reference_value": 3094,
    "reference_source": "optimum known by construction (planted)",
-   "record_source": "2026-11-27_tabu_qvsc-baselines",
+   "record_source": "2026-12-13_paritycut_lyjlcbhtq",
    "sha256": "0bb4f59c35f1186eaaf5326dfb14774d64dfaae558f86900168cba4791f48333",
    "origin": "generated (integer Wishart planted ensemble)",
    "license": "CC-BY-4.0 (QvsC)",
@@ -11723,12 +11970,12 @@
    "n": 256,
    "m": 30322,
    "weights": "integer",
-   "best_known": 9096,
-   "status": "below-reference",
+   "best_known": 9472,
+   "status": "optimal",
    "upper_bound": 9472,
    "reference_value": 9472,
    "reference_source": "optimum known by construction (planted)",
-   "record_source": "2026-11-27_sa_qvsc-baselines",
+   "record_source": "2026-12-13_paritycut_lyjlcbhtq",
    "sha256": "cdda024306b8e8c39fd1712ca7be40afcf5b03e7624cd8747ab31227755f73ed",
    "origin": "generated (integer Wishart planted ensemble)",
    "license": "CC-BY-4.0 (QvsC)",
@@ -11917,12 +12164,12 @@
    "n": 4096,
    "m": 4495,
    "weights": "integer",
-   "best_known": 2438,
-   "status": "below-reference",
+   "best_known": 2442,
+   "status": "optimal",
    "upper_bound": 2442,
    "reference_value": 2442,
    "reference_source": "optimum known by construction (planted)",
-   "record_source": "2026-11-27_sa_qvsc-baselines",
+   "record_source": "2026-12-13_paritycut_lyjlcbhtq",
    "sha256": "24e263197536b675e788aaca12bf68a30ae69c1c2b6da8ea86ee3734abcd4020",
    "origin": "generated (frustrated loops)",
    "license": "CC-BY-4.0 (QvsC)",
@@ -12004,12 +12251,12 @@
    "n": 5640,
    "m": 7887,
    "weights": "integer",
-   "best_known": 3544,
-   "status": "below-reference",
+   "best_known": 3552,
+   "status": "optimal",
    "upper_bound": 3552,
    "reference_value": 3552,
    "reference_source": "optimum known by construction (planted)",
-   "record_source": "2026-11-27_sa_qvsc-baselines",
+   "record_source": "2026-12-13_paritycut_lyjlcbhtq",
    "sha256": "f937a9f3ce31720c095cb761ff5698ce1740df18b045559a77aa82c12b8a5bcb",
    "origin": "generated (frustrated loops)",
    "license": "CC-BY-4.0 (QvsC)",
@@ -15541,6 +15788,63 @@
    },
    "reported": {},
    "source": "verified, re-run"
+  },
+  "2026-12-13_paritycut_lyjlcbhtq": {
+   "meta": {
+    "method": "ParityCut",
+    "authors": [
+     "lyjlcbhtq"
+    ],
+    "paradigm": "classical",
+    "date": "2026-12-13",
+    "hardware": "Intel Core i7-13700H",
+    "time_limit_s": 900,
+    "runs_per_instance": 1,
+    "deterministic": true,
+    "code": "https://github.com/lyjlcbhtq/qvsc/tree/ca25fcb45f70132c2bbece2af1ff6f18cd50cb21/solver/paritycut",
+    "tuning": "tuned",
+    "tuning_budget": "TUNING.md lists all settings. Independent C++ synthetics, 530 timed calls (663.186 s wall) and 8 protocol tests. JavaScript exploration, 183 synthetic trials plus 72 checks, CPU time unknown. A parallel study outside this solver used 221 synthetic calls. One prior JS feasibility call on the public 100-vertex half-load graph, no sweep, stored solution or tuning on it.",
+    "parameters": "Loops use elimination, widths 6/7/8 over 144 starts, fusion and region sweeps. Gram uses LLL delta 0.99, reduction blocks 26/27/31, 30000 visits per block, up to 18 tours, parity enumeration, beam widths 2048/8192. Up to 9 row orders. Backstop of 160 one-flip and 128 paired walks at 64n flips plus perturbations. No random choices.",
+    "description": "Specialized to the planted track. Receives the public bound, graph and family only. Each improvement is checked against the input edges. A prior JS feasibility probe hit 1266 on planted-wishart-n100-a0.5, making that input non-blind. All C++ runs start fresh. Times include gzip input, checking the graph hash, process startup and receipt of a full witness. Total includes trajectory audit and emission. Single-threaded search with fixed work budgets and a wall backstop. Generic build 2.148 s once. Developed and run with OpenAI Codex.",
+    "environment": {
+     "cpu": "Intel Core i7-13700H",
+     "threads": 1,
+     "os": "Windows 11 x64 build 26300",
+     "compiler": "MSVC 19.50.35728 /O2 /fp:strict, CPython 3.12.10 driver"
+    }
+   },
+   "cuts": {
+    "planted-loops-cubic-L16-a0.15": 2442,
+    "planted-loops-cubic-L16-a0.3": 4330,
+    "planted-loops-cubic-L8-a0.2": 478,
+    "planted-loops-heavyhex-d15-a0.1": 434,
+    "planted-loops-ibm-eagle127-a0.1": 110,
+    "planted-loops-ibm-heron156-a0.1": 104,
+    "planted-loops-pegasus-P16-a0.15": 3552,
+    "planted-loops-pegasus-P16-a0.3": 7246,
+    "planted-loops-pegasus-P6-a0.15": 392,
+    "planted-loops-pegasus-P6-a0.3": 844,
+    "planted-loops-zephyr-Z12-a0.15": 3270,
+    "planted-loops-zephyr-Z12-a0.3": 6428,
+    "planted-loops-zephyr-Z4-a0.15": 352,
+    "planted-loops-zephyr-Z4-a0.3": 738,
+    "planted-wishart-n100-a0.25": 577,
+    "planted-wishart-n100-a0.5": 1266,
+    "planted-wishart-n128-a0.25": 1224,
+    "planted-wishart-n128-a0.5": 1696,
+    "planted-wishart-n156-a0.25": 1951,
+    "planted-wishart-n156-a0.5": 3094,
+    "planted-wishart-n256-a0.25": 5084,
+    "planted-wishart-n256-a0.5": 9472,
+    "planted-wishart-n32-a0.25": 96,
+    "planted-wishart-n32-a0.5": 144,
+    "planted-wishart-n512-a0.25": 16624,
+    "planted-wishart-n512-a0.5": 31004,
+    "planted-wishart-n64-a0.25": 108,
+    "planted-wishart-n64-a0.5": 368
+   },
+   "reported": {},
+   "source": "verified"
   },
   "ref:literature/benlic-hao-bls": {
    "meta": {

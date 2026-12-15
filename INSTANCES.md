@@ -225,7 +225,7 @@ Reading the MIS tables:
 | `heavyhex` | Tabu search (1-flip): 18/18 · 0.000274 s | 3 of 6 | 16/18: median 0.019 s, max 0.082 s; Exhaustive enumeration 2, max 0.00119 s; OR-Tools CP-SAT 16, max 0.082 s | – | 2 simulated, best 2/2 |
 | `reg3` | Simulated annealing: 30/30 · 0.183 s | 1 of 6 | 14/30: median 0.015 s, max 7.56 s; Exhaustive enumeration 6, max 4.45 s; OR-Tools CP-SAT 14, max 7.56 s | – | 2 simulated, best 3/3 |
 | `sk` | Simulated annealing: 20/20 · 0.00272 s | 1 of 6 | 6/20: median 27.9 s, max 74.3 s; Exhaustive enumeration 6, max 74.3 s; OR-Tools CP-SAT 3, max 0.55 s | – | 2 simulated, best 3/3 |
-| `planted` | Simulated annealing: 17/28 · 0.114 s | 0 of 6 | 4/28: median 88.5 s, max 206 s; Exhaustive enumeration 2, max 206 s; OR-Tools CP-SAT 2, max 0.022 s | – | none |
+| `planted` | Simulated annealing: 17/28 · 0.114 s | 0 of 6 | 4/28: median 88.5 s, max 206 s; Exhaustive enumeration 2, max 206 s; OR-Tools CP-SAT 2, max 0.022 s | ParityCut: 25/28, *verified* | none |
 <!-- END generated: maxcut -->
 
 Reading the Max-Cut tables:
