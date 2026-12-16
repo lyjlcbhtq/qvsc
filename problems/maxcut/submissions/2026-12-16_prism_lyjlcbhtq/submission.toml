@@ -1,0 +1,20 @@
+[submission]
+method = "Prism"
+authors = ["lyjlcbhtq"]
+paradigm = "classical"
+date = "2026-12-16"
+hardware = "Intel Core i7-13700H"
+time_limit_s = 900
+runs_per_instance = 1
+deterministic = true
+code = "https://github.com/lyjlcbhtq/qvsc/tree/d46e6655eb84c06d28e6925294f678e4949683db/solver/prism"
+tuning = "tuned"
+tuning_budget = "34 new searches on generated graphs, 352.692 s in the search loops. Hand-set schedules and two work caps. See TUNING.md and PREVIOUS_TUNING.md for inherited work, previous exposure to 226 inputs and the earlier planted feasibility observation. Public graph statistics and record values were visible."
+parameters = "A pool of 18 or 28 cuts. Deterministic dimension-dependent work caps, rotating circle projections, disagreement components, exact induced-forest and signed-subgraph updates, cooling, tabu walks and single/pair moves. One fixed stream computed from dimensions, with no external seed or time-dependent decisions. At n <= 156 use Lantern. Planted family labels always select ParityCut. Stop at public target or work limit."
+description = "All 401 Max-Cut graphs at 52728c0, including 175 larger non-planted graphs outside both earlier campaigns. All runs start from the graph with no stored assignments or planted solutions. Single-threaded deterministic search on a fixed build. One launch per input. Driver clocks start before graph reading. Each improving incumbent is timed on receipt of a complete assignment, and total time includes verification and output. One generic build took 2.512 s. Implemented, tested and executed with OpenAI Codex."
+
+[submission.environment]
+cpu = "Intel Core i7-13700H"
+threads = 1
+os = "Windows 11 x64 build 26300"
+compiler = "MSVC 19.50.35728.0 /O2 /fp:strict, CPython 3.12.10 driver"
